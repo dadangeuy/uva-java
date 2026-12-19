@@ -22,6 +22,7 @@ public class MainTest {
     }
 
     @Test
+    @Disabled("accepted result, but output is non-deterministic")
     public void marcoa() throws Exception {
         TestHelper.run(Main::main, "marcoa");
     }
