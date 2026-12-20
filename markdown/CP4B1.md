@@ -8,7 +8,7 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 80/95 | 🟡 84/265 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 81/95 | 🟡 85/265 |
 | [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 🟡 64/84 | 🟡 90/223 |
 | [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 🟡 98/118 | 🟡 100/355 |
 | [Chapter 4: Graph](#chapter-4-graph) | 🟡 84/99 | 🟡 91/275 |
@@ -25,7 +25,7 @@ https://uhunt.onlinejudge.org/
 | [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 🟢 3/3 | 🟡 3/4 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 🟢 3/3 | 🟡 3/8 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 🟢 3/3 | 🟡 3/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 🟡 3/4 | 🟡 3/9 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 🟢 4/4 | 🟡 4/9 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 🟢 4/4 | 🟡 5/12 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 🟢 4/4 | 🟡 4/7 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 🟡 1/5 | 🟡 1/9 |
@@ -231,7 +231,7 @@ https://uhunt.onlinejudge.org/
 
 ### Medium
 
-- [ ] 11507 - Bender B. Rodríguez Problem | [UVa](https://onlinejudge.org/external/115/11507.pdf), [uDebug](https://udebug.com/UVa/11507)
+- [x] 11507 - Bender B. Rodríguez Problem | [UVa](https://onlinejudge.org/external/115/11507.pdf), [uDebug](https://udebug.com/UVa/11507)
 - [x] 12157 - Tariff Plan | [UVa](https://onlinejudge.org/external/121/12157.pdf), [uDebug](https://udebug.com/UVa/12157)
 - [x] 12643 - Tennis Rounds | [UVa](https://onlinejudge.org/external/126/12643.pdf), [uDebug](https://udebug.com/UVa/12643)
 - [x] 12545 - Bits Equalizer | [UVa](https://onlinejudge.org/external/125/12545.pdf), [uDebug](https://udebug.com/UVa/12545)
