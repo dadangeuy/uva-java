@@ -2,6 +2,11 @@ package uva.uhunt.c2.g8.p10038;
 
 import java.util.Scanner;
 
+/**
+ * 10038 - Jolly Jumpers
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&category=0&problem=979&mosmsg=Submission+received+with+ID+31418076
+ */
 public class Main {
     private static final Scanner in = new Scanner(System.in);
 
