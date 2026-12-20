@@ -8,7 +8,7 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 77/95 | 🟡 81/265 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 80/95 | 🟡 84/265 |
 | [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 🟡 64/84 | 🟡 90/223 |
 | [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 🟡 98/118 | 🟡 100/355 |
 | [Chapter 4: Graph](#chapter-4-graph) | 🟡 84/99 | 🟡 91/275 |
@@ -19,12 +19,12 @@ https://uhunt.onlinejudge.org/
 | - | - | - | - |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [I/O + Sequences Only](#io--sequences-only) | 🟢 3/3 | 🟢 5/5 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Repetition Only](#repetition-only) | 🟢 3/3 | 🟢 4/4 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 🟡 2/3 | 🟡 2/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 🟢 3/3 | 🟡 3/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 🟢 3/3 | 🟡 3/11 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Function](#function) | 🟢 5/5 | 🟡 5/6 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 🟢 3/3 | 🟡 3/4 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 🟢 3/3 | 🟡 3/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 🟢 3/3 | 🟡 3/11 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 🟡 3/4 | 🟡 3/9 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 🟢 4/4 | 🟡 5/12 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 🟢 4/4 | 🟡 4/7 |
@@ -144,7 +144,7 @@ https://uhunt.onlinejudge.org/
 
 ### Multiple Test Cases + Selection
 
-- [ ] 11172 - Relational Operators | [UVa](https://onlinejudge.org/external/111/11172.pdf), [uDebug](https://udebug.com/UVa/11172)
+- [x] 11172 - Relational Operators | [UVa](https://onlinejudge.org/external/111/11172.pdf), [uDebug](https://udebug.com/UVa/11172)
 - [x] 12250 - Language Detection | [UVa](https://onlinejudge.org/external/122/12250.pdf), [uDebug](https://udebug.com/UVa/12250)
 - [x] 12372 - Packing for Holiday | [UVa](https://onlinejudge.org/external/123/12372.pdf), [uDebug](https://udebug.com/UVa/12372)
 
@@ -162,7 +162,7 @@ https://uhunt.onlinejudge.org/
 ### Control Flow (solvable in under 7 minutes)
 
 - [x] 11764 - Jumping Mario | [UVa](https://onlinejudge.org/external/117/11764.pdf), [uDebug](https://udebug.com/UVa/11764)
-- [ ] 11799 - Horror Dash | [UVa](https://onlinejudge.org/external/117/11799.pdf), [uDebug](https://udebug.com/UVa/11799)
+- [x] 11799 - Horror Dash | [UVa](https://onlinejudge.org/external/117/11799.pdf), [uDebug](https://udebug.com/UVa/11799)
 - [x] 12279 - Emoogle Balance | [UVa](https://onlinejudge.org/external/122/12279.pdf), [uDebug](https://udebug.com/UVa/12279)
 
 #### Extra
@@ -214,7 +214,7 @@ https://uhunt.onlinejudge.org/
 
 ### Still Easy
 
-- [ ] 11559 - Event Planning | [UVa](https://onlinejudge.org/external/115/11559.pdf), [uDebug](https://udebug.com/UVa/11559)
+- [x] 11559 - Event Planning | [UVa](https://onlinejudge.org/external/115/11559.pdf), [uDebug](https://udebug.com/UVa/11559)
 - [x] 11683 - Laser Sculpture | [UVa](https://onlinejudge.org/external/116/11683.pdf), [uDebug](https://udebug.com/UVa/11683)
 - [x] 11786 - Global Raining at Bididibus | [UVa](https://onlinejudge.org/external/117/11786.pdf), [uDebug](https://udebug.com/UVa/11786)
 
