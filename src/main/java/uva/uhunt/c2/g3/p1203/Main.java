@@ -2,6 +2,11 @@ package uva.uhunt.c2.g3.p1203;
 
 import java.util.*;
 
+/**
+ * 1203 - Argus
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3644
+ */
 public class Main {
     private static final Scanner in = new Scanner(System.in);
 
