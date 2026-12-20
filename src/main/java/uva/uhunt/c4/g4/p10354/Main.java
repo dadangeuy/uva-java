@@ -6,6 +6,11 @@ import java.io.InputStreamReader;
 import java.util.Arrays;
 import java.util.LinkedList;
 
+/**
+ * 10354 - Avoiding Your Boss
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1295
+ */
 public class Main {
     private static BufferedReader in;
     private static StringBuilder out;

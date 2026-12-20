@@ -2,6 +2,11 @@ package uva.uhunt.c4.g2.p352;
 
 import java.util.Scanner;
 
+/**
+ * 352 - The Seasonal War
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=288
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

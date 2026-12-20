@@ -6,7 +6,7 @@ import java.util.Scanner;
 /**
  * 10887 - Concatenation of Languages
  * Time limit: 3.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&category=0&problem=1828&mosmsg=Submission+received+with+ID+31418069#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&category=0&problem=1828&mosmsg=Submission+received+with+ID+31418069
  */
 public class Main {
     public static void main(String... args) {

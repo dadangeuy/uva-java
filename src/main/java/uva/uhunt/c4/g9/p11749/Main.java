@@ -11,7 +11,7 @@ import java.util.LinkedList;
 /**
  * 11749 - Poor Trade Advisor
  * Time limit: 3.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2849#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2849
  */
 public class Main {
     public static void main(final String... args) throws IOException {

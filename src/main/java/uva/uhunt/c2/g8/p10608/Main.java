@@ -3,6 +3,11 @@ package uva.uhunt.c2.g8.p10608;
 import java.util.Arrays;
 import java.util.Scanner;
 
+/**
+ * 10608 - Friends
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1549
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

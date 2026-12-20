@@ -7,6 +7,11 @@ import java.util.Scanner;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
+/**
+ * 1586 - Molar mass
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=4461
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 16));

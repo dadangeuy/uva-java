@@ -3,6 +3,11 @@ package uva.uhunt.c1.g6.p12136;
 import java.io.*;
 import java.util.Scanner;
 
+/**
+ * 12136 - Schedule of a Married Man
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3288
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 2 << 16));

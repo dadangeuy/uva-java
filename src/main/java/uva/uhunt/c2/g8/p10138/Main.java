@@ -5,6 +5,11 @@ import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.*;
 
+/**
+ * 10138 - CDVII
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1079
+ */
 public class Main {
     private static final DateFormat format = new SimpleDateFormat("MM:dd:HH:mm");
 

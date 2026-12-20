@@ -8,7 +8,7 @@ import java.util.Scanner;
 /**
  * 10128 - Queue
  * Time limit: 3.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1069#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1069
  */
 public class Main {
     public static void main(final String... args) {

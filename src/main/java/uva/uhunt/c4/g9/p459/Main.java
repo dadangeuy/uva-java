@@ -3,6 +3,11 @@ package uva.uhunt.c4.g9.p459;
 import java.util.LinkedList;
 import java.util.Scanner;
 
+/**
+ * 459 - Graph Connectivity
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=400
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

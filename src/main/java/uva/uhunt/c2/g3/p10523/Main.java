@@ -4,6 +4,11 @@ import java.io.IOException;
 import java.math.BigInteger;
 import java.util.Scanner;
 
+/**
+ * 10523 - Very Easy !!!
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1464
+ */
 public class Main {
     private static Scanner in;
     private static StringBuilder res;

@@ -3,6 +3,11 @@ package uva.uhunt.c3.g4.p674;
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
 
+/**
+ * 674 - Coin Change
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=615
+ */
 public class Main {
     public static void main(String... args) {
         BufferedReader in = new BufferedReader(new InputStreamReader(System.in));

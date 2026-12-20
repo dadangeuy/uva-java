@@ -9,7 +9,7 @@ import java.util.Map;
 /**
  * 12478 - Hardest Problem Ever (Easy)
  * Time limit: 1.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3922#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3922
  */
 public class Main {
     public static void main(String... args) {

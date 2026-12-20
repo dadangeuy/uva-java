@@ -3,6 +3,11 @@ package uva.uhunt.c2.g3.p673;
 import java.util.LinkedList;
 import java.util.Scanner;
 
+/**
+ * 673 - Parentheses Balance
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=614
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

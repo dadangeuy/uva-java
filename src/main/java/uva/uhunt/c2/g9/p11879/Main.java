@@ -6,6 +6,11 @@ import java.io.PrintWriter;
 import java.math.BigInteger;
 import java.util.Scanner;
 
+/**
+ * 11879 - Multiple of 17
+ * Time limit: 1.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3001
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 16));

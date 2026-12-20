@@ -4,6 +4,11 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
 
+/**
+ * 12390 - Distributing Ballot Boxes
+ * Time limit: 4.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3812
+ */
 public class Main {
     public static int MAX_CITY = 500000;
 

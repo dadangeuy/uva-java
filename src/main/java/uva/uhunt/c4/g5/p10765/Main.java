@@ -5,6 +5,11 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.*;
 
+/**
+ * 10765 - Doves and bombs
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1706
+ */
 public class Main {
     public static void main(String... args) throws IOException {
         final BufferedReader in = new BufferedReader(new InputStreamReader(System.in));

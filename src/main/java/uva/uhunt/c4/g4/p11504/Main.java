@@ -2,6 +2,11 @@ package uva.uhunt.c4.g4.p11504;
 
 import java.util.*;
 
+/**
+ * 11504 - Dominos
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2499
+ */
 public class Main {
     public static final int MAX = 100_000;
     private static final int[][] falls = new int[MAX][2];

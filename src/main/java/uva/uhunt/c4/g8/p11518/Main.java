@@ -5,6 +5,11 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.*;
 
+/**
+ * 11518 - Dominos 2
+ * Time limit: 2.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2513
+ */
 public class Main {
     private static int[][] falls = new int[10000][2];
     private static int[] knocks = new int[10000];

@@ -3,6 +3,11 @@ package uva.uhunt.c1.g8.p278;
 import java.io.IOException;
 import java.util.Scanner;
 
+/**
+ * 278 - Chess
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=214
+ */
 public class Main {
     public static void main(String... args) throws IOException {
         Scanner in = new Scanner(System.in);

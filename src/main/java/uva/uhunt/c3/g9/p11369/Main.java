@@ -3,6 +3,11 @@ package uva.uhunt.c3.g9.p11369;
 import java.util.Arrays;
 import java.util.Scanner;
 
+/**
+ * 11369 - Shopaholic
+ * Time limit: 1.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2354
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

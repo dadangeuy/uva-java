@@ -6,6 +6,11 @@ import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.*;
 
+/**
+ * 11280 - Flying to Fredericton
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2255
+ */
 public class Main {
     public static void main(String... args) throws IOException {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 2 << 16));

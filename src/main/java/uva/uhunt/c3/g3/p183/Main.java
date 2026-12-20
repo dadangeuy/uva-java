@@ -3,6 +3,11 @@ package uva.uhunt.c3.g3.p183;
 import java.util.Scanner;
 import java.util.concurrent.atomic.AtomicInteger;
 
+/**
+ * 183 - Bit Maps
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=119
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

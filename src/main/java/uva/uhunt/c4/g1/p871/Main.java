@@ -6,6 +6,11 @@ import java.io.PrintWriter;
 import java.util.LinkedList;
 import java.util.Scanner;
 
+/**
+ * 871 - Counting Cells in a Blob
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=812
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 2 << 16));

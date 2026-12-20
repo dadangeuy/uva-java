@@ -5,6 +5,11 @@ import java.util.Collection;
 import java.util.Comparator;
 import java.util.Scanner;
 
+/**
+ * 750 - 8 Queens Chess Problem
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=691
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

@@ -11,7 +11,7 @@ import java.util.Set;
 /**
  * 12442 - Forwarding Emails
  * Time limit: 1.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3873#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3873
  * THIS PROBLEM HAS A STRICT TIME LIMIT, CAUSING INTERMITTENT TLE ON JAVA
  */
 public class Main {

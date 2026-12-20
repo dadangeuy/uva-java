@@ -7,6 +7,11 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.Scanner;
 
+/**
+ * 10388 - Snap
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1329
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 16));

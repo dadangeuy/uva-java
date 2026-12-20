@@ -16,7 +16,7 @@ import java.util.Set;
 /**
  * 589 - Pushing Boxes
  * Time limit: 3.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=530#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=530
  */
 public class Main {
     public static void main(final String... args) throws IOException {

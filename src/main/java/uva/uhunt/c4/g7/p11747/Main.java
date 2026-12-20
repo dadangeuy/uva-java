@@ -7,6 +7,11 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.LinkedList;
 
+/**
+ * 11747 - Heavy Cycle Edges
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2847
+ */
 public class Main {
     private static String line;
     private static String[] lines;

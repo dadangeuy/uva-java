@@ -3,6 +3,11 @@ package uva.uhunt.c4.g6.p336;
 import java.io.IOException;
 import java.util.*;
 
+/**
+ * 336 - A Node Too Far
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=272
+ */
 public class Main {
     private static Scanner in;
     private static StringBuilder out;

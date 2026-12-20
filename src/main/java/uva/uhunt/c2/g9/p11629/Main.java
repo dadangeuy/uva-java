@@ -6,6 +6,11 @@ import java.io.InputStreamReader;
 import java.util.HashMap;
 import java.util.Map;
 
+/**
+ * 11629 - Ballot evaluation
+ * Time limit: 1.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2676
+ */
 public class Main {
     private static BufferedReader in;
     private static String[] lines;

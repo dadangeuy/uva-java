@@ -5,6 +5,11 @@ import java.io.BufferedOutputStream;
 import java.io.PrintWriter;
 import java.util.Scanner;
 
+/**
+ * 12658 - Character Recognition?
+ * Time limit: 1.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=4396
+ */
 public class Main {
     public static void main(String... args) throws Exception {
         Scanner in = new Scanner(new BufferedInputStream(System.in, 1 << 16));

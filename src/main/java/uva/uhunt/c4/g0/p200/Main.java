@@ -2,6 +2,11 @@ package uva.uhunt.c4.g0.p200;
 
 import java.util.*;
 
+/**
+ * 200 - Rare Order
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=136
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);

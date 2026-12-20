@@ -13,7 +13,7 @@ import java.util.stream.Stream;
 /**
  * 11130 - Billiard bounces
  * Time limit: 3.000 seconds
- * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2071#google_vignette
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=2071
  */
 public class Main {
     private static final String EOF_LINE = "0 0 0 0 0";

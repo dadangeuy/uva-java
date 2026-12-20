@@ -7,6 +7,11 @@ import java.util.Arrays;
 import java.util.LinkedList;
 import java.util.List;
 
+/**
+ * 11577 - Letter Frequency
+ * Time limit: 1.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=2624
+ */
 public class Main {
     private static BufferedReader in;
     private static StringBuilder out;

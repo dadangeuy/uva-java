@@ -2,6 +2,11 @@ package uva.uhunt.c3.g0.p10340;
 
 import java.util.Scanner;
 
+/**
+ * 10340 - All in All
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1281
+ */
 public class Main {
     public static void main(String... args) {
         Scanner in = new Scanner(System.in);
