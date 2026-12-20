@@ -8,145 +8,145 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | 0/85 | 0/249 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 0/79 | 0/204 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 0/106 | 0/327 |
-| [Chapter 4: Graph](#chapter-4-graph) | 0/88 | 0/253 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | 77/95 | 81/265 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 64/84 | 90/223 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 98/118 | 100/355 |
+| [Chapter 4: Graph](#chapter-4-graph) | 84/99 | 91/275 |
 
 ### Topic
 
 | Chapter | Topic | Completed | Completed (ALL) |
 | - | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [I/O + Sequences Only](#io--sequences-only) | 0/3 | 0/5 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Repetition Only](#repetition-only) | 0/3 | 0/4 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 0/3 | 0/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 0/3 | 0/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Function](#function) | 0/3 | 0/3 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 0/3 | 0/4 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 0/3 | 0/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 0/3 | 0/10 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 0/3 | 0/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 0/4 | 0/12 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 0/4 | 0/7 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 0/4 | 0/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Harder (more tedious)](#game-others-harder-more-tedious) | 0/3 | 0/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Easier](#interesting-real-life-problems-easier) | 0/3 | 0/10 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 0/3 | 0/10 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Harder (more tedious)](#interesting-real-life-problems-harder-more-tedious) | 0/4 | 0/16 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Easier](#time-easier) | 0/3 | 0/13 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Harder](#time-harder) | 0/3 | 0/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Roman Numerals](#roman-numerals) | 0/5 | 0/5 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Easier](#cipherencodeencryptdecodedecrypt-easier) | 0/4 | 0/18 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Medium](#cipherencodeencryptdecodedecrypt-medium) | 0/3 | 0/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Input Parsing (Iterative)](#input-parsing-iterative) | 0/4 | 0/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Output Formatting, Easier](#output-formatting-easier) | 0/4 | 0/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Easier](#time-waster-problems-easier) | 0/3 | 0/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Harder](#time-waster-problems-harder) | 0/4 | 0/14 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Medium](#1d-array-manipulation-medium) | 0/3 | 0/15 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Harder](#1d-array-manipulation-harder) | 0/4 | 0/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Easier](#2d-array-manipulation-easier) | 0/3 | 0/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Harder](#2d-array-manipulation-harder) | 0/3 | 0/10 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Easier](#sorting-easier) | 0/3 | 0/14 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Harder](#sorting-harder) | 0/3 | 0/9 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Sorting Problems](#special-sorting-problems) | 0/4 | 0/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Bit Manipulation](#bit-manipulation) | 0/4 | 0/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Big Integer](#big-integer) | 0/4 | 0/27 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Stack](#stack) | 0/3 | 0/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Stack-based Problems](#special-stack-based-problems) | 0/4 | 0/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [List/Queue/Deque](#listqueuedeque) | 0/3 | 0/9 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Priority Queue](#priority-queue) | 0/3 | 0/3 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), ASCII](#direct-addressing-table-dat-ascii) | 0/5 | 0/12 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), Others](#direct-addressing-table-dat-others) | 0/3 | 0/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (set)](#hash-table-set) | 0/3 | 0/3 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Easier](#hash-table-map-easier) | 0/3 | 0/8 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Harder](#hash-table-map-harder) | 0/3 | 0/5 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (set)](#balanced-bst-set) | 0/4 | 0/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (map)](#balanced-bst-map) | 0/3 | 0/5 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Order Statistics Tree](#order-statistics-tree) | 0/1 | 0/1 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Graph Data Structures Problems](#graph-data-structures-problems) | 0/4 | 0/5 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Union-Find Disjoint Sets](#union-find-disjoint-sets) | 0/3 | 0/9 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Tree-related Data Structures](#tree-related-data-structures) | 0/3 | 0/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Pre-calculate-able](#pre-calculate-able) | 0/4 | 0/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Two Nested Loops)](#iterative-two-nested-loops) | 0/3 | 0/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Easier)](#iterative-three-or-more-nested-loops-easier) | 0/4 | 0/12 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Harder)](#iterative-three-or-more-nested-loops-harder) | 0/4 | 0/17 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Permutation)](#iterative-permutation) | 0/4 | 0/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Combination)](#iterative-combination) | 0/4 | 0/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Try All Possible Answer(s)](#try-all-possible-answers) | 0/3 | 0/5 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Easier](#mathematical-simulation-complete-search-easier) | 0/3 | 0/20 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Harder](#mathematical-simulation-complete-search-harder) | 0/4 | 0/15 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Josephus Problem](#josephus-problem) | 0/4 | 0/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Easier)](#recursive-backtracking-easier) | 0/4 | 0/20 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Harder)](#recursive-backtracking-harder) | 0/4 | 0/18 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Binary Search](#binary-search) | 0/4 | 0/14 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Bisection Method and BSTA (Easier)](#bisection-method-and-bsta-easier) | 0/3 | 0/8 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Ternary Search and Others](#ternary-search-and-others) | 0/4 | 0/5 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Classical](#greedy-classical) | 0/4 | 0/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Easier](#greedy-involving-sorting-or-the-input-is-already-sorted-easier) | 0/4 | 0/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Harder](#greedy-involving-sorting-or-the-input-is-already-sorted-harder) | 0/4 | 0/5 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Priority Queue](#greedy-involving-priority-queue) | 0/3 | 0/3 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Easier](#greedy-non-classical-easier) | 0/4 | 0/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Harder](#greedy-non-classical-harder) | 0/4 | 0/17 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Max 1D/2D Range Sum](#max-1d2d-range-sum) | 0/4 | 0/14 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Longest Increasing Subsequence (LIS)](#longest-increasing-subsequence-lis) | 0/4 | 0/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [0-1 Knapsack (Subset-Sum)](#0-1-knapsack-subset-sum) | 0/4 | 0/16 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Coin-Change (CC)](#coin-change-cc) | 0/4 | 0/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Traveling-Salesman-Problem (TSP)](#traveling-salesman-problem-tsp) | 0/3 | 0/3 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 1](#dp-level-1) | 0/4 | 0/21 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 2](#dp-level-2) | 0/4 | 0/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Connected Components](#finding-connected-components) | 0/3 | 0/8 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Easier](#flood-fill-easier) | 0/4 | 0/10 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Harder](#flood-fill-harder) | 0/4 | 0/15 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Topological Sort](#topological-sort) | 0/3 | 0/5 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite or Cycle Check](#bipartite-or-cycle-check) | 0/3 | 0/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Articulation Points/Bridges](#finding-articulation-pointsbridges) | 0/4 | 0/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Strongly Connected Components](#finding-strongly-connected-components) | 0/4 | 0/5 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Ad Hoc Graph Traversal](#ad-hoc-graph-traversal) | 0/4 | 0/15 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Standard](#minimum-spanning-tree-standard) | 0/3 | 0/9 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Variants](#minimum-spanning-tree-variants) | 0/4 | 0/15 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Easier](#on-unweighted-graph-bfs-easier) | 0/4 | 0/12 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Harder](#on-unweighted-graph-bfs-harder) | 0/3 | 0/13 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Knight Moves](#knight-moves) | 0/4 | 0/4 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Easier](#on-weighted-graph-dijkstras-easier) | 0/3 | 0/4 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Harder](#on-weighted-graph-dijkstras-harder) | 0/3 | 0/17 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Small Graph (with Negative Cycle): Bellman-Ford](#on-small-graph-with-negative-cycle-bellman-ford) | 0/4 | 0/5 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall Standard Application (for APSP or SSSP on small graph)](#floyd-warshall-standard-application-for-apsp-or-sssp-on-small-graph) | 0/4 | 0/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall: Variants](#floyd-warshall-variants) | 0/4 | 0/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Shortest/Longest Paths on DAG](#shortestlongest-paths-on-dag) | 0/3 | 0/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [DP, Counting Paths in DAG, Easier](#dp-counting-paths-in-dag-easier) | 0/4 | 0/12 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Converting General Graph to DAG](#converting-general-graph-to-dag) | 0/4 | 0/19 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Tree](#tree) | 0/4 | 0/19 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite Graph](#bipartite-graph) | 0/4 | 0/6 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Eulerian Graph](#eulerian-graph) | 0/4 | 0/7 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [I/O + Sequences Only](#io--sequences-only) | 3/3 | 5/5 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Repetition Only](#repetition-only) | 3/3 | 4/4 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 2/3 | 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 2/3 | 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Function](#function) | 5/5 | 5/6 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 3/3 | 3/4 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 3/3 | 3/8 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 2/3 | 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 3/4 | 3/9 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 4/4 | 5/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 4/4 | 4/7 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 1/5 | 1/9 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Harder (more tedious)](#game-others-harder-more-tedious) | 4/5 | 4/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Easier](#interesting-real-life-problems-easier) | 2/4 | 2/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 2/4 | 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Harder (more tedious)](#interesting-real-life-problems-harder-more-tedious) | 4/4 | 4/17 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Easier](#time-easier) | 2/3 | 2/13 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Harder](#time-harder) | 2/4 | 2/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Roman Numerals](#roman-numerals) | 5/5 | 5/5 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Easier](#cipherencodeencryptdecodedecrypt-easier) | 4/4 | 4/18 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Medium](#cipherencodeencryptdecodedecrypt-medium) | 3/3 | 3/8 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Input Parsing (Iterative)](#input-parsing-iterative) | 3/4 | 3/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Output Formatting, Easier](#output-formatting-easier) | 3/4 | 3/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Easier](#time-waster-problems-easier) | 3/3 | 3/15 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Harder](#time-waster-problems-harder) | 5/5 | 5/15 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Medium](#1d-array-manipulation-medium) | 3/4 | 5/16 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Harder](#1d-array-manipulation-harder) | 4/4 | 6/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Easier](#2d-array-manipulation-easier) | 2/3 | 4/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Harder](#2d-array-manipulation-harder) | 3/3 | 5/10 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Easier](#sorting-easier) | 2/3 | 2/14 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Harder](#sorting-harder) | 2/3 | 6/10 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Sorting Problems](#special-sorting-problems) | 3/4 | 3/8 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Bit Manipulation](#bit-manipulation) | 2/4 | 2/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Big Integer](#big-integer) | 4/4 | 4/28 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Stack](#stack) | 1/3 | 3/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Stack-based Problems](#special-stack-based-problems) | 4/4 | 4/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [List/Queue/Deque](#listqueuedeque) | 1/3 | 4/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Priority Queue](#priority-queue) | 3/3 | 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), ASCII](#direct-addressing-table-dat-ascii) | 4/5 | 4/12 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), Others](#direct-addressing-table-dat-others) | 3/3 | 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (set)](#hash-table-set) | 3/4 | 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Easier](#hash-table-map-easier) | 2/4 | 2/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Harder](#hash-table-map-harder) | 3/3 | 5/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (set)](#balanced-bst-set) | 2/4 | 4/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (map)](#balanced-bst-map) | 3/3 | 5/7 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Order Statistics Tree](#order-statistics-tree) | 1/1 | 1/1 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Graph Data Structures Problems](#graph-data-structures-problems) | 1/4 | 2/5 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Union-Find Disjoint Sets](#union-find-disjoint-sets) | 4/4 | 5/12 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Tree-related Data Structures](#tree-related-data-structures) | 4/4 | 5/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Pre-calculate-able](#pre-calculate-able) | 4/4 | 4/10 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Two Nested Loops)](#iterative-two-nested-loops) | 3/4 | 3/15 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Easier)](#iterative-three-or-more-nested-loops-easier) | 2/4 | 2/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Harder)](#iterative-three-or-more-nested-loops-harder) | 4/5 | 4/19 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Permutation)](#iterative-permutation) | 4/4 | 4/9 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Combination)](#iterative-combination) | 4/4 | 4/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Try All Possible Answer(s)](#try-all-possible-answers) | 3/3 | 3/5 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Easier](#mathematical-simulation-complete-search-easier) | 3/3 | 3/22 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Harder](#mathematical-simulation-complete-search-harder) | 4/4 | 4/16 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Josephus Problem](#josephus-problem) | 4/4 | 4/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Easier)](#recursive-backtracking-easier) | 4/4 | 4/20 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Harder)](#recursive-backtracking-harder) | 4/4 | 4/18 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Binary Search](#binary-search) | 3/4 | 3/14 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Bisection Method and BSTA (Easier)](#bisection-method-and-bsta-easier) | 2/3 | 2/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Ternary Search and Others](#ternary-search-and-others) | 5/5 | 5/7 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Classical](#greedy-classical) | 3/4 | 3/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Easier](#greedy-involving-sorting-or-the-input-is-already-sorted-easier) | 4/4 | 5/9 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Harder](#greedy-involving-sorting-or-the-input-is-already-sorted-harder) | 4/4 | 4/7 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Priority Queue](#greedy-involving-priority-queue) | 3/4 | 3/4 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Easier](#greedy-non-classical-easier) | 3/6 | 3/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Harder](#greedy-non-classical-harder) | 4/4 | 4/17 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Max 1D/2D Range Sum](#max-1d2d-range-sum) | 1/4 | 1/14 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Longest Increasing Subsequence (LIS)](#longest-increasing-subsequence-lis) | 3/6 | 3/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [0-1 Knapsack (Subset-Sum)](#0-1-knapsack-subset-sum) | 4/4 | 5/16 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Coin-Change (CC)](#coin-change-cc) | 5/5 | 5/10 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Traveling-Salesman-Problem (TSP)](#traveling-salesman-problem-tsp) | 3/5 | 3/5 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 1](#dp-level-1) | 4/4 | 4/21 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 2](#dp-level-2) | 4/5 | 4/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Connected Components](#finding-connected-components) | 3/4 | 5/9 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Easier](#flood-fill-easier) | 4/5 | 4/11 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Harder](#flood-fill-harder) | 3/4 | 5/15 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Topological Sort](#topological-sort) | 4/4 | 5/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite or Cycle Check](#bipartite-or-cycle-check) | 2/3 | 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Articulation Points/Bridges](#finding-articulation-pointsbridges) | 3/4 | 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Strongly Connected Components](#finding-strongly-connected-components) | 5/5 | 5/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Ad Hoc Graph Traversal](#ad-hoc-graph-traversal) | 4/5 | 4/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Standard](#minimum-spanning-tree-standard) | 3/3 | 3/11 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Variants](#minimum-spanning-tree-variants) | 4/4 | 4/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Easier](#on-unweighted-graph-bfs-easier) | 2/4 | 2/12 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Harder](#on-unweighted-graph-bfs-harder) | 5/5 | 5/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Knight Moves](#knight-moves) | 4/4 | 4/4 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Easier](#on-weighted-graph-dijkstras-easier) | 2/4 | 2/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Harder](#on-weighted-graph-dijkstras-harder) | 3/3 | 4/20 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Small Graph (with Negative Cycle): Bellman-Ford](#on-small-graph-with-negative-cycle-bellman-ford) | 2/5 | 2/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall Standard Application (for APSP or SSSP on small graph)](#floyd-warshall-standard-application-for-apsp-or-sssp-on-small-graph) | 3/4 | 3/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall: Variants](#floyd-warshall-variants) | 4/5 | 4/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Shortest/Longest Paths on DAG](#shortestlongest-paths-on-dag) | 3/3 | 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [DP, Counting Paths in DAG, Easier](#dp-counting-paths-in-dag-easier) | 4/4 | 4/12 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Converting General Graph to DAG](#converting-general-graph-to-dag) | 4/4 | 4/19 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Tree](#tree) | 5/5 | 5/20 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite Graph](#bipartite-graph) | 4/4 | 4/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Eulerian Graph](#eulerian-graph) | 4/4 | 4/7 |
 
 ## Chapter 1: Introduction
 
 ### I/O + Sequences Only
 
-- [ ] 10071 - Back to High School Physics | [UVa](https://onlinejudge.org/external/100/10071.pdf), [uDebug](https://udebug.com/UVa/10071)
-- [ ] 11614 - Etruscan Warriors Never Play Chess | [UVa](https://onlinejudge.org/external/116/11614.pdf), [uDebug](https://udebug.com/UVa/11614)
-- [ ] 13025 - Back to the Past | [UVa](https://onlinejudge.org/external/130/13025.pdf), [uDebug](https://udebug.com/UVa/13025)
+- [x] 10071 - Back to High School Physics | [UVa](https://onlinejudge.org/external/100/10071.pdf), [uDebug](https://udebug.com/UVa/10071)
+- [x] 11614 - Etruscan Warriors Never Play Chess | [UVa](https://onlinejudge.org/external/116/11614.pdf), [uDebug](https://udebug.com/UVa/11614)
+- [x] 13025 - Back to the Past | [UVa](https://onlinejudge.org/external/130/13025.pdf), [uDebug](https://udebug.com/UVa/13025)
 
 #### Extra
 
-- [ ] 11805 - Bafana Bafana | [UVa](https://onlinejudge.org/external/118/11805.pdf), [uDebug](https://udebug.com/UVa/11805)
-- [ ] 12478 - Hardest Problem Ever (Easy) | [UVa](https://onlinejudge.org/external/124/12478.pdf), [uDebug](https://udebug.com/UVa/12478)
+- [x] 11805 - Bafana Bafana | [UVa](https://onlinejudge.org/external/118/11805.pdf), [uDebug](https://udebug.com/UVa/11805)
+- [x] 12478 - Hardest Problem Ever (Easy) | [UVa](https://onlinejudge.org/external/124/12478.pdf), [uDebug](https://udebug.com/UVa/12478)
 
 ### Repetition Only
 
-- [ ] 1124 - Celebrity Jeopardy | [UVa](https://onlinejudge.org/external/11/1124.pdf), [uDebug](https://udebug.com/UVa/1124)
-- [ ] 11044 - Searching for Nessy | [UVa](https://onlinejudge.org/external/110/11044.pdf), [uDebug](https://udebug.com/UVa/11044)
-- [ ] 11547 - Automatic Answer | [UVa](https://onlinejudge.org/external/115/11547.pdf), [uDebug](https://udebug.com/UVa/11547)
+- [x] 1124 - Celebrity Jeopardy | [UVa](https://onlinejudge.org/external/11/1124.pdf), [uDebug](https://udebug.com/UVa/1124)
+- [x] 11044 - Searching for Nessy | [UVa](https://onlinejudge.org/external/110/11044.pdf), [uDebug](https://udebug.com/UVa/11044)
+- [x] 11547 - Automatic Answer | [UVa](https://onlinejudge.org/external/115/11547.pdf), [uDebug](https://udebug.com/UVa/11547)
 
 #### Extra
 
-- [ ] 10055 - Hashmat the brave warrior | [UVa](https://onlinejudge.org/external/100/10055.pdf), [uDebug](https://udebug.com/UVa/10055)
+- [x] 10055 - Hashmat the brave warrior | [UVa](https://onlinejudge.org/external/100/10055.pdf), [uDebug](https://udebug.com/UVa/10055)
 
 ### Multiple Test Cases + Selection
 
 - [ ] 11172 - Relational Operators | [UVa](https://onlinejudge.org/external/111/11172.pdf), [uDebug](https://udebug.com/UVa/11172)
-- [ ] 12250 - Language Detection | [UVa](https://onlinejudge.org/external/122/12250.pdf), [uDebug](https://udebug.com/UVa/12250)
-- [ ] 12372 - Packing for Holiday | [UVa](https://onlinejudge.org/external/123/12372.pdf), [uDebug](https://udebug.com/UVa/12372)
+- [x] 12250 - Language Detection | [UVa](https://onlinejudge.org/external/122/12250.pdf), [uDebug](https://udebug.com/UVa/12250)
+- [x] 12372 - Packing for Holiday | [UVa](https://onlinejudge.org/external/123/12372.pdf), [uDebug](https://udebug.com/UVa/12372)
 
 #### Extra
 
@@ -161,9 +161,9 @@ https://uhunt.onlinejudge.org/
 
 ### Control Flow (solvable in under 7 minutes)
 
-- [ ] 11764 - Jumping Mario | [UVa](https://onlinejudge.org/external/117/11764.pdf), [uDebug](https://udebug.com/UVa/11764)
+- [x] 11764 - Jumping Mario | [UVa](https://onlinejudge.org/external/117/11764.pdf), [uDebug](https://udebug.com/UVa/11764)
 - [ ] 11799 - Horror Dash | [UVa](https://onlinejudge.org/external/117/11799.pdf), [uDebug](https://udebug.com/UVa/11799)
-- [ ] 12279 - Emoogle Balance | [UVa](https://onlinejudge.org/external/122/12279.pdf), [uDebug](https://udebug.com/UVa/12279)
+- [x] 12279 - Emoogle Balance | [UVa](https://onlinejudge.org/external/122/12279.pdf), [uDebug](https://udebug.com/UVa/12279)
 
 #### Extra
 
@@ -178,15 +178,21 @@ https://uhunt.onlinejudge.org/
 
 ### Function
 
-- [ ] 10424 - Love Calculator | [UVa](https://onlinejudge.org/external/104/10424.pdf), [uDebug](https://udebug.com/UVa/10424)
-- [ ] 11078 - Open Credit System | [UVa](https://onlinejudge.org/external/110/11078.pdf), [uDebug](https://udebug.com/UVa/11078)
-- [ ] 11332 - Summing Digits | [UVa](https://onlinejudge.org/external/113/11332.pdf), [uDebug](https://udebug.com/UVa/11332)
+- [x] 10424 - Love Calculator | [UVa](https://onlinejudge.org/external/104/10424.pdf), [uDebug](https://udebug.com/UVa/10424)
+- [x] 11078 - Open Credit System | [UVa](https://onlinejudge.org/external/110/11078.pdf), [uDebug](https://udebug.com/UVa/11078)
+- [x] 11332 - Summing Digits | [UVa](https://onlinejudge.org/external/113/11332.pdf), [uDebug](https://udebug.com/UVa/11332)
+- [x] 1709 - Amalgamated Artichokes | [UVa](https://onlinejudge.org/external/17/1709.pdf), [uDebug](https://udebug.com/UVa/1709)
+- [x] 11687 - Digits | [UVa](https://onlinejudge.org/external/116/11687.pdf), [uDebug](https://udebug.com/UVa/11687)
+
+#### Extra
+
+- [ ] 10550 - Combination Lock | [UVa](https://onlinejudge.org/external/105/10550.pdf), [uDebug](https://udebug.com/UVa/10550)
 
 ### 1D Array Manipulation, Easier
 
-- [ ] 1585 - Score | [UVa](https://onlinejudge.org/external/15/1585.pdf), [uDebug](https://udebug.com/UVa/1585)
-- [ ] 11679 - Sub-prime | [UVa](https://onlinejudge.org/external/116/11679.pdf), [uDebug](https://udebug.com/UVa/11679)
-- [ ] 12015 - Google is Feeling Lucky | [UVa](https://onlinejudge.org/external/120/12015.pdf), [uDebug](https://udebug.com/UVa/12015)
+- [x] 1585 - Score | [UVa](https://onlinejudge.org/external/15/1585.pdf), [uDebug](https://udebug.com/UVa/1585)
+- [x] 11679 - Sub-prime | [UVa](https://onlinejudge.org/external/116/11679.pdf), [uDebug](https://udebug.com/UVa/11679)
+- [x] 12015 - Google is Feeling Lucky | [UVa](https://onlinejudge.org/external/120/12015.pdf), [uDebug](https://udebug.com/UVa/12015)
 
 #### Extra
 
@@ -194,9 +200,9 @@ https://uhunt.onlinejudge.org/
 
 ### Easy
 
-- [ ] 12503 - Robot Instructions | [UVa](https://onlinejudge.org/external/125/12503.pdf), [uDebug](https://udebug.com/UVa/12503)
-- [ ] 12658 - Character Recognition? | [UVa](https://onlinejudge.org/external/126/12658.pdf), [uDebug](https://udebug.com/UVa/12658)
-- [ ] 12696 - Cabin Baggage | [UVa](https://onlinejudge.org/external/126/12696.pdf), [uDebug](https://udebug.com/UVa/12696)
+- [x] 12503 - Robot Instructions | [UVa](https://onlinejudge.org/external/125/12503.pdf), [uDebug](https://udebug.com/UVa/12503)
+- [x] 12658 - Character Recognition? | [UVa](https://onlinejudge.org/external/126/12658.pdf), [uDebug](https://udebug.com/UVa/12658)
+- [x] 12696 - Cabin Baggage | [UVa](https://onlinejudge.org/external/126/12696.pdf), [uDebug](https://udebug.com/UVa/12696)
 
 #### Extra
 
@@ -209,14 +215,15 @@ https://uhunt.onlinejudge.org/
 ### Still Easy
 
 - [ ] 11559 - Event Planning | [UVa](https://onlinejudge.org/external/115/11559.pdf), [uDebug](https://udebug.com/UVa/11559)
-- [ ] 11683 - Laser Sculpture | [UVa](https://onlinejudge.org/external/116/11683.pdf), [uDebug](https://udebug.com/UVa/11683)
-- [ ] 11786 - Global Raining at Bididibus | [UVa](https://onlinejudge.org/external/117/11786.pdf), [uDebug](https://udebug.com/UVa/11786)
+- [x] 11683 - Laser Sculpture | [UVa](https://onlinejudge.org/external/116/11683.pdf), [uDebug](https://udebug.com/UVa/11683)
+- [x] 11786 - Global Raining at Bididibus | [UVa](https://onlinejudge.org/external/117/11786.pdf), [uDebug](https://udebug.com/UVa/11786)
 
 #### Extra
 
 - [ ] 10114 - Loansome Car Buyer | [UVa](https://onlinejudge.org/external/101/10114.pdf), [uDebug](https://udebug.com/UVa/10114)
 - [ ] 10141 - Request for Proposal | [UVa](https://onlinejudge.org/external/101/10141.pdf), [uDebug](https://udebug.com/UVa/10141)
 - [ ] 10324 - Zeros and Ones | [UVa](https://onlinejudge.org/external/103/10324.pdf), [uDebug](https://udebug.com/UVa/10324)
+- [ ] 10919 - Prerequisites? | [UVa](https://onlinejudge.org/external/109/10919.pdf), [uDebug](https://udebug.com/UVa/10919)
 - [ ] 11586 - Train Tracks | [UVa](https://onlinejudge.org/external/115/11586.pdf), [uDebug](https://udebug.com/UVa/11586)
 - [ ] 11661 - Burger Time? | [UVa](https://onlinejudge.org/external/116/11661.pdf), [uDebug](https://udebug.com/UVa/11661)
 - [ ] 12614 - Earn for Future | [UVa](https://onlinejudge.org/external/126/12614.pdf), [uDebug](https://udebug.com/UVa/12614)
@@ -225,8 +232,9 @@ https://uhunt.onlinejudge.org/
 ### Medium
 
 - [ ] 11507 - Bender B. Rodríguez Problem | [UVa](https://onlinejudge.org/external/115/11507.pdf), [uDebug](https://udebug.com/UVa/11507)
-- [ ] 12157 - Tariff Plan | [UVa](https://onlinejudge.org/external/121/12157.pdf), [uDebug](https://udebug.com/UVa/12157)
-- [ ] 12643 - Tennis Rounds | [UVa](https://onlinejudge.org/external/126/12643.pdf), [uDebug](https://udebug.com/UVa/12643)
+- [x] 12157 - Tariff Plan | [UVa](https://onlinejudge.org/external/121/12157.pdf), [uDebug](https://udebug.com/UVa/12157)
+- [x] 12643 - Tennis Rounds | [UVa](https://onlinejudge.org/external/126/12643.pdf), [uDebug](https://udebug.com/UVa/12643)
+- [x] 12545 - Bits Equalizer | [UVa](https://onlinejudge.org/external/125/12545.pdf), [uDebug](https://udebug.com/UVa/12545)
 
 #### Extra
 
@@ -238,17 +246,17 @@ https://uhunt.onlinejudge.org/
 
 ### Game (Card)
 
-- [ ] 10646 - What is the Card? | [UVa](https://onlinejudge.org/external/106/10646.pdf), [uDebug](https://udebug.com/UVa/10646)
-- [ ] 10388 - Snap | [UVa](https://onlinejudge.org/external/103/10388.pdf), [uDebug](https://udebug.com/UVa/10388)
-- [ ] 11678 - Card's Exchange | [UVa](https://onlinejudge.org/external/116/11678.pdf), [uDebug](https://udebug.com/UVa/11678)
-- [ ] 12247 - Jollo | [UVa](https://onlinejudge.org/external/122/12247.pdf), [uDebug](https://udebug.com/UVa/12247)
+- [x] 10646 - What is the Card? | [UVa](https://onlinejudge.org/external/106/10646.pdf), [uDebug](https://udebug.com/UVa/10646)
+- [x] 10388 - Snap | [UVa](https://onlinejudge.org/external/103/10388.pdf), [uDebug](https://udebug.com/UVa/10388)
+- [x] 11678 - Card's Exchange | [UVa](https://onlinejudge.org/external/116/11678.pdf), [uDebug](https://udebug.com/UVa/11678)
+- [x] 12247 - Jollo | [UVa](https://onlinejudge.org/external/122/12247.pdf), [uDebug](https://udebug.com/UVa/12247)
 
 #### Extra
 
 - [ ] 162 - Beggar My Neighbour | [UVa](https://onlinejudge.org/external/1/162.pdf), [uDebug](https://udebug.com/UVa/162)
 - [ ] 462 - Bridge Hand Evaluator | [UVa](https://onlinejudge.org/external/4/462.pdf), [uDebug](https://udebug.com/UVa/462)
 - [ ] 555 - Bridge Hands | [UVa](https://onlinejudge.org/external/5/555.pdf), [uDebug](https://udebug.com/UVa/555)
-- [ ] 10205 - Stack 'em Up | [UVa](https://onlinejudge.org/external/102/10205.pdf), [uDebug](https://udebug.com/UVa/10205)
+- [x] 10205 - Stack 'em Up | [UVa](https://onlinejudge.org/external/102/10205.pdf), [uDebug](https://udebug.com/UVa/10205)
 - [ ] 10315 - Poker Hands | [UVa](https://onlinejudge.org/external/103/10315.pdf), [uDebug](https://udebug.com/UVa/10315)
 - [ ] 11225 - Tarot scores | [UVa](https://onlinejudge.org/external/112/11225.pdf), [uDebug](https://udebug.com/UVa/11225)
 - [ ] 12366 - King's Poker | [UVa](https://onlinejudge.org/external/123/12366.pdf), [uDebug](https://udebug.com/UVa/12366)
@@ -256,10 +264,10 @@ https://uhunt.onlinejudge.org/
 
 ### Game (Chess)
 
-- [ ] 278 - Chess | [UVa](https://onlinejudge.org/external/2/278.pdf), [uDebug](https://udebug.com/UVa/278)
-- [ ] 255 - Correct Move | [UVa](https://onlinejudge.org/external/2/255.pdf), [uDebug](https://udebug.com/UVa/255)
-- [ ] 696 - How Many Knights | [UVa](https://onlinejudge.org/external/6/696.pdf), [uDebug](https://udebug.com/UVa/696)
-- [ ] 10284 - Chessboard in FEN | [UVa](https://onlinejudge.org/external/102/10284.pdf), [uDebug](https://udebug.com/UVa/10284)
+- [x] 278 - Chess | [UVa](https://onlinejudge.org/external/2/278.pdf), [uDebug](https://udebug.com/UVa/278)
+- [x] 255 - Correct Move | [UVa](https://onlinejudge.org/external/2/255.pdf), [uDebug](https://udebug.com/UVa/255)
+- [x] 696 - How Many Knights | [UVa](https://onlinejudge.org/external/6/696.pdf), [uDebug](https://udebug.com/UVa/696)
+- [x] 10284 - Chessboard in FEN | [UVa](https://onlinejudge.org/external/102/10284.pdf), [uDebug](https://udebug.com/UVa/10284)
 
 #### Extra
 
@@ -271,8 +279,9 @@ https://uhunt.onlinejudge.org/
 
 - [ ] 10189 - Minesweeper | [UVa](https://onlinejudge.org/external/101/10189.pdf), [uDebug](https://udebug.com/UVa/10189)
 - [ ] 489 - Hangman Judge | [UVa](https://onlinejudge.org/external/4/489.pdf), [uDebug](https://udebug.com/UVa/489)
-- [ ] 947 - Master Mind Helper | [UVa](https://onlinejudge.org/external/9/947.pdf), [uDebug](https://udebug.com/UVa/947)
+- [x] 947 - Master Mind Helper | [UVa](https://onlinejudge.org/external/9/947.pdf), [uDebug](https://udebug.com/UVa/947)
 - [ ] 11459 - Snakes and Ladders | [UVa](https://onlinejudge.org/external/114/11459.pdf), [uDebug](https://udebug.com/UVa/11459)
+- [ ] 10530 - Guessing Game | [UVa](https://onlinejudge.org/external/105/10530.pdf), [uDebug](https://udebug.com/UVa/10530)
 
 #### Extra
 
@@ -283,9 +292,11 @@ https://uhunt.onlinejudge.org/
 
 ### Game (Others), Harder (more tedious)
 
-- [ ] 584 - Bowling | [UVa](https://onlinejudge.org/external/5/584.pdf), [uDebug](https://udebug.com/UVa/584)
-- [ ] 10813 - Traditional BINGO | [UVa](https://onlinejudge.org/external/108/10813.pdf), [uDebug](https://udebug.com/UVa/10813)
-- [ ] 11013 - Get Straight | [UVa](https://onlinejudge.org/external/110/11013.pdf), [uDebug](https://udebug.com/UVa/11013)
+- [ ] 10903 - Rock-Paper-Scissors Tournament | [UVa](https://onlinejudge.org/external/109/10903.pdf), [uDebug](https://udebug.com/UVa/10903)
+- [x] 584 - Bowling | [UVa](https://onlinejudge.org/external/5/584.pdf), [uDebug](https://udebug.com/UVa/584)
+- [x] 10813 - Traditional BINGO | [UVa](https://onlinejudge.org/external/108/10813.pdf), [uDebug](https://udebug.com/UVa/10813)
+- [x] 11013 - Get Straight | [UVa](https://onlinejudge.org/external/110/11013.pdf), [uDebug](https://udebug.com/UVa/11013)
+- [x] 10363 - Tic Tac Toe | [UVa](https://onlinejudge.org/external/103/10363.pdf), [uDebug](https://udebug.com/UVa/10363)
 
 #### Extra
 
@@ -297,16 +308,19 @@ https://uhunt.onlinejudge.org/
 - [ ] 339 - SameGame Simulation | [UVa](https://onlinejudge.org/external/3/339.pdf), [uDebug](https://udebug.com/UVa/339)
 - [ ] 379 - HI-Q | [UVa](https://onlinejudge.org/external/3/379.pdf), [uDebug](https://udebug.com/UVa/379)
 - [ ] 647 - Chutes and Ladders | [UVa](https://onlinejudge.org/external/6/647.pdf), [uDebug](https://udebug.com/UVa/647)
+- [ ] 10443 - Rock, Scissors, Paper | [UVa](https://onlinejudge.org/external/104/10443.pdf), [uDebug](https://udebug.com/UVa/10443)
 
 ### Interesting Real Life Problems, Easier
 
+- [ ] 10082 - WERTYU | [UVa](https://onlinejudge.org/external/100/10082.pdf), [uDebug](https://udebug.com/UVa/10082)
 - [ ] 637 - Booklet Printing | [UVa](https://onlinejudge.org/external/6/637.pdf), [uDebug](https://udebug.com/UVa/637)
-- [ ] 1586 - Molar mass | [UVa](https://onlinejudge.org/external/15/1586.pdf), [uDebug](https://udebug.com/UVa/1586)
-- [ ] 13151 - Rational Grading | [UVa](https://onlinejudge.org/external/131/13151.pdf), [uDebug](https://udebug.com/UVa/13151)
+- [x] 1586 - Molar mass | [UVa](https://onlinejudge.org/external/15/1586.pdf), [uDebug](https://udebug.com/UVa/1586)
+- [x] 13151 - Rational Grading | [UVa](https://onlinejudge.org/external/131/13151.pdf), [uDebug](https://udebug.com/UVa/13151)
 
 #### Extra
 
 - [ ] 362 - 18,000 Seconds Remaining | [UVa](https://onlinejudge.org/external/3/362.pdf), [uDebug](https://udebug.com/UVa/362)
+- [ ] 10554 - Calories from Fat | [UVa](https://onlinejudge.org/external/105/10554.pdf), [uDebug](https://udebug.com/UVa/10554)
 - [ ] 11530 - SMS Typing | [UVa](https://onlinejudge.org/external/115/11530.pdf), [uDebug](https://udebug.com/UVa/11530)
 - [ ] 11744 - Parallel Carry Adder | [UVa](https://onlinejudge.org/external/117/11744.pdf), [uDebug](https://udebug.com/UVa/11744)
 - [ ] 11945 - Financial Management | [UVa](https://onlinejudge.org/external/119/11945.pdf), [uDebug](https://udebug.com/UVa/11945)
@@ -317,8 +331,9 @@ https://uhunt.onlinejudge.org/
 ### Interesting Real Life Problems, Medium
 
 - [ ] 161 - Traffic Lights | [UVa](https://onlinejudge.org/external/1/161.pdf), [uDebug](https://udebug.com/UVa/161)
-- [ ] 10528 - Major Scales | [UVa](https://onlinejudge.org/external/105/10528.pdf), [uDebug](https://udebug.com/UVa/10528)
-- [ ] 11736 - Debugging RAM | [UVa](https://onlinejudge.org/external/117/11736.pdf), [uDebug](https://udebug.com/UVa/11736)
+- [x] 10528 - Major Scales | [UVa](https://onlinejudge.org/external/105/10528.pdf), [uDebug](https://udebug.com/UVa/10528)
+- [x] 11736 - Debugging RAM | [UVa](https://onlinejudge.org/external/117/11736.pdf), [uDebug](https://udebug.com/UVa/11736)
+- [ ] 10812 - Beat the Spread | [UVa](https://onlinejudge.org/external/108/10812.pdf), [uDebug](https://udebug.com/UVa/10812)
 
 #### Extra
 
@@ -332,10 +347,10 @@ https://uhunt.onlinejudge.org/
 
 ### Interesting Real Life Problems, Harder (more tedious)
 
-- [ ] 706 - LC-Display | [UVa](https://onlinejudge.org/external/7/706.pdf), [uDebug](https://udebug.com/UVa/706)
-- [ ] 1061 - Consanguine Calculations | [UVa](https://onlinejudge.org/external/10/1061.pdf), [uDebug](https://udebug.com/UVa/1061)
-- [ ] 1091 - Barcodes | [UVa](https://onlinejudge.org/external/10/1091.pdf), [uDebug](https://udebug.com/UVa/1091)
-- [ ] 11279 - Keyboard Comparison | [UVa](https://onlinejudge.org/external/112/11279.pdf), [uDebug](https://udebug.com/UVa/11279)
+- [x] 706 - LC-Display | [UVa](https://onlinejudge.org/external/7/706.pdf), [uDebug](https://udebug.com/UVa/706)
+- [x] 1061 - Consanguine Calculations | [UVa](https://onlinejudge.org/external/10/1061.pdf), [uDebug](https://udebug.com/UVa/1061)
+- [x] 1091 - Barcodes | [UVa](https://onlinejudge.org/external/10/1091.pdf), [uDebug](https://udebug.com/UVa/1091)
+- [x] 11279 - Keyboard Comparison | [UVa](https://onlinejudge.org/external/112/11279.pdf), [uDebug](https://udebug.com/UVa/11279)
 
 #### Extra
 
@@ -347,6 +362,7 @@ https://uhunt.onlinejudge.org/
 - [ ] 448 - OOPS | [UVa](https://onlinejudge.org/external/4/448.pdf), [uDebug](https://udebug.com/UVa/448)
 - [ ] 449 - Majoring in Scales | [UVa](https://onlinejudge.org/external/4/449.pdf), [uDebug](https://udebug.com/UVa/449)
 - [ ] 538 - Balancing Bank Accounts | [UVa](https://onlinejudge.org/external/5/538.pdf), [uDebug](https://udebug.com/UVa/538)
+- [ ] 10415 - Eb Alto Saxophone Player | [UVa](https://onlinejudge.org/external/104/10415.pdf), [uDebug](https://udebug.com/UVa/10415)
 - [ ] 10659 - Fitting Text into Slides | [UVa](https://onlinejudge.org/external/106/10659.pdf), [uDebug](https://udebug.com/UVa/10659)
 - [ ] 11223 - O: dah, dah, dah | [UVa](https://onlinejudge.org/external/112/11223.pdf), [uDebug](https://udebug.com/UVa/11223)
 - [ ] 12342 - Tax Calculator | [UVa](https://onlinejudge.org/external/123/12342.pdf), [uDebug](https://udebug.com/UVa/12342)
@@ -355,8 +371,8 @@ https://uhunt.onlinejudge.org/
 ### Time, Easier
 
 - [ ] 579 - Clock Hands | [UVa](https://onlinejudge.org/external/5/579.pdf), [uDebug](https://udebug.com/UVa/579)
-- [ ] 12136 - Schedule of a Married Man | [UVa](https://onlinejudge.org/external/121/12136.pdf), [uDebug](https://udebug.com/UVa/12136)
-- [ ] 12148 - Electricity | [UVa](https://onlinejudge.org/external/121/12148.pdf), [uDebug](https://udebug.com/UVa/12148)
+- [x] 12136 - Schedule of a Married Man | [UVa](https://onlinejudge.org/external/121/12136.pdf), [uDebug](https://udebug.com/UVa/12136)
+- [x] 12148 - Electricity | [UVa](https://onlinejudge.org/external/121/12148.pdf), [uDebug](https://udebug.com/UVa/12148)
 
 #### Extra
 
@@ -373,9 +389,10 @@ https://uhunt.onlinejudge.org/
 
 ### Time, Harder
 
-- [ ] 10942 - Can of Beans | [UVa](https://onlinejudge.org/external/109/10942.pdf), [uDebug](https://udebug.com/UVa/10942)
+- [ ] 10371 - Time Zones | [UVa](https://onlinejudge.org/external/103/10371.pdf), [uDebug](https://udebug.com/UVa/10371)
+- [x] 10942 - Can of Beans | [UVa](https://onlinejudge.org/external/109/10942.pdf), [uDebug](https://udebug.com/UVa/10942)
 - [ ] 11947 - Cancer or Scorpio | [UVa](https://onlinejudge.org/external/119/11947.pdf), [uDebug](https://udebug.com/UVa/11947)
-- [ ] 12822 - Extraordinarily large LED | [UVa](https://onlinejudge.org/external/128/12822.pdf), [uDebug](https://udebug.com/UVa/12822)
+- [x] 12822 - Extraordinarily large LED | [UVa](https://onlinejudge.org/external/128/12822.pdf), [uDebug](https://udebug.com/UVa/12822)
 
 #### Extra
 
@@ -390,18 +407,18 @@ https://uhunt.onlinejudge.org/
 
 ### Roman Numerals
 
-- [ ] 759 - The Return of the Roman Empire | [UVa](https://onlinejudge.org/external/7/759.pdf), [uDebug](https://udebug.com/UVa/759)
-- [ ] 185 - Roman Numerals | [UVa](https://onlinejudge.org/external/1/185.pdf), [uDebug](https://udebug.com/UVa/185)
-- [ ] 344 - Roman Digititis | [UVa](https://onlinejudge.org/external/3/344.pdf), [uDebug](https://udebug.com/UVa/344)
-- [ ] 11616 - Roman Numerals | [UVa](https://onlinejudge.org/external/116/11616.pdf), [uDebug](https://udebug.com/UVa/11616)
-- [ ] 12397 - Roman Numerals | [UVa](https://onlinejudge.org/external/123/12397.pdf), [uDebug](https://udebug.com/UVa/12397)
+- [x] 759 - The Return of the Roman Empire | [UVa](https://onlinejudge.org/external/7/759.pdf), [uDebug](https://udebug.com/UVa/759)
+- [x] 185 - Roman Numerals | [UVa](https://onlinejudge.org/external/1/185.pdf), [uDebug](https://udebug.com/UVa/185)
+- [x] 344 - Roman Digititis | [UVa](https://onlinejudge.org/external/3/344.pdf), [uDebug](https://udebug.com/UVa/344)
+- [x] 11616 - Roman Numerals | [UVa](https://onlinejudge.org/external/116/11616.pdf), [uDebug](https://udebug.com/UVa/11616)
+- [x] 12397 - Roman Numerals | [UVa](https://onlinejudge.org/external/123/12397.pdf), [uDebug](https://udebug.com/UVa/12397)
 
 ### Cipher/Encode/Encrypt/Decode/Decrypt, Easier
 
-- [ ] 13145 - Wuymul Wixcha | [UVa](https://onlinejudge.org/external/131/13145.pdf), [uDebug](https://udebug.com/UVa/13145)
-- [ ] 10851 - 2D Hieroglyphs decoder | [UVa](https://onlinejudge.org/external/108/10851.pdf), [uDebug](https://udebug.com/UVa/10851)
-- [ ] 11278 - One-Handed Typist | [UVa](https://onlinejudge.org/external/112/11278.pdf), [uDebug](https://udebug.com/UVa/11278)
-- [ ] 12896 - Mobile SMS | [UVa](https://onlinejudge.org/external/128/12896.pdf), [uDebug](https://udebug.com/UVa/12896)
+- [x] 13145 - Wuymul Wixcha | [UVa](https://onlinejudge.org/external/131/13145.pdf), [uDebug](https://udebug.com/UVa/13145)
+- [x] 10851 - 2D Hieroglyphs decoder | [UVa](https://onlinejudge.org/external/108/10851.pdf), [uDebug](https://udebug.com/UVa/10851)
+- [x] 11278 - One-Handed Typist | [UVa](https://onlinejudge.org/external/112/11278.pdf), [uDebug](https://udebug.com/UVa/11278)
+- [x] 12896 - Mobile SMS | [UVa](https://onlinejudge.org/external/128/12896.pdf), [uDebug](https://udebug.com/UVa/12896)
 
 #### Extra
 
@@ -422,9 +439,9 @@ https://uhunt.onlinejudge.org/
 
 ### Cipher/Encode/Encrypt/Decode/Decrypt, Medium
 
-- [ ] 245 - Uncompress | [UVa](https://onlinejudge.org/external/2/245.pdf), [uDebug](https://udebug.com/UVa/245)
-- [ ] 492 - Pig Latin | [UVa](https://onlinejudge.org/external/4/492.pdf), [uDebug](https://udebug.com/UVa/492)
-- [ ] 11787 - Numeral Hieroglyphs | [UVa](https://onlinejudge.org/external/117/11787.pdf), [uDebug](https://udebug.com/UVa/11787)
+- [x] 245 - Uncompress | [UVa](https://onlinejudge.org/external/2/245.pdf), [uDebug](https://udebug.com/UVa/245)
+- [x] 492 - Pig Latin | [UVa](https://onlinejudge.org/external/4/492.pdf), [uDebug](https://udebug.com/UVa/492)
+- [x] 11787 - Numeral Hieroglyphs | [UVa](https://onlinejudge.org/external/117/11787.pdf), [uDebug](https://udebug.com/UVa/11787)
 
 #### Extra
 
@@ -437,9 +454,9 @@ https://uhunt.onlinejudge.org/
 ### Input Parsing (Iterative)
 
 - [ ] 11878 - Homework Checker | [UVa](https://onlinejudge.org/external/118/11878.pdf), [uDebug](https://udebug.com/UVa/11878)
-- [ ] 397 - Equation Elation | [UVa](https://onlinejudge.org/external/3/397.pdf), [uDebug](https://udebug.com/UVa/397)
-- [ ] 1200 - A DP Problem | [UVa](https://onlinejudge.org/external/12/1200.pdf), [uDebug](https://udebug.com/UVa/1200)
-- [ ] 10906 - Strange Integration | [UVa](https://onlinejudge.org/external/109/10906.pdf), [uDebug](https://udebug.com/UVa/10906)
+- [x] 397 - Equation Elation | [UVa](https://onlinejudge.org/external/3/397.pdf), [uDebug](https://udebug.com/UVa/397)
+- [x] 1200 - A DP Problem | [UVa](https://onlinejudge.org/external/12/1200.pdf), [uDebug](https://udebug.com/UVa/1200)
+- [x] 10906 - Strange Integration | [UVa](https://onlinejudge.org/external/109/10906.pdf), [uDebug](https://udebug.com/UVa/10906)
 
 #### Extra
 
@@ -457,9 +474,9 @@ https://uhunt.onlinejudge.org/
 ### Output Formatting, Easier
 
 - [ ] 488 - Triangle Wave | [UVa](https://onlinejudge.org/external/4/488.pdf), [uDebug](https://udebug.com/UVa/488)
-- [ ] 1605 - Building for UN | [UVa](https://onlinejudge.org/external/16/1605.pdf), [uDebug](https://udebug.com/UVa/1605)
-- [ ] 10500 - Robot maps | [UVa](https://onlinejudge.org/external/105/10500.pdf), [uDebug](https://udebug.com/UVa/10500)
-- [ ] 12364 - In Braille | [UVa](https://onlinejudge.org/external/123/12364.pdf), [uDebug](https://udebug.com/UVa/12364)
+- [x] 1605 - Building for UN | [UVa](https://onlinejudge.org/external/16/1605.pdf), [uDebug](https://udebug.com/UVa/1605)
+- [x] 10500 - Robot maps | [UVa](https://onlinejudge.org/external/105/10500.pdf), [uDebug](https://udebug.com/UVa/10500)
+- [x] 12364 - In Braille | [UVa](https://onlinejudge.org/external/123/12364.pdf), [uDebug](https://udebug.com/UVa/12364)
 
 #### Extra
 
@@ -476,9 +493,9 @@ https://uhunt.onlinejudge.org/
 
 ### Time Waster Problems, Easier
 
-- [ ] 11638 - Temperature Monitoring | [UVa](https://onlinejudge.org/external/116/11638.pdf), [uDebug](https://udebug.com/UVa/11638)
-- [ ] 12085 - Mobile Casanova | [UVa](https://onlinejudge.org/external/120/12085.pdf), [uDebug](https://udebug.com/UVa/12085)
-- [ ] 12608 - Garbage Collection | [UVa](https://onlinejudge.org/external/126/12608.pdf), [uDebug](https://udebug.com/UVa/12608)
+- [x] 11638 - Temperature Monitoring | [UVa](https://onlinejudge.org/external/116/11638.pdf), [uDebug](https://udebug.com/UVa/11638)
+- [x] 12085 - Mobile Casanova | [UVa](https://onlinejudge.org/external/120/12085.pdf), [uDebug](https://udebug.com/UVa/12085)
+- [x] 12608 - Garbage Collection | [UVa](https://onlinejudge.org/external/126/12608.pdf), [uDebug](https://udebug.com/UVa/12608)
 
 #### Extra
 
@@ -490,16 +507,18 @@ https://uhunt.onlinejudge.org/
 - [ ] 10028 - Demerit Points | [UVa](https://onlinejudge.org/external/100/10028.pdf), [uDebug](https://udebug.com/UVa/10028)
 - [ ] 10033 - Interpreter | [UVa](https://onlinejudge.org/external/100/10033.pdf), [uDebug](https://udebug.com/UVa/10033)
 - [ ] 10134 - AutoFish | [UVa](https://onlinejudge.org/external/101/10134.pdf), [uDebug](https://udebug.com/UVa/10134)
+- [ ] 10281 - Average Speed | [UVa](https://onlinejudge.org/external/102/10281.pdf), [uDebug](https://udebug.com/UVa/10281)
 - [ ] 10850 - The Gossipy Gossipers Gossip Gossips | [UVa](https://onlinejudge.org/external/108/10850.pdf), [uDebug](https://udebug.com/UVa/10850)
 - [ ] 12060 - All Integer Average | [UVa](https://onlinejudge.org/external/120/12060.pdf), [uDebug](https://udebug.com/UVa/12060)
 - [ ] 12700 - Banglawash | [UVa](https://onlinejudge.org/external/127/12700.pdf), [uDebug](https://udebug.com/UVa/12700)
 
 ### Time Waster Problems, Harder
 
-- [ ] 10188 - Automated Judge Script | [UVa](https://onlinejudge.org/external/101/10188.pdf), [uDebug](https://udebug.com/UVa/10188)
-- [ ] 405 - Message Routing | [UVa](https://onlinejudge.org/external/4/405.pdf), [uDebug](https://udebug.com/UVa/405)
-- [ ] 11717 - Energy Saving Microcontroller | [UVa](https://onlinejudge.org/external/117/11717.pdf), [uDebug](https://udebug.com/UVa/11717)
-- [ ] 12280 - A Digital Satire of Digital Age | [UVa](https://onlinejudge.org/external/122/12280.pdf), [uDebug](https://udebug.com/UVa/12280)
+- [x] 10188 - Automated Judge Script | [UVa](https://onlinejudge.org/external/101/10188.pdf), [uDebug](https://udebug.com/UVa/10188)
+- [x] 405 - Message Routing | [UVa](https://onlinejudge.org/external/4/405.pdf), [uDebug](https://udebug.com/UVa/405)
+- [x] 11717 - Energy Saving Microcontroller | [UVa](https://onlinejudge.org/external/117/11717.pdf), [uDebug](https://udebug.com/UVa/11717)
+- [x] 12280 - A Digital Satire of Digital Age | [UVa](https://onlinejudge.org/external/122/12280.pdf), [uDebug](https://udebug.com/UVa/12280)
+- [x] 1721 - Window Manager | [UVa](https://onlinejudge.org/external/17/1721.pdf), [uDebug](https://udebug.com/UVa/1721)
 
 #### Extra
 
@@ -518,14 +537,15 @@ https://uhunt.onlinejudge.org/
 
 ### 1D Array Manipulation, Medium
 
-- [ ] 12150 - Pole Position | [UVa](https://onlinejudge.org/external/121/12150.pdf), [uDebug](https://udebug.com/UVa/12150)
+- [x] 10038 - Jolly Jumpers | [UVa](https://onlinejudge.org/external/100/10038.pdf), [uDebug](https://udebug.com/UVa/10038)
+- [x] 12150 - Pole Position | [UVa](https://onlinejudge.org/external/121/12150.pdf), [uDebug](https://udebug.com/UVa/12150)
 - [ ] 12356 - Army Buddies | [UVa](https://onlinejudge.org/external/123/12356.pdf), [uDebug](https://udebug.com/UVa/12356)
-- [ ] 13181 - Sleeping in hostels | [UVa](https://onlinejudge.org/external/131/13181.pdf), [uDebug](https://udebug.com/UVa/13181)
+- [x] 13181 - Sleeping in hostels | [UVa](https://onlinejudge.org/external/131/13181.pdf), [uDebug](https://udebug.com/UVa/13181)
 
 #### Extra
 
-- [ ] 414 - Machined Surfaces | [UVa](https://onlinejudge.org/external/4/414.pdf), [uDebug](https://udebug.com/UVa/414)
-- [ ] 482 - Permutation Arrays | [UVa](https://onlinejudge.org/external/4/482.pdf), [uDebug](https://udebug.com/UVa/482)
+- [x] 414 - Machined Surfaces | [UVa](https://onlinejudge.org/external/4/414.pdf), [uDebug](https://udebug.com/UVa/414)
+- [x] 482 - Permutation Arrays | [UVa](https://onlinejudge.org/external/4/482.pdf), [uDebug](https://udebug.com/UVa/482)
 - [ ] 591 - Box of Bricks | [UVa](https://onlinejudge.org/external/5/591.pdf), [uDebug](https://udebug.com/UVa/591)
 - [ ] 10050 - Hartals | [UVa](https://onlinejudge.org/external/100/10050.pdf), [uDebug](https://udebug.com/UVa/10050)
 - [ ] 11192 - Group Reverse | [UVa](https://onlinejudge.org/external/111/11192.pdf), [uDebug](https://udebug.com/UVa/11192)
@@ -539,15 +559,15 @@ https://uhunt.onlinejudge.org/
 
 ### 1D Array Manipulation, Harder
 
-- [ ] 10978 - Let's Play Magic | [UVa](https://onlinejudge.org/external/109/10978.pdf), [uDebug](https://udebug.com/UVa/10978)
-- [ ] 11222 - Only I did it | [UVa](https://onlinejudge.org/external/112/11222.pdf), [uDebug](https://udebug.com/UVa/11222)
-- [ ] 12662 - Good Teacher | [UVa](https://onlinejudge.org/external/126/12662.pdf), [uDebug](https://udebug.com/UVa/12662)
-- [ ] 13048 - Burger Stand | [UVa](https://onlinejudge.org/external/130/13048.pdf), [uDebug](https://udebug.com/UVa/13048)
+- [x] 10978 - Let's Play Magic | [UVa](https://onlinejudge.org/external/109/10978.pdf), [uDebug](https://udebug.com/UVa/10978)
+- [x] 11222 - Only I did it | [UVa](https://onlinejudge.org/external/112/11222.pdf), [uDebug](https://udebug.com/UVa/11222)
+- [x] 12662 - Good Teacher | [UVa](https://onlinejudge.org/external/126/12662.pdf), [uDebug](https://udebug.com/UVa/12662)
+- [x] 13048 - Burger Stand | [UVa](https://onlinejudge.org/external/130/13048.pdf), [uDebug](https://udebug.com/UVa/13048)
 
 #### Extra
 
-- [ ] 230 - Borrowers | [UVa](https://onlinejudge.org/external/2/230.pdf), [uDebug](https://udebug.com/UVa/230)
-- [ ] 394 - Mapmaker | [UVa](https://onlinejudge.org/external/3/394.pdf), [uDebug](https://udebug.com/UVa/394)
+- [x] 230 - Borrowers | [UVa](https://onlinejudge.org/external/2/230.pdf), [uDebug](https://udebug.com/UVa/230)
+- [x] 394 - Mapmaker | [UVa](https://onlinejudge.org/external/3/394.pdf), [uDebug](https://udebug.com/UVa/394)
 - [ ] 467 - Synching Signals | [UVa](https://onlinejudge.org/external/4/467.pdf), [uDebug](https://udebug.com/UVa/467)
 - [ ] 665 - False Coin | [UVa](https://onlinejudge.org/external/6/665.pdf), [uDebug](https://udebug.com/UVa/665)
 - [ ] 946 - A Pile of Boxes | [UVa](https://onlinejudge.org/external/9/946.pdf), [uDebug](https://udebug.com/UVa/946)
@@ -557,14 +577,14 @@ https://uhunt.onlinejudge.org/
 ### 2D Array Manipulation, Easier
 
 - [ ] 11581 - Grid Successors | [UVa](https://onlinejudge.org/external/115/11581.pdf), [uDebug](https://udebug.com/UVa/11581)
-- [ ] 12187 - Brothers | [UVa](https://onlinejudge.org/external/121/12187.pdf), [uDebug](https://udebug.com/UVa/12187)
-- [ ] 12667 - Last Blood | [UVa](https://onlinejudge.org/external/126/12667.pdf), [uDebug](https://udebug.com/UVa/12667)
+- [x] 12187 - Brothers | [UVa](https://onlinejudge.org/external/121/12187.pdf), [uDebug](https://udebug.com/UVa/12187)
+- [x] 12667 - Last Blood | [UVa](https://onlinejudge.org/external/126/12667.pdf), [uDebug](https://udebug.com/UVa/12667)
 
 #### Extra
 
-- [ ] 541 - Error Correction | [UVa](https://onlinejudge.org/external/5/541.pdf), [uDebug](https://udebug.com/UVa/541)
+- [x] 541 - Error Correction | [UVa](https://onlinejudge.org/external/5/541.pdf), [uDebug](https://udebug.com/UVa/541)
 - [ ] 585 - Triangles | [UVa](https://onlinejudge.org/external/5/585.pdf), [uDebug](https://udebug.com/UVa/585)
-- [ ] 10703 - Free spots | [UVa](https://onlinejudge.org/external/107/10703.pdf), [uDebug](https://udebug.com/UVa/10703)
+- [x] 10703 - Free spots | [UVa](https://onlinejudge.org/external/107/10703.pdf), [uDebug](https://udebug.com/UVa/10703)
 - [ ] 10920 - Spiral Tap | [UVa](https://onlinejudge.org/external/109/10920.pdf), [uDebug](https://udebug.com/UVa/10920)
 - [ ] 11040 - Add bricks in the wall | [UVa](https://onlinejudge.org/external/110/11040.pdf), [uDebug](https://udebug.com/UVa/11040)
 - [ ] 11349 - Symmetric Matrix | [UVa](https://onlinejudge.org/external/113/11349.pdf), [uDebug](https://udebug.com/UVa/11349)
@@ -573,15 +593,15 @@ https://uhunt.onlinejudge.org/
 
 ### 2D Array Manipulation, Harder
 
-- [ ] 466 - Mirror Mirror | [UVa](https://onlinejudge.org/external/4/466.pdf), [uDebug](https://udebug.com/UVa/466)
-- [ ] 11360 - Have Fun with Matrices | [UVa](https://onlinejudge.org/external/113/11360.pdf), [uDebug](https://udebug.com/UVa/11360)
-- [ ] 12291 - Polyomino Composer | [UVa](https://onlinejudge.org/external/122/12291.pdf), [uDebug](https://udebug.com/UVa/12291)
+- [x] 466 - Mirror Mirror | [UVa](https://onlinejudge.org/external/4/466.pdf), [uDebug](https://udebug.com/UVa/466)
+- [x] 11360 - Have Fun with Matrices | [UVa](https://onlinejudge.org/external/113/11360.pdf), [uDebug](https://udebug.com/UVa/11360)
+- [x] 12291 - Polyomino Composer | [UVa](https://onlinejudge.org/external/122/12291.pdf), [uDebug](https://udebug.com/UVa/12291)
 
 #### Extra
 
-- [ ] 101 - The Blocks Problem | [UVa](https://onlinejudge.org/external/1/101.pdf), [uDebug](https://udebug.com/UVa/101)
+- [x] 101 - The Blocks Problem | [UVa](https://onlinejudge.org/external/1/101.pdf), [uDebug](https://udebug.com/UVa/101)
 - [ ] 434 - Matty's Blocks | [UVa](https://onlinejudge.org/external/4/434.pdf), [uDebug](https://udebug.com/UVa/434)
-- [ ] 512 - Spreadsheet Tracking | [UVa](https://onlinejudge.org/external/5/512.pdf), [uDebug](https://udebug.com/UVa/512)
+- [x] 512 - Spreadsheet Tracking | [UVa](https://onlinejudge.org/external/5/512.pdf), [uDebug](https://udebug.com/UVa/512)
 - [ ] 707 - Robbery | [UVa](https://onlinejudge.org/external/7/707.pdf), [uDebug](https://udebug.com/UVa/707)
 - [ ] 10016 - Flip-flop the Squarelotron | [UVa](https://onlinejudge.org/external/100/10016.pdf), [uDebug](https://udebug.com/UVa/10016)
 - [ ] 10855 - Rotated squares | [UVa](https://onlinejudge.org/external/108/10855.pdf), [uDebug](https://udebug.com/UVa/10855)
@@ -590,8 +610,8 @@ https://uhunt.onlinejudge.org/
 ### Sorting, Easier
 
 - [ ] 10107 - What is the Median? | [UVa](https://onlinejudge.org/external/101/10107.pdf), [uDebug](https://udebug.com/UVa/10107)
-- [ ] 12541 - Birthdates | [UVa](https://onlinejudge.org/external/125/12541.pdf), [uDebug](https://udebug.com/UVa/12541)
-- [ ] 12709 - Falling Ants | [UVa](https://onlinejudge.org/external/127/12709.pdf), [uDebug](https://udebug.com/UVa/12709)
+- [x] 12541 - Birthdates | [UVa](https://onlinejudge.org/external/125/12541.pdf), [uDebug](https://udebug.com/UVa/12541)
+- [x] 12709 - Falling Ants | [UVa](https://onlinejudge.org/external/127/12709.pdf), [uDebug](https://udebug.com/UVa/12709)
 
 #### Extra
 
@@ -609,37 +629,40 @@ https://uhunt.onlinejudge.org/
 
 ### Sorting, Harder
 
-- [ ] 1610 - Party Games | [UVa](https://onlinejudge.org/external/16/1610.pdf), [uDebug](https://udebug.com/UVa/1610)
+- [x] 1610 - Party Games | [UVa](https://onlinejudge.org/external/16/1610.pdf), [uDebug](https://udebug.com/UVa/1610)
 - [ ] 10258 - Contest Scoreboard | [UVa](https://onlinejudge.org/external/102/10258.pdf), [uDebug](https://udebug.com/UVa/10258)
-- [ ] 11321 - Sort Sort and Sort | [UVa](https://onlinejudge.org/external/113/11321.pdf), [uDebug](https://udebug.com/UVa/11321)
+- [x] 11321 - Sort Sort and Sort | [UVa](https://onlinejudge.org/external/113/11321.pdf), [uDebug](https://udebug.com/UVa/11321)
 
 #### Extra
 
-- [ ] 123 - Searching Quickly | [UVa](https://onlinejudge.org/external/1/123.pdf), [uDebug](https://udebug.com/UVa/123)
-- [ ] 450 - Little Black Book | [UVa](https://onlinejudge.org/external/4/450.pdf), [uDebug](https://udebug.com/UVa/450)
-- [ ] 790 - Head Judge Headache | [UVa](https://onlinejudge.org/external/7/790.pdf), [uDebug](https://udebug.com/UVa/790)
+- [x] 123 - Searching Quickly | [UVa](https://onlinejudge.org/external/1/123.pdf), [uDebug](https://udebug.com/UVa/123)
+- [x] 450 - Little Black Book | [UVa](https://onlinejudge.org/external/4/450.pdf), [uDebug](https://udebug.com/UVa/450)
+- [x] 790 - Head Judge Headache | [UVa](https://onlinejudge.org/external/7/790.pdf), [uDebug](https://udebug.com/UVa/790)
 - [ ] 10194 - Football a.k.a. Soccer | [UVa](https://onlinejudge.org/external/101/10194.pdf), [uDebug](https://udebug.com/UVa/10194)
 - [ ] 10698 - Football Sort | [UVa](https://onlinejudge.org/external/106/10698.pdf), [uDebug](https://udebug.com/UVa/10698)
-- [ ] 11300 - Spreading the Wealth | [UVa](https://onlinejudge.org/external/113/11300.pdf), [uDebug](https://udebug.com/UVa/11300)
+- [x] 11300 - Spreading the Wealth | [UVa](https://onlinejudge.org/external/113/11300.pdf), [uDebug](https://udebug.com/UVa/11300)
+- [ ] 12269 - Lawn Mower | [UVa](https://onlinejudge.org/external/122/12269.pdf), [uDebug](https://udebug.com/UVa/12269)
 
 ### Special Sorting Problems
 
 - [ ] 11462 - Age Sort | [UVa](https://onlinejudge.org/external/114/11462.pdf), [uDebug](https://udebug.com/UVa/11462)
-- [ ] 612 - DNA Sorting | [UVa](https://onlinejudge.org/external/6/612.pdf), [uDebug](https://udebug.com/UVa/612)
-- [ ] 11495 - Bubbles and Buckets | [UVa](https://onlinejudge.org/external/114/11495.pdf), [uDebug](https://udebug.com/UVa/11495)
-- [ ] 13212 - How many inversions? | [UVa](https://onlinejudge.org/external/132/13212.pdf), [uDebug](https://udebug.com/UVa/13212)
+- [x] 612 - DNA Sorting | [UVa](https://onlinejudge.org/external/6/612.pdf), [uDebug](https://udebug.com/UVa/612)
+- [x] 11495 - Bubbles and Buckets | [UVa](https://onlinejudge.org/external/114/11495.pdf), [uDebug](https://udebug.com/UVa/11495)
+- [x] 13212 - How many inversions? | [UVa](https://onlinejudge.org/external/132/13212.pdf), [uDebug](https://udebug.com/UVa/13212)
 
 #### Extra
 
 - [ ] 299 - Train Swapping | [UVa](https://onlinejudge.org/external/2/299.pdf), [uDebug](https://udebug.com/UVa/299)
 - [ ] 10327 - Flip Sort | [UVa](https://onlinejudge.org/external/103/10327.pdf), [uDebug](https://udebug.com/UVa/10327)
+- [ ] 10810 - Ultra Quicksort | [UVa](https://onlinejudge.org/external/108/10810.pdf), [uDebug](https://udebug.com/UVa/10810)
+- [ ] 11858 - Frosh Week | [UVa](https://onlinejudge.org/external/118/11858.pdf), [uDebug](https://udebug.com/UVa/11858)
 
 ### Bit Manipulation
 
 - [ ] 11933 - Splitting Numbers | [UVa](https://onlinejudge.org/external/119/11933.pdf), [uDebug](https://udebug.com/UVa/11933)
 - [ ] 10264 - The Most Potent Corner | [UVa](https://onlinejudge.org/external/102/10264.pdf), [uDebug](https://udebug.com/UVa/10264)
-- [ ] 12571 - Brother & Sisters | [UVa](https://onlinejudge.org/external/125/12571.pdf), [uDebug](https://udebug.com/UVa/12571)
-- [ ] 12720 - Algorithm of Phil | [UVa](https://onlinejudge.org/external/127/12720.pdf), [uDebug](https://udebug.com/UVa/12720)
+- [x] 12571 - Brother & Sisters | [UVa](https://onlinejudge.org/external/125/12571.pdf), [uDebug](https://udebug.com/UVa/12571)
+- [x] 12720 - Algorithm of Phil | [UVa](https://onlinejudge.org/external/127/12720.pdf), [uDebug](https://udebug.com/UVa/12720)
 
 #### Extra
 
@@ -653,10 +676,10 @@ https://uhunt.onlinejudge.org/
 
 ### Big Integer
 
-- [ ] 10925 - Krakovia | [UVa](https://onlinejudge.org/external/109/10925.pdf), [uDebug](https://udebug.com/UVa/10925)
-- [ ] 713 - Adding Reversed Numbers | [UVa](https://onlinejudge.org/external/7/713.pdf), [uDebug](https://udebug.com/UVa/713)
-- [ ] 10523 - Very Easy | [UVa](https://onlinejudge.org/external/105/10523.pdf), [uDebug](https://udebug.com/UVa/10523)
-- [ ] 11879 - Multiple of 17 | [UVa](https://onlinejudge.org/external/118/11879.pdf), [uDebug](https://udebug.com/UVa/11879)
+- [x] 10925 - Krakovia | [UVa](https://onlinejudge.org/external/109/10925.pdf), [uDebug](https://udebug.com/UVa/10925)
+- [x] 713 - Adding Reversed Numbers | [UVa](https://onlinejudge.org/external/7/713.pdf), [uDebug](https://udebug.com/UVa/713)
+- [x] 10523 - Very Easy | [UVa](https://onlinejudge.org/external/105/10523.pdf), [uDebug](https://udebug.com/UVa/10523)
+- [x] 11879 - Multiple of 17 | [UVa](https://onlinejudge.org/external/118/11879.pdf), [uDebug](https://udebug.com/UVa/11879)
 
 #### Extra
 
@@ -675,6 +698,7 @@ https://uhunt.onlinejudge.org/
 - [ ] 10464 - Big Big Real Numbers | [UVa](https://onlinejudge.org/external/104/10464.pdf), [uDebug](https://udebug.com/UVa/10464)
 - [ ] 10494 - If We Were a Child Again | [UVa](https://onlinejudge.org/external/104/10494.pdf), [uDebug](https://udebug.com/UVa/10494)
 - [ ] 10519 - Really Strange | [UVa](https://onlinejudge.org/external/105/10519.pdf), [uDebug](https://udebug.com/UVa/10519)
+- [ ] 10669 - Three powers | [UVa](https://onlinejudge.org/external/106/10669.pdf), [uDebug](https://udebug.com/UVa/10669)
 - [ ] 10992 - The Ghost of Programmers | [UVa](https://onlinejudge.org/external/109/10992.pdf), [uDebug](https://udebug.com/UVa/10992)
 - [ ] 11448 - Who said crisis? | [UVa](https://onlinejudge.org/external/114/11448.pdf), [uDebug](https://udebug.com/UVa/11448)
 - [ ] 11664 - Langton's Ant | [UVa](https://onlinejudge.org/external/116/11664.pdf), [uDebug](https://udebug.com/UVa/11664)
@@ -688,49 +712,55 @@ https://uhunt.onlinejudge.org/
 
 - [ ] 514 - Rails | [UVa](https://onlinejudge.org/external/5/514.pdf), [uDebug](https://udebug.com/UVa/514)
 - [ ] 1062 - Containers | [UVa](https://onlinejudge.org/external/10/1062.pdf), [uDebug](https://udebug.com/UVa/1062)
-- [ ] 13055 - Inception | [UVa](https://onlinejudge.org/external/130/13055.pdf), [uDebug](https://udebug.com/UVa/13055)
+- [x] 13055 - Inception | [UVa](https://onlinejudge.org/external/130/13055.pdf), [uDebug](https://udebug.com/UVa/13055)
 
 #### Extra
 
-- [ ] 127 - "Accordian" Patience | [UVa](https://onlinejudge.org/external/1/127.pdf), [uDebug](https://udebug.com/UVa/127)
+- [x] 127 - "Accordian" Patience | [UVa](https://onlinejudge.org/external/1/127.pdf), [uDebug](https://udebug.com/UVa/127)
 - [ ] 732 - Anagram by Stack | [UVa](https://onlinejudge.org/external/7/732.pdf), [uDebug](https://udebug.com/UVa/732)
-- [ ] 10858 - Unique Factorization | [UVa](https://onlinejudge.org/external/108/10858.pdf), [uDebug](https://udebug.com/UVa/10858)
+- [x] 10858 - Unique Factorization | [UVa](https://onlinejudge.org/external/108/10858.pdf), [uDebug](https://udebug.com/UVa/10858)
 
 ### Special Stack-based Problems
 
-- [ ] 551 - Nesting a Bunch of Brackets | [UVa](https://onlinejudge.org/external/5/551.pdf), [uDebug](https://udebug.com/UVa/551)
-- [ ] 673 - Parentheses Balance | [UVa](https://onlinejudge.org/external/6/673.pdf), [uDebug](https://udebug.com/UVa/673)
-- [ ] 727 - Equation | [UVa](https://onlinejudge.org/external/7/727.pdf), [uDebug](https://udebug.com/UVa/727)
-- [ ] 11111 - Generalized Matrioshkas | [UVa](https://onlinejudge.org/external/111/11111.pdf), [uDebug](https://udebug.com/UVa/11111)
+- [x] 551 - Nesting a Bunch of Brackets | [UVa](https://onlinejudge.org/external/5/551.pdf), [uDebug](https://udebug.com/UVa/551)
+- [x] 673 - Parentheses Balance | [UVa](https://onlinejudge.org/external/6/673.pdf), [uDebug](https://udebug.com/UVa/673)
+- [x] 727 - Equation | [UVa](https://onlinejudge.org/external/7/727.pdf), [uDebug](https://udebug.com/UVa/727)
+- [x] 11111 - Generalized Matrioshkas | [UVa](https://onlinejudge.org/external/111/11111.pdf), [uDebug](https://udebug.com/UVa/11111)
 
 ### List/Queue/Deque
 
 - [ ] 11988 - Broken Keyboard (a.k.a. Beiju Text) | [UVa](https://onlinejudge.org/external/119/11988.pdf), [uDebug](https://udebug.com/UVa/11988)
 - [ ] 10172 - The Lonesome Cargo Distributor | [UVa](https://onlinejudge.org/external/101/10172.pdf), [uDebug](https://udebug.com/UVa/10172)
-- [ ] 12108 - Extraordinarily Tired Students | [UVa](https://onlinejudge.org/external/121/12108.pdf), [uDebug](https://udebug.com/UVa/12108)
+- [x] 12108 - Extraordinarily Tired Students | [UVa](https://onlinejudge.org/external/121/12108.pdf), [uDebug](https://udebug.com/UVa/12108)
 
 #### Extra
 
-- [ ] 246 - 10-20-30 | [UVa](https://onlinejudge.org/external/2/246.pdf), [uDebug](https://udebug.com/UVa/246)
-- [ ] 540 - Team Queue | [UVa](https://onlinejudge.org/external/5/540.pdf), [uDebug](https://udebug.com/UVa/540)
+- [x] 246 - 10-20-30 | [UVa](https://onlinejudge.org/external/2/246.pdf), [uDebug](https://udebug.com/UVa/246)
+- [x] 540 - Team Queue | [UVa](https://onlinejudge.org/external/5/540.pdf), [uDebug](https://udebug.com/UVa/540)
+- [ ] 10901 - Ferry Loading III | [UVa](https://onlinejudge.org/external/109/10901.pdf), [uDebug](https://udebug.com/UVa/10901)
 - [ ] 10935 - Throwing cards away I | [UVa](https://onlinejudge.org/external/109/10935.pdf), [uDebug](https://udebug.com/UVa/10935)
+- [ ] 11034 - Ferry Loading IV | [UVa](https://onlinejudge.org/external/110/11034.pdf), [uDebug](https://udebug.com/UVa/11034)
 - [ ] 11797 - Drutojan Express | [UVa](https://onlinejudge.org/external/117/11797.pdf), [uDebug](https://udebug.com/UVa/11797)
-- [ ] 12100 - Printer Queue | [UVa](https://onlinejudge.org/external/121/12100.pdf), [uDebug](https://udebug.com/UVa/12100)
+- [x] 12100 - Printer Queue | [UVa](https://onlinejudge.org/external/121/12100.pdf), [uDebug](https://udebug.com/UVa/12100)
 - [ ] 12207 - This is Your Queue | [UVa](https://onlinejudge.org/external/122/12207.pdf), [uDebug](https://udebug.com/UVa/12207)
 
 ### Priority Queue
 
-- [ ] 1203 - Argus | [UVa](https://onlinejudge.org/external/12/1203.pdf), [uDebug](https://udebug.com/UVa/1203)
-- [ ] 11997 - K Smallest Sums | [UVa](https://onlinejudge.org/external/119/11997.pdf), [uDebug](https://udebug.com/UVa/11997)
-- [ ] 13190 - Rockabye Tobby | [UVa](https://onlinejudge.org/external/131/13190.pdf), [uDebug](https://udebug.com/UVa/13190)
+- [x] 1203 - Argus | [UVa](https://onlinejudge.org/external/12/1203.pdf), [uDebug](https://udebug.com/UVa/1203)
+- [x] 11997 - K Smallest Sums | [UVa](https://onlinejudge.org/external/119/11997.pdf), [uDebug](https://udebug.com/UVa/11997)
+- [x] 13190 - Rockabye Tobby | [UVa](https://onlinejudge.org/external/131/13190.pdf), [uDebug](https://udebug.com/UVa/13190)
+
+#### Extra
+
+- [ ] 11995 - I Can Guess the Data Structure! | [UVa](https://onlinejudge.org/external/119/11995.pdf), [uDebug](https://udebug.com/UVa/11995)
 
 ### Direct Addressing Table (DAT), ASCII
 
-- [ ] 499 - What's The Frequency, Kenneth? | [UVa](https://onlinejudge.org/external/4/499.pdf), [uDebug](https://udebug.com/UVa/499)
-- [ ] 10260 - Soundex | [UVa](https://onlinejudge.org/external/102/10260.pdf), [uDebug](https://udebug.com/UVa/10260)
+- [x] 499 - What's The Frequency, Kenneth? | [UVa](https://onlinejudge.org/external/4/499.pdf), [uDebug](https://udebug.com/UVa/499)
+- [x] 10260 - Soundex | [UVa](https://onlinejudge.org/external/102/10260.pdf), [uDebug](https://udebug.com/UVa/10260)
 - [ ] 11340 - Newspaper | [UVa](https://onlinejudge.org/external/113/11340.pdf), [uDebug](https://udebug.com/UVa/11340)
-- [ ] 11577 - Letter Frequency | [UVa](https://onlinejudge.org/external/115/11577.pdf), [uDebug](https://udebug.com/UVa/11577)
-- [ ] 12626 - I (love) Pizza | [UVa](https://onlinejudge.org/external/126/12626.pdf), [uDebug](https://udebug.com/UVa/12626)
+- [x] 11577 - Letter Frequency | [UVa](https://onlinejudge.org/external/115/11577.pdf), [uDebug](https://udebug.com/UVa/11577)
+- [x] 12626 - I (love) Pizza | [UVa](https://onlinejudge.org/external/126/12626.pdf), [uDebug](https://udebug.com/UVa/12626)
 
 #### Extra
 
@@ -744,9 +774,9 @@ https://uhunt.onlinejudge.org/
 
 ### Direct Addressing Table (DAT), Others
 
-- [ ] 1368 - DNA Consensus String | [UVa](https://onlinejudge.org/external/13/1368.pdf), [uDebug](https://udebug.com/UVa/1368)
-- [ ] 11203 - Can you decide it for ME? | [UVa](https://onlinejudge.org/external/112/11203.pdf), [uDebug](https://udebug.com/UVa/11203)
-- [ ] 12650 - Dangerous Dive | [UVa](https://onlinejudge.org/external/126/12650.pdf), [uDebug](https://udebug.com/UVa/12650)
+- [x] 1368 - DNA Consensus String | [UVa](https://onlinejudge.org/external/13/1368.pdf), [uDebug](https://udebug.com/UVa/1368)
+- [x] 11203 - Can you decide it for ME? | [UVa](https://onlinejudge.org/external/112/11203.pdf), [uDebug](https://udebug.com/UVa/11203)
+- [x] 12650 - Dangerous Dive | [UVa](https://onlinejudge.org/external/126/12650.pdf), [uDebug](https://udebug.com/UVa/12650)
 
 #### Extra
 
@@ -754,97 +784,108 @@ https://uhunt.onlinejudge.org/
 
 ### Hash Table (set)
 
-- [ ] 10887 - Concatenation of Languages | [UVa](https://onlinejudge.org/external/108/10887.pdf), [uDebug](https://udebug.com/UVa/10887)
-- [ ] 12049 - Just Prune The List | [UVa](https://onlinejudge.org/external/120/12049.pdf), [uDebug](https://udebug.com/UVa/12049)
-- [ ] 13148 - A Giveaway | [UVa](https://onlinejudge.org/external/131/13148.pdf), [uDebug](https://udebug.com/UVa/13148)
+- [ ] 11849 - CD | [UVa](https://onlinejudge.org/external/118/11849.pdf), [uDebug](https://udebug.com/UVa/11849)
+- [x] 10887 - Concatenation of Languages | [UVa](https://onlinejudge.org/external/108/10887.pdf), [uDebug](https://udebug.com/UVa/10887)
+- [x] 12049 - Just Prune The List | [UVa](https://onlinejudge.org/external/120/12049.pdf), [uDebug](https://udebug.com/UVa/12049)
+- [x] 13148 - A Giveaway | [UVa](https://onlinejudge.org/external/131/13148.pdf), [uDebug](https://udebug.com/UVa/13148)
 
 ### Hash Table (map), Easier
 
 - [ ] 902 - Password Search | [UVa](https://onlinejudge.org/external/9/902.pdf), [uDebug](https://udebug.com/UVa/902)
-- [ ] 11348 - Exhibition | [UVa](https://onlinejudge.org/external/113/11348.pdf), [uDebug](https://udebug.com/UVa/11348)
-- [ ] 11629 - Ballot evaluation | [UVa](https://onlinejudge.org/external/116/11629.pdf), [uDebug](https://udebug.com/UVa/11629)
+- [x] 11348 - Exhibition | [UVa](https://onlinejudge.org/external/113/11348.pdf), [uDebug](https://udebug.com/UVa/11348)
+- [x] 11629 - Ballot evaluation | [UVa](https://onlinejudge.org/external/116/11629.pdf), [uDebug](https://udebug.com/UVa/11629)
+- [ ] 11286 - Conformity | [UVa](https://onlinejudge.org/external/112/11286.pdf), [uDebug](https://udebug.com/UVa/11286)
 
 #### Extra
 
 - [ ] 484 - The Department of Redundancy Department | [UVa](https://onlinejudge.org/external/4/484.pdf), [uDebug](https://udebug.com/UVa/484)
 - [ ] 860 - Entropy Text Analyzer | [UVa](https://onlinejudge.org/external/8/860.pdf), [uDebug](https://udebug.com/UVa/860)
+- [ ] 10282 - Babelfish | [UVa](https://onlinejudge.org/external/102/10282.pdf), [uDebug](https://udebug.com/UVa/10282)
+- [ ] 10295 - Hay Points | [UVa](https://onlinejudge.org/external/102/10295.pdf), [uDebug](https://udebug.com/UVa/10295)
 - [ ] 10374 - Election | [UVa](https://onlinejudge.org/external/103/10374.pdf), [uDebug](https://udebug.com/UVa/10374)
 - [ ] 10686 - SQF Problem | [UVa](https://onlinejudge.org/external/106/10686.pdf), [uDebug](https://udebug.com/UVa/10686)
 - [ ] 12592 - Slogan Learning of Princess | [UVa](https://onlinejudge.org/external/125/12592.pdf), [uDebug](https://udebug.com/UVa/12592)
 
 ### Hash Table (map), Harder
 
-- [ ] 417 - Word Index | [UVa](https://onlinejudge.org/external/4/417.pdf), [uDebug](https://udebug.com/UVa/417)
-- [ ] 10145 - Lock Manager | [UVa](https://onlinejudge.org/external/101/10145.pdf), [uDebug](https://udebug.com/UVa/10145)
-- [ ] 11860 - Document Analyzer | [UVa](https://onlinejudge.org/external/118/11860.pdf), [uDebug](https://udebug.com/UVa/11860)
+- [x] 417 - Word Index | [UVa](https://onlinejudge.org/external/4/417.pdf), [uDebug](https://udebug.com/UVa/417)
+- [x] 10145 - Lock Manager | [UVa](https://onlinejudge.org/external/101/10145.pdf), [uDebug](https://udebug.com/UVa/10145)
+- [x] 11860 - Document Analyzer | [UVa](https://onlinejudge.org/external/118/11860.pdf), [uDebug](https://udebug.com/UVa/11860)
 
 #### Extra
 
-- [ ] 10132 - File Fragmentation | [UVa](https://onlinejudge.org/external/101/10132.pdf), [uDebug](https://udebug.com/UVa/10132)
-- [ ] 11917 - Do Your Own Homework | [UVa](https://onlinejudge.org/external/119/11917.pdf), [uDebug](https://udebug.com/UVa/11917)
+- [x] 10132 - File Fragmentation | [UVa](https://onlinejudge.org/external/101/10132.pdf), [uDebug](https://udebug.com/UVa/10132)
+- [ ] 11572 - Unique Snowflakes | [UVa](https://onlinejudge.org/external/115/11572.pdf), [uDebug](https://udebug.com/UVa/11572)
+- [x] 11917 - Do Your Own Homework | [UVa](https://onlinejudge.org/external/119/11917.pdf), [uDebug](https://udebug.com/UVa/11917)
 
 ### Balanced BST (set)
 
-- [ ] 10815 - Andy's First Dictionary | [UVa](https://onlinejudge.org/external/108/10815.pdf), [uDebug](https://udebug.com/UVa/10815)
+- [x] 10815 - Andy's First Dictionary | [UVa](https://onlinejudge.org/external/108/10815.pdf), [uDebug](https://udebug.com/UVa/10815)
 - [ ] 978 - Lemmings Battle | [UVa](https://onlinejudge.org/external/9/978.pdf), [uDebug](https://udebug.com/UVa/978)
 - [ ] 11136 - Hoax or what | [UVa](https://onlinejudge.org/external/111/11136.pdf), [uDebug](https://udebug.com/UVa/11136)
-- [ ] 13037 - Chocolate | [UVa](https://onlinejudge.org/external/130/13037.pdf), [uDebug](https://udebug.com/UVa/13037)
+- [x] 13037 - Chocolate | [UVa](https://onlinejudge.org/external/130/13037.pdf), [uDebug](https://udebug.com/UVa/13037)
 
 #### Extra
 
-- [ ] 501 - Black Box | [UVa](https://onlinejudge.org/external/5/501.pdf), [uDebug](https://udebug.com/UVa/501)
-- [ ] 11062 - Andy's Second Dictionary | [UVa](https://onlinejudge.org/external/110/11062.pdf), [uDebug](https://udebug.com/UVa/11062)
+- [x] 501 - Black Box | [UVa](https://onlinejudge.org/external/5/501.pdf), [uDebug](https://udebug.com/UVa/501)
+- [x] 11062 - Andy's Second Dictionary | [UVa](https://onlinejudge.org/external/110/11062.pdf), [uDebug](https://udebug.com/UVa/11062)
 
 ### Balanced BST (map)
 
-- [ ] 10138 - CDVII | [UVa](https://onlinejudge.org/external/101/10138.pdf), [uDebug](https://udebug.com/UVa/10138)
-- [ ] 11308 - Bankrupt Baker | [UVa](https://onlinejudge.org/external/113/11308.pdf), [uDebug](https://udebug.com/UVa/11308)
-- [ ] 12504 - Updating a Dictionary | [UVa](https://onlinejudge.org/external/125/12504.pdf), [uDebug](https://udebug.com/UVa/12504)
+- [x] 10138 - CDVII | [UVa](https://onlinejudge.org/external/101/10138.pdf), [uDebug](https://udebug.com/UVa/10138)
+- [x] 11308 - Bankrupt Baker | [UVa](https://onlinejudge.org/external/113/11308.pdf), [uDebug](https://udebug.com/UVa/11308)
+- [x] 12504 - Updating a Dictionary | [UVa](https://onlinejudge.org/external/125/12504.pdf), [uDebug](https://udebug.com/UVa/12504)
 
 #### Extra
 
-- [ ] 939 - Genes | [UVa](https://onlinejudge.org/external/9/939.pdf), [uDebug](https://udebug.com/UVa/939)
+- [x] 939 - Genes | [UVa](https://onlinejudge.org/external/9/939.pdf), [uDebug](https://udebug.com/UVa/939)
+- [ ] 10226 - Hardwood Species | [UVa](https://onlinejudge.org/external/102/10226.pdf), [uDebug](https://udebug.com/UVa/10226)
 - [ ] 10420 - List of Conquests | [UVa](https://onlinejudge.org/external/104/10420.pdf), [uDebug](https://udebug.com/UVa/10420)
+- [x] 11239 - Open Source | [UVa](https://onlinejudge.org/external/112/11239.pdf), [uDebug](https://udebug.com/UVa/11239)
 
 ### Order Statistics Tree
 
-- [ ] 10909 - Lucky Number | [UVa](https://onlinejudge.org/external/109/10909.pdf), [uDebug](https://udebug.com/UVa/10909)
+- [x] 10909 - Lucky Number | [UVa](https://onlinejudge.org/external/109/10909.pdf), [uDebug](https://udebug.com/UVa/10909)
 
 ### Graph Data Structures Problems
 
 - [ ] 11991 - Easy Problem from Rujia Liu? | [UVa](https://onlinejudge.org/external/119/11991.pdf), [uDebug](https://udebug.com/UVa/11991)
 - [ ] 599 - The Forrest for the Trees | [UVa](https://onlinejudge.org/external/5/599.pdf), [uDebug](https://udebug.com/UVa/599)
 - [ ] 10895 - Matrix Transpose | [UVa](https://onlinejudge.org/external/108/10895.pdf), [uDebug](https://udebug.com/UVa/10895)
-- [ ] 11550 - Demanding Dilemma | [UVa](https://onlinejudge.org/external/115/11550.pdf), [uDebug](https://udebug.com/UVa/11550)
+- [x] 11550 - Demanding Dilemma | [UVa](https://onlinejudge.org/external/115/11550.pdf), [uDebug](https://udebug.com/UVa/11550)
 
 #### Extra
 
-- [ ] 10928 - My Dear Neighbours | [UVa](https://onlinejudge.org/external/109/10928.pdf), [uDebug](https://udebug.com/UVa/10928)
+- [x] 10928 - My Dear Neighbours | [UVa](https://onlinejudge.org/external/109/10928.pdf), [uDebug](https://udebug.com/UVa/10928)
 
 ### Union-Find Disjoint Sets
 
-- [ ] 1197 - The Suspects | [UVa](https://onlinejudge.org/external/11/1197.pdf), [uDebug](https://udebug.com/UVa/1197)
-- [ ] 1329 - Corporative Network | [UVa](https://onlinejudge.org/external/13/1329.pdf), [uDebug](https://udebug.com/UVa/1329)
-- [ ] 10685 - Nature | [UVa](https://onlinejudge.org/external/106/10685.pdf), [uDebug](https://udebug.com/UVa/10685)
+- [x] 1197 - The Suspects | [UVa](https://onlinejudge.org/external/11/1197.pdf), [uDebug](https://udebug.com/UVa/1197)
+- [x] 1329 - Corporative Network | [UVa](https://onlinejudge.org/external/13/1329.pdf), [uDebug](https://udebug.com/UVa/1329)
+- [x] 10685 - Nature | [UVa](https://onlinejudge.org/external/106/10685.pdf), [uDebug](https://udebug.com/UVa/10685)
+- [x] 11987 - Almost Union-Find | [UVa](https://onlinejudge.org/external/119/11987.pdf), [uDebug](https://udebug.com/UVa/11987)
 
 #### Extra
 
 - [ ] 793 - Network Connections | [UVa](https://onlinejudge.org/external/7/793.pdf), [uDebug](https://udebug.com/UVa/793)
 - [ ] 10158 - War | [UVa](https://onlinejudge.org/external/101/10158.pdf), [uDebug](https://udebug.com/UVa/10158)
+- [ ] 10227 - Forests | [UVa](https://onlinejudge.org/external/102/10227.pdf), [uDebug](https://udebug.com/UVa/10227)
 - [ ] 10507 - Waking up brain | [UVa](https://onlinejudge.org/external/105/10507.pdf), [uDebug](https://udebug.com/UVa/10507)
 - [ ] 10583 - Ubiquitous Religions | [UVa](https://onlinejudge.org/external/105/10583.pdf), [uDebug](https://udebug.com/UVa/10583)
-- [ ] 10608 - Friends | [UVa](https://onlinejudge.org/external/106/10608.pdf), [uDebug](https://udebug.com/UVa/10608)
+- [x] 10608 - Friends | [UVa](https://onlinejudge.org/external/106/10608.pdf), [uDebug](https://udebug.com/UVa/10608)
+- [ ] 11503 - Virtual Friends | [UVa](https://onlinejudge.org/external/115/11503.pdf), [uDebug](https://udebug.com/UVa/11503)
 - [ ] 11690 - Money Matters | [UVa](https://onlinejudge.org/external/116/11690.pdf), [uDebug](https://udebug.com/UVa/11690)
 
 ### Tree-related Data Structures
 
-- [ ] 11402 - Ahoy, Pirates | [UVa](https://onlinejudge.org/external/114/11402.pdf), [uDebug](https://udebug.com/UVa/11402)
-- [ ] 11423 - Cache Simulator | [UVa](https://onlinejudge.org/external/114/11423.pdf), [uDebug](https://udebug.com/UVa/11423)
-- [ ] 12299 - RMQ with Shifts | [UVa](https://onlinejudge.org/external/122/12299.pdf), [uDebug](https://udebug.com/UVa/12299)
+- [x] 11402 - Ahoy, Pirates | [UVa](https://onlinejudge.org/external/114/11402.pdf), [uDebug](https://udebug.com/UVa/11402)
+- [x] 11423 - Cache Simulator | [UVa](https://onlinejudge.org/external/114/11423.pdf), [uDebug](https://udebug.com/UVa/11423)
+- [x] 12299 - RMQ with Shifts | [UVa](https://onlinejudge.org/external/122/12299.pdf), [uDebug](https://udebug.com/UVa/12299)
+- [x] 1513 - Movie collection | [UVa](https://onlinejudge.org/external/15/1513.pdf), [uDebug](https://udebug.com/UVa/1513)
 
 #### Extra
 
-- [ ] 297 - Quadtrees | [UVa](https://onlinejudge.org/external/2/297.pdf), [uDebug](https://udebug.com/UVa/297)
+- [x] 297 - Quadtrees | [UVa](https://onlinejudge.org/external/2/297.pdf), [uDebug](https://udebug.com/UVa/297)
 - [ ] 1232 - SKYLINE | [UVa](https://onlinejudge.org/external/12/1232.pdf), [uDebug](https://udebug.com/UVa/1232)
 - [ ] 11235 - Frequent Values | [UVa](https://onlinejudge.org/external/112/11235.pdf), [uDebug](https://udebug.com/UVa/11235)
 - [ ] 11297 - Census | [UVa](https://onlinejudge.org/external/112/11297.pdf), [uDebug](https://udebug.com/UVa/11297)
@@ -856,10 +897,10 @@ https://uhunt.onlinejudge.org/
 
 ### Pre-calculate-able
 
-- [ ] 750 - 8 Queens Chess Problem | [UVa](https://onlinejudge.org/external/7/750.pdf), [uDebug](https://udebug.com/UVa/750)
-- [ ] 165 - Stamps | [UVa](https://onlinejudge.org/external/1/165.pdf), [uDebug](https://udebug.com/UVa/165)
-- [ ] 10128 - Queue | [UVa](https://onlinejudge.org/external/101/10128.pdf), [uDebug](https://udebug.com/UVa/10128)
-- [ ] 10276 - Hanoi Tower Troubles Again! | [UVa](https://onlinejudge.org/external/102/10276.pdf), [uDebug](https://udebug.com/UVa/10276)
+- [x] 750 - 8 Queens Chess Problem | [UVa](https://onlinejudge.org/external/7/750.pdf), [uDebug](https://udebug.com/UVa/750)
+- [x] 165 - Stamps | [UVa](https://onlinejudge.org/external/1/165.pdf), [uDebug](https://udebug.com/UVa/165)
+- [x] 10128 - Queue | [UVa](https://onlinejudge.org/external/101/10128.pdf), [uDebug](https://udebug.com/UVa/10128)
+- [x] 10276 - Hanoi Tower Troubles Again! | [UVa](https://onlinejudge.org/external/102/10276.pdf), [uDebug](https://udebug.com/UVa/10276)
 
 #### Extra
 
@@ -872,9 +913,10 @@ https://uhunt.onlinejudge.org/
 
 ### Iterative (Two Nested Loops)
 
-- [ ] 592 - Island of Logic | [UVa](https://onlinejudge.org/external/5/592.pdf), [uDebug](https://udebug.com/UVa/592)
-- [ ] 1588 - Kickdown | [UVa](https://onlinejudge.org/external/15/1588.pdf), [uDebug](https://udebug.com/UVa/1588)
-- [ ] 12488 - Start Grid | [UVa](https://onlinejudge.org/external/124/12488.pdf), [uDebug](https://udebug.com/UVa/12488)
+- [x] 592 - Island of Logic | [UVa](https://onlinejudge.org/external/5/592.pdf), [uDebug](https://udebug.com/UVa/592)
+- [x] 1588 - Kickdown | [UVa](https://onlinejudge.org/external/15/1588.pdf), [uDebug](https://udebug.com/UVa/1588)
+- [x] 12488 - Start Grid | [UVa](https://onlinejudge.org/external/124/12488.pdf), [uDebug](https://udebug.com/UVa/12488)
+- [ ] 10487 - Closest Sums | [UVa](https://onlinejudge.org/external/104/10487.pdf), [uDebug](https://udebug.com/UVa/10487)
 
 #### Extra
 
@@ -883,6 +925,10 @@ https://uhunt.onlinejudge.org/
 - [ ] 1260 - Sales | [UVa](https://onlinejudge.org/external/12/1260.pdf), [uDebug](https://udebug.com/UVa/1260)
 - [ ] 10041 - Vito's Family | [UVa](https://onlinejudge.org/external/100/10041.pdf), [uDebug](https://udebug.com/UVa/10041)
 - [ ] 10570 - Meeting with Aliens | [UVa](https://onlinejudge.org/external/105/10570.pdf), [uDebug](https://udebug.com/UVa/10570)
+- [ ] 10670 - Work Reduction | [UVa](https://onlinejudge.org/external/106/10670.pdf), [uDebug](https://udebug.com/UVa/10670)
+- [ ] 10730 - Antiarithmetic? | [UVa](https://onlinejudge.org/external/107/10730.pdf), [uDebug](https://udebug.com/UVa/10730)
+- [ ] 11242 - Tour de France | [UVa](https://onlinejudge.org/external/112/11242.pdf), [uDebug](https://udebug.com/UVa/11242)
+- [ ] 12205 - Happy Telephones | [UVa](https://onlinejudge.org/external/122/12205.pdf), [uDebug](https://udebug.com/UVa/12205)
 - [ ] 12583 - Memory Overflow | [UVa](https://onlinejudge.org/external/125/12583.pdf), [uDebug](https://udebug.com/UVa/12583)
 - [ ] 13018 - Dice Cup | [UVa](https://onlinejudge.org/external/130/13018.pdf), [uDebug](https://udebug.com/UVa/13018)
 
@@ -890,8 +936,8 @@ https://uhunt.onlinejudge.org/
 
 - [ ] 441 - Lotto | [UVa](https://onlinejudge.org/external/4/441.pdf), [uDebug](https://udebug.com/UVa/441)
 - [ ] 735 - Dart-a-Mania | [UVa](https://onlinejudge.org/external/7/735.pdf), [uDebug](https://udebug.com/UVa/735)
-- [ ] 12515 - Movie Police | [UVa](https://onlinejudge.org/external/125/12515.pdf), [uDebug](https://udebug.com/UVa/12515)
-- [ ] 12844 - Outwitting the Weighing Machine | [UVa](https://onlinejudge.org/external/128/12844.pdf), [uDebug](https://udebug.com/UVa/12844)
+- [x] 12515 - Movie Police | [UVa](https://onlinejudge.org/external/125/12515.pdf), [uDebug](https://udebug.com/UVa/12515)
+- [x] 12844 - Outwitting the Weighing Machine | [UVa](https://onlinejudge.org/external/128/12844.pdf), [uDebug](https://udebug.com/UVa/12844)
 
 #### Extra
 
@@ -906,10 +952,11 @@ https://uhunt.onlinejudge.org/
 
 ### Iterative (Three or More Nested Loops, Harder)
 
-- [ ] 386 - Perfect Cubes | [UVa](https://onlinejudge.org/external/3/386.pdf), [uDebug](https://udebug.com/UVa/386)
-- [ ] 10660 - Citizen attention offices | [UVa](https://onlinejudge.org/external/106/10660.pdf), [uDebug](https://udebug.com/UVa/10660)
-- [ ] 11236 - Grocery Store | [UVa](https://onlinejudge.org/external/112/11236.pdf), [uDebug](https://udebug.com/UVa/11236)
-- [ ] 11804 - Argentina | [UVa](https://onlinejudge.org/external/118/11804.pdf), [uDebug](https://udebug.com/UVa/11804)
+- [x] 386 - Perfect Cubes | [UVa](https://onlinejudge.org/external/3/386.pdf), [uDebug](https://udebug.com/UVa/386)
+- [x] 10660 - Citizen attention offices | [UVa](https://onlinejudge.org/external/106/10660.pdf), [uDebug](https://udebug.com/UVa/10660)
+- [x] 11236 - Grocery Store | [UVa](https://onlinejudge.org/external/112/11236.pdf), [uDebug](https://udebug.com/UVa/11236)
+- [x] 11804 - Argentina | [UVa](https://onlinejudge.org/external/118/11804.pdf), [uDebug](https://udebug.com/UVa/11804)
+- [ ] 11108 - Tautology | [UVa](https://onlinejudge.org/external/111/11108.pdf), [uDebug](https://udebug.com/UVa/11108)
 
 #### Extra
 
@@ -920,6 +967,7 @@ https://uhunt.onlinejudge.org/
 - [ ] 10483 - The Sum Equals the Product | [UVa](https://onlinejudge.org/external/104/10483.pdf), [uDebug](https://udebug.com/UVa/10483)
 - [ ] 10502 - Counting Rectangles | [UVa](https://onlinejudge.org/external/105/10502.pdf), [uDebug](https://udebug.com/UVa/10502)
 - [ ] 10973 - Triangle Counting | [UVa](https://onlinejudge.org/external/109/10973.pdf), [uDebug](https://udebug.com/UVa/10973)
+- [ ] 10997 - Medals | [UVa](https://onlinejudge.org/external/109/10997.pdf), [uDebug](https://udebug.com/UVa/10997)
 - [ ] 11342 - Three-square | [UVa](https://onlinejudge.org/external/113/11342.pdf), [uDebug](https://udebug.com/UVa/11342)
 - [ ] 11548 - Blackboard Bonanza | [UVa](https://onlinejudge.org/external/115/11548.pdf), [uDebug](https://udebug.com/UVa/11548)
 - [ ] 11565 - Simple Equations | [UVa](https://onlinejudge.org/external/115/11565.pdf), [uDebug](https://udebug.com/UVa/11565)
@@ -929,10 +977,10 @@ https://uhunt.onlinejudge.org/
 
 ### Iterative (Permutation)
 
-- [ ] 11742 - Social Constraints | [UVa](https://onlinejudge.org/external/117/11742.pdf), [uDebug](https://udebug.com/UVa/11742)
-- [ ] 234 - Switching Channels | [UVa](https://onlinejudge.org/external/2/234.pdf), [uDebug](https://udebug.com/UVa/234)
-- [ ] 1064 - Network | [UVa](https://onlinejudge.org/external/10/1064.pdf), [uDebug](https://udebug.com/UVa/1064)
-- [ ] 12249 - Overlapping Scenes | [UVa](https://onlinejudge.org/external/122/12249.pdf), [uDebug](https://udebug.com/UVa/12249)
+- [x] 11742 - Social Constraints | [UVa](https://onlinejudge.org/external/117/11742.pdf), [uDebug](https://udebug.com/UVa/11742)
+- [x] 234 - Switching Channels | [UVa](https://onlinejudge.org/external/2/234.pdf), [uDebug](https://udebug.com/UVa/234)
+- [x] 1064 - Network | [UVa](https://onlinejudge.org/external/10/1064.pdf), [uDebug](https://udebug.com/UVa/1064)
+- [x] 12249 - Overlapping Scenes | [UVa](https://onlinejudge.org/external/122/12249.pdf), [uDebug](https://udebug.com/UVa/12249)
 
 #### Extra
 
@@ -944,10 +992,10 @@ https://uhunt.onlinejudge.org/
 
 ### Iterative (Combination)
 
-- [ ] 639 - Don't Get Rooked | [UVa](https://onlinejudge.org/external/6/639.pdf), [uDebug](https://udebug.com/UVa/639)
-- [ ] 1047 - Zones | [UVa](https://onlinejudge.org/external/10/1047.pdf), [uDebug](https://udebug.com/UVa/1047)
-- [ ] 11659 - Informants | [UVa](https://onlinejudge.org/external/116/11659.pdf), [uDebug](https://udebug.com/UVa/11659)
-- [ ] 12694 - Meeting Room Arrangement | [UVa](https://onlinejudge.org/external/126/12694.pdf), [uDebug](https://udebug.com/UVa/12694)
+- [x] 639 - Don't Get Rooked | [UVa](https://onlinejudge.org/external/6/639.pdf), [uDebug](https://udebug.com/UVa/639)
+- [x] 1047 - Zones | [UVa](https://onlinejudge.org/external/10/1047.pdf), [uDebug](https://udebug.com/UVa/1047)
+- [x] 11659 - Informants | [UVa](https://onlinejudge.org/external/116/11659.pdf), [uDebug](https://udebug.com/UVa/11659)
+- [x] 12694 - Meeting Room Arrangement | [UVa](https://onlinejudge.org/external/126/12694.pdf), [uDebug](https://udebug.com/UVa/12694)
 
 #### Extra
 
@@ -961,9 +1009,9 @@ https://uhunt.onlinejudge.org/
 
 ### Try All Possible Answer(s)
 
-- [ ] 188 - Perfect Hash | [UVa](https://onlinejudge.org/external/1/188.pdf), [uDebug](https://udebug.com/UVa/188)
-- [ ] 725 - Division | [UVa](https://onlinejudge.org/external/7/725.pdf), [uDebug](https://udebug.com/UVa/725)
-- [ ] 10908 - Largest Square | [UVa](https://onlinejudge.org/external/109/10908.pdf), [uDebug](https://udebug.com/UVa/10908)
+- [x] 188 - Perfect Hash | [UVa](https://onlinejudge.org/external/1/188.pdf), [uDebug](https://udebug.com/UVa/188)
+- [x] 725 - Division | [UVa](https://onlinejudge.org/external/7/725.pdf), [uDebug](https://udebug.com/UVa/725)
+- [x] 10908 - Largest Square | [UVa](https://onlinejudge.org/external/109/10908.pdf), [uDebug](https://udebug.com/UVa/10908)
 
 #### Extra
 
@@ -972,9 +1020,9 @@ https://uhunt.onlinejudge.org/
 
 ### Mathematical Simulation (Complete Search), Easier
 
-- [ ] 382 - Perfection | [UVa](https://onlinejudge.org/external/3/382.pdf), [uDebug](https://udebug.com/UVa/382)
-- [ ] 1225 - Digit Counting | [UVa](https://onlinejudge.org/external/12/1225.pdf), [uDebug](https://udebug.com/UVa/1225)
-- [ ] 10346 - Peter's Smoke | [UVa](https://onlinejudge.org/external/103/10346.pdf), [uDebug](https://udebug.com/UVa/10346)
+- [x] 382 - Perfection | [UVa](https://onlinejudge.org/external/3/382.pdf), [uDebug](https://udebug.com/UVa/382)
+- [x] 1225 - Digit Counting | [UVa](https://onlinejudge.org/external/12/1225.pdf), [uDebug](https://udebug.com/UVa/1225)
+- [x] 10346 - Peter's Smoke | [UVa](https://onlinejudge.org/external/103/10346.pdf), [uDebug](https://udebug.com/UVa/10346)
 
 #### Extra
 
@@ -983,12 +1031,14 @@ https://uhunt.onlinejudge.org/
 - [ ] 654 - Ratio | [UVa](https://onlinejudge.org/external/6/654.pdf), [uDebug](https://udebug.com/UVa/654)
 - [ ] 906 - Rational Neighbor | [UVa](https://onlinejudge.org/external/9/906.pdf), [uDebug](https://udebug.com/UVa/906)
 - [ ] 1583 - Digit Generator | [UVa](https://onlinejudge.org/external/15/1583.pdf), [uDebug](https://udebug.com/UVa/1583)
+- [ ] 10370 - Above Average | [UVa](https://onlinejudge.org/external/103/10370.pdf), [uDebug](https://udebug.com/UVa/10370)
 - [ ] 10783 - Odd Sum | [UVa](https://onlinejudge.org/external/107/10783.pdf), [uDebug](https://udebug.com/UVa/10783)
 - [ ] 10879 - Code Refactoring | [UVa](https://onlinejudge.org/external/108/10879.pdf), [uDebug](https://udebug.com/UVa/10879)
 - [ ] 11001 - Necklace | [UVa](https://onlinejudge.org/external/110/11001.pdf), [uDebug](https://udebug.com/UVa/11001)
 - [ ] 11150 - Cola | [UVa](https://onlinejudge.org/external/111/11150.pdf), [uDebug](https://udebug.com/UVa/11150)
 - [ ] 11247 - Income Tax Hazard | [UVa](https://onlinejudge.org/external/112/11247.pdf), [uDebug](https://udebug.com/UVa/11247)
 - [ ] 11313 - Gourmet Games | [UVa](https://onlinejudge.org/external/113/11313.pdf), [uDebug](https://udebug.com/UVa/11313)
+- [ ] 11689 - Soda Surpler | [UVa](https://onlinejudge.org/external/116/11689.pdf), [uDebug](https://udebug.com/UVa/11689)
 - [ ] 11877 - The Coco-Cola Store | [UVa](https://onlinejudge.org/external/118/11877.pdf), [uDebug](https://udebug.com/UVa/11877)
 - [ ] 11934 - Magic Formula | [UVa](https://onlinejudge.org/external/119/11934.pdf), [uDebug](https://udebug.com/UVa/11934)
 - [ ] 12527 - Different Digits | [UVa](https://onlinejudge.org/external/125/12527.pdf), [uDebug](https://udebug.com/UVa/12527)
@@ -998,10 +1048,10 @@ https://uhunt.onlinejudge.org/
 
 ### Mathematical Simulation (Complete Search), Harder
 
-- [ ] 616 - Coconuts, Revisited | [UVa](https://onlinejudge.org/external/6/616.pdf), [uDebug](https://udebug.com/UVa/616)
-- [ ] 11130 - Billiard bounces | [UVa](https://onlinejudge.org/external/111/11130.pdf), [uDebug](https://udebug.com/UVa/11130)
-- [ ] 11254 - Consecutive Integers | [UVa](https://onlinejudge.org/external/112/11254.pdf), [uDebug](https://udebug.com/UVa/11254)
-- [ ] 11490 - Just Another Problem | [UVa](https://onlinejudge.org/external/114/11490.pdf), [uDebug](https://udebug.com/UVa/11490)
+- [x] 616 - Coconuts, Revisited | [UVa](https://onlinejudge.org/external/6/616.pdf), [uDebug](https://udebug.com/UVa/616)
+- [x] 11130 - Billiard bounces | [UVa](https://onlinejudge.org/external/111/11130.pdf), [uDebug](https://udebug.com/UVa/11130)
+- [x] 11254 - Consecutive Integers | [UVa](https://onlinejudge.org/external/112/11254.pdf), [uDebug](https://udebug.com/UVa/11254)
+- [x] 11490 - Just Another Problem | [UVa](https://onlinejudge.org/external/114/11490.pdf), [uDebug](https://udebug.com/UVa/11490)
 
 #### Extra
 
@@ -1012,6 +1062,7 @@ https://uhunt.onlinejudge.org/
 - [ ] 10025 - The ? 1 ? 2 ? ... ? n = k problem | [UVa](https://onlinejudge.org/external/100/10025.pdf), [uDebug](https://udebug.com/UVa/10025)
 - [ ] 10035 - Primary Arithmetic | [UVa](https://onlinejudge.org/external/100/10035.pdf), [uDebug](https://udebug.com/UVa/10035)
 - [ ] 11968 - In The Airport | [UVa](https://onlinejudge.org/external/119/11968.pdf), [uDebug](https://udebug.com/UVa/11968)
+- [ ] 12169 - Disgruntled Judge | [UVa](https://onlinejudge.org/external/121/12169.pdf), [uDebug](https://udebug.com/UVa/12169)
 - [ ] 12290 - Counting Game | [UVa](https://onlinejudge.org/external/122/12290.pdf), [uDebug](https://udebug.com/UVa/12290)
 - [ ] 12665 - Joking with Fermat's Last Theorem | [UVa](https://onlinejudge.org/external/126/12665.pdf), [uDebug](https://udebug.com/UVa/12665)
 - [ ] 12792 - Shuffled Deck | [UVa](https://onlinejudge.org/external/127/12792.pdf), [uDebug](https://udebug.com/UVa/12792)
@@ -1019,10 +1070,10 @@ https://uhunt.onlinejudge.org/
 
 ### Josephus Problem
 
-- [ ] 151 - Power Crisis | [UVa](https://onlinejudge.org/external/1/151.pdf), [uDebug](https://udebug.com/UVa/151)
-- [ ] 1176 - A Benevolent Josephus | [UVa](https://onlinejudge.org/external/11/1176.pdf), [uDebug](https://udebug.com/UVa/1176)
-- [ ] 10774 - Repeated Josephus | [UVa](https://onlinejudge.org/external/107/10774.pdf), [uDebug](https://udebug.com/UVa/10774)
-- [ ] 11351 - Last Man Standing | [UVa](https://onlinejudge.org/external/113/11351.pdf), [uDebug](https://udebug.com/UVa/11351)
+- [x] 151 - Power Crisis | [UVa](https://onlinejudge.org/external/1/151.pdf), [uDebug](https://udebug.com/UVa/151)
+- [x] 1176 - A Benevolent Josephus | [UVa](https://onlinejudge.org/external/11/1176.pdf), [uDebug](https://udebug.com/UVa/1176)
+- [x] 10774 - Repeated Josephus | [UVa](https://onlinejudge.org/external/107/10774.pdf), [uDebug](https://udebug.com/UVa/10774)
+- [x] 11351 - Last Man Standing | [UVa](https://onlinejudge.org/external/113/11351.pdf), [uDebug](https://udebug.com/UVa/11351)
 
 #### Extra
 
@@ -1036,10 +1087,10 @@ https://uhunt.onlinejudge.org/
 
 ### Recursive Backtracking (Easier)
 
-- [ ] 10344 - 23 Out of 5 | [UVa](https://onlinejudge.org/external/103/10344.pdf), [uDebug](https://udebug.com/UVa/10344)
-- [ ] 729 - The Hamming Distance Problem | [UVa](https://onlinejudge.org/external/7/729.pdf), [uDebug](https://udebug.com/UVa/729)
-- [ ] 10576 - Y2K Accounting Bug | [UVa](https://onlinejudge.org/external/105/10576.pdf), [uDebug](https://udebug.com/UVa/10576)
-- [ ] 12840 - The Archery Puzzle | [UVa](https://onlinejudge.org/external/128/12840.pdf), [uDebug](https://udebug.com/UVa/12840)
+- [x] 10344 - 23 Out of 5 | [UVa](https://onlinejudge.org/external/103/10344.pdf), [uDebug](https://udebug.com/UVa/10344)
+- [x] 729 - The Hamming Distance Problem | [UVa](https://onlinejudge.org/external/7/729.pdf), [uDebug](https://udebug.com/UVa/729)
+- [x] 10576 - Y2K Accounting Bug | [UVa](https://onlinejudge.org/external/105/10576.pdf), [uDebug](https://udebug.com/UVa/10576)
+- [x] 12840 - The Archery Puzzle | [UVa](https://onlinejudge.org/external/128/12840.pdf), [uDebug](https://udebug.com/UVa/12840)
 
 #### Extra
 
@@ -1062,10 +1113,10 @@ https://uhunt.onlinejudge.org/
 
 ### Recursive Backtracking (Harder)
 
-- [ ] 208 - Firetruck | [UVa](https://onlinejudge.org/external/2/208.pdf), [uDebug](https://udebug.com/UVa/208)
-- [ ] 222 - Budget Travel | [UVa](https://onlinejudge.org/external/2/222.pdf), [uDebug](https://udebug.com/UVa/222)
-- [ ] 307 - Sticks | [UVa](https://onlinejudge.org/external/3/307.pdf), [uDebug](https://udebug.com/UVa/307)
-- [ ] 1262 - Password | [UVa](https://onlinejudge.org/external/12/1262.pdf), [uDebug](https://udebug.com/UVa/1262)
+- [x] 208 - Firetruck | [UVa](https://onlinejudge.org/external/2/208.pdf), [uDebug](https://udebug.com/UVa/208)
+- [x] 222 - Budget Travel | [UVa](https://onlinejudge.org/external/2/222.pdf), [uDebug](https://udebug.com/UVa/222)
+- [x] 307 - Sticks | [UVa](https://onlinejudge.org/external/3/307.pdf), [uDebug](https://udebug.com/UVa/307)
+- [x] 1262 - Password | [UVa](https://onlinejudge.org/external/12/1262.pdf), [uDebug](https://udebug.com/UVa/1262)
 
 #### Extra
 
@@ -1087,9 +1138,9 @@ https://uhunt.onlinejudge.org/
 ### Binary Search
 
 - [ ] 11057 - Exact Sum | [UVa](https://onlinejudge.org/external/110/11057.pdf), [uDebug](https://udebug.com/UVa/11057)
-- [ ] 11621 - Small Factors | [UVa](https://onlinejudge.org/external/116/11621.pdf), [uDebug](https://udebug.com/UVa/11621)
-- [ ] 12192 - Grapevine | [UVa](https://onlinejudge.org/external/121/12192.pdf), [uDebug](https://udebug.com/UVa/12192)
-- [ ] 12965 - Angry Birds | [UVa](https://onlinejudge.org/external/129/12965.pdf), [uDebug](https://udebug.com/UVa/12965)
+- [x] 11621 - Small Factors | [UVa](https://onlinejudge.org/external/116/11621.pdf), [uDebug](https://udebug.com/UVa/11621)
+- [x] 12192 - Grapevine | [UVa](https://onlinejudge.org/external/121/12192.pdf), [uDebug](https://udebug.com/UVa/12192)
+- [x] 12965 - Angry Birds | [UVa](https://onlinejudge.org/external/129/12965.pdf), [uDebug](https://udebug.com/UVa/12965)
 
 #### Extra
 
@@ -1107,53 +1158,60 @@ https://uhunt.onlinejudge.org/
 ### Bisection Method and BSTA (Easier)
 
 - [ ] 12032 - The Monkey and the Oiled Bamboo | [UVa](https://onlinejudge.org/external/120/12032.pdf), [uDebug](https://udebug.com/UVa/12032)
-- [ ] 12190 - Electric Bill | [UVa](https://onlinejudge.org/external/121/12190.pdf), [uDebug](https://udebug.com/UVa/12190)
-- [ ] 13142 - Destroy the Moon to Save the Earth | [UVa](https://onlinejudge.org/external/131/13142.pdf), [uDebug](https://udebug.com/UVa/13142)
+- [x] 12190 - Electric Bill | [UVa](https://onlinejudge.org/external/121/12190.pdf), [uDebug](https://udebug.com/UVa/12190)
+- [x] 13142 - Destroy the Moon to Save the Earth | [UVa](https://onlinejudge.org/external/131/13142.pdf), [uDebug](https://udebug.com/UVa/13142)
 
 #### Extra
 
+- [ ] 1753 - Need for Speed | [UVa](https://onlinejudge.org/external/17/1753.pdf), [uDebug](https://udebug.com/UVa/1753)
 - [ ] 10341 - Solve It | [UVa](https://onlinejudge.org/external/103/10341.pdf), [uDebug](https://udebug.com/UVa/10341)
 - [ ] 11413 - Fill the Containers | [UVa](https://onlinejudge.org/external/114/11413.pdf), [uDebug](https://udebug.com/UVa/11413)
+- [ ] 11627 - Slalom | [UVa](https://onlinejudge.org/external/116/11627.pdf), [uDebug](https://udebug.com/UVa/11627)
+- [ ] 11692 - Rain Fall | [UVa](https://onlinejudge.org/external/116/11692.pdf), [uDebug](https://udebug.com/UVa/11692)
 - [ ] 11881 - Internal Rate of Return | [UVa](https://onlinejudge.org/external/118/11881.pdf), [uDebug](https://udebug.com/UVa/11881)
 - [ ] 11935 - Through the Desert | [UVa](https://onlinejudge.org/external/119/11935.pdf), [uDebug](https://udebug.com/UVa/11935)
 - [ ] 12791 - Lap | [UVa](https://onlinejudge.org/external/127/12791.pdf), [uDebug](https://udebug.com/UVa/12791)
 
 ### Ternary Search and Others
 
-- [ ] 183 - Bit Maps | [UVa](https://onlinejudge.org/external/1/183.pdf), [uDebug](https://udebug.com/UVa/183)
-- [ ] 10385 - Duathlon | [UVa](https://onlinejudge.org/external/103/10385.pdf), [uDebug](https://udebug.com/UVa/10385)
-- [ ] 11147 - KuPellaKeS BST | [UVa](https://onlinejudge.org/external/111/11147.pdf), [uDebug](https://udebug.com/UVa/11147)
-- [ ] 12893 - Count It | [UVa](https://onlinejudge.org/external/128/12893.pdf), [uDebug](https://udebug.com/UVa/12893)
+- [x] 183 - Bit Maps | [UVa](https://onlinejudge.org/external/1/183.pdf), [uDebug](https://udebug.com/UVa/183)
+- [x] 10385 - Duathlon | [UVa](https://onlinejudge.org/external/103/10385.pdf), [uDebug](https://udebug.com/UVa/10385)
+- [x] 11147 - KuPellaKeS BST | [UVa](https://onlinejudge.org/external/111/11147.pdf), [uDebug](https://udebug.com/UVa/11147)
+- [x] 12893 - Count It | [UVa](https://onlinejudge.org/external/128/12893.pdf), [uDebug](https://udebug.com/UVa/12893)
+- [x] 1738 - Ceiling Function | [UVa](https://onlinejudge.org/external/17/1738.pdf), [uDebug](https://udebug.com/UVa/1738)
 
 #### Extra
 
 - [ ] 608 - Counterfeit Dollar | [UVa](https://onlinejudge.org/external/6/608.pdf), [uDebug](https://udebug.com/UVa/608)
+- [ ] 11701 - Cantor | [UVa](https://onlinejudge.org/external/117/11701.pdf), [uDebug](https://udebug.com/UVa/11701)
 
 ### Greedy: Classical
 
-- [ ] 10020 - Minimal Coverage | [UVa](https://onlinejudge.org/external/100/10020.pdf), [uDebug](https://udebug.com/UVa/10020)
-- [ ] 1193 - Radar Installation | [UVa](https://onlinejudge.org/external/11/1193.pdf), [uDebug](https://udebug.com/UVa/1193)
+- [x] 10020 - Minimal Coverage | [UVa](https://onlinejudge.org/external/100/10020.pdf), [uDebug](https://udebug.com/UVa/10020)
+- [x] 1193 - Radar Installation | [UVa](https://onlinejudge.org/external/11/1193.pdf), [uDebug](https://udebug.com/UVa/1193)
 - [ ] 11264 - Coin Collector | [UVa](https://onlinejudge.org/external/112/11264.pdf), [uDebug](https://udebug.com/UVa/11264)
-- [ ] 12321 - Gas Station | [UVa](https://onlinejudge.org/external/123/12321.pdf), [uDebug](https://udebug.com/UVa/12321)
+- [x] 12321 - Gas Station | [UVa](https://onlinejudge.org/external/123/12321.pdf), [uDebug](https://udebug.com/UVa/12321)
 
 #### Extra
 
 - [ ] 410 - Station Balance | [UVa](https://onlinejudge.org/external/4/410.pdf), [uDebug](https://udebug.com/UVa/410)
 - [ ] 10249 - The Grand Dinner | [UVa](https://onlinejudge.org/external/102/10249.pdf), [uDebug](https://udebug.com/UVa/10249)
+- [ ] 10382 - Watering Grass | [UVa](https://onlinejudge.org/external/103/10382.pdf), [uDebug](https://udebug.com/UVa/10382)
+- [ ] 11292 - The Dragon of Loowater | [UVa](https://onlinejudge.org/external/112/11292.pdf), [uDebug](https://udebug.com/UVa/11292)
 - [ ] 11389 - The Bus Driver Problem | [UVa](https://onlinejudge.org/external/113/11389.pdf), [uDebug](https://udebug.com/UVa/11389)
 - [ ] 12210 - A Match Making Problem | [UVa](https://onlinejudge.org/external/122/12210.pdf), [uDebug](https://udebug.com/UVa/12210)
 - [ ] 12405 - Scarecrow | [UVa](https://onlinejudge.org/external/124/12405.pdf), [uDebug](https://udebug.com/UVa/12405)
 
 ### Greedy: Involving Sorting (Or The Input Is Already Sorted), Easier
 
-- [ ] 11369 - Shopaholic | [UVa](https://onlinejudge.org/external/113/11369.pdf), [uDebug](https://udebug.com/UVa/11369)
-- [ ] 11729 - Commando War | [UVa](https://onlinejudge.org/external/117/11729.pdf), [uDebug](https://udebug.com/UVa/11729)
-- [ ] 11900 - Boiled Eggs | [UVa](https://onlinejudge.org/external/119/11900.pdf), [uDebug](https://udebug.com/UVa/11900)
-- [ ] 13109 - Elephants | [UVa](https://onlinejudge.org/external/131/13109.pdf), [uDebug](https://udebug.com/UVa/13109)
+- [x] 11369 - Shopaholic | [UVa](https://onlinejudge.org/external/113/11369.pdf), [uDebug](https://udebug.com/UVa/11369)
+- [x] 11729 - Commando War | [UVa](https://onlinejudge.org/external/117/11729.pdf), [uDebug](https://udebug.com/UVa/11729)
+- [x] 11900 - Boiled Eggs | [UVa](https://onlinejudge.org/external/119/11900.pdf), [uDebug](https://udebug.com/UVa/11900)
+- [x] 13109 - Elephants | [UVa](https://onlinejudge.org/external/131/13109.pdf), [uDebug](https://udebug.com/UVa/13109)
 
 #### Extra
 
-- [ ] 10763 - Foreign Exchange | [UVa](https://onlinejudge.org/external/107/10763.pdf), [uDebug](https://udebug.com/UVa/10763)
+- [x] 10763 - Foreign Exchange | [UVa](https://onlinejudge.org/external/107/10763.pdf), [uDebug](https://udebug.com/UVa/10763)
 - [ ] 10785 - The Mad Numerologist | [UVa](https://onlinejudge.org/external/107/10785.pdf), [uDebug](https://udebug.com/UVa/10785)
 - [ ] 11269 - Setting Problems | [UVa](https://onlinejudge.org/external/112/11269.pdf), [uDebug](https://udebug.com/UVa/11269)
 - [ ] 12485 - Perfect Choir | [UVa](https://onlinejudge.org/external/124/12485.pdf), [uDebug](https://udebug.com/UVa/12485)
@@ -1161,27 +1219,32 @@ https://uhunt.onlinejudge.org/
 
 ### Greedy: Involving Sorting (Or The Input Is Already Sorted), Harder
 
-- [ ] 12673 - Football | [UVa](https://onlinejudge.org/external/126/12673.pdf), [uDebug](https://udebug.com/UVa/12673)
-- [ ] 10026 - Shoemaker's Problem | [UVa](https://onlinejudge.org/external/100/10026.pdf), [uDebug](https://udebug.com/UVa/10026)
-- [ ] 12834 - Extreme Terror | [UVa](https://onlinejudge.org/external/128/12834.pdf), [uDebug](https://udebug.com/UVa/12834)
-- [ ] 13054 - Hippo Circus | [UVa](https://onlinejudge.org/external/130/13054.pdf), [uDebug](https://udebug.com/UVa/13054)
+- [x] 12673 - Football | [UVa](https://onlinejudge.org/external/126/12673.pdf), [uDebug](https://udebug.com/UVa/12673)
+- [x] 10026 - Shoemaker's Problem | [UVa](https://onlinejudge.org/external/100/10026.pdf), [uDebug](https://udebug.com/UVa/10026)
+- [x] 12834 - Extreme Terror | [UVa](https://onlinejudge.org/external/128/12834.pdf), [uDebug](https://udebug.com/UVa/12834)
+- [x] 13054 - Hippo Circus | [UVa](https://onlinejudge.org/external/130/13054.pdf), [uDebug](https://udebug.com/UVa/13054)
 
 #### Extra
 
 - [ ] 10037 - Bridge | [UVa](https://onlinejudge.org/external/100/10037.pdf), [uDebug](https://udebug.com/UVa/10037)
+- [ ] 11100 - The Trip, 2007 | [UVa](https://onlinejudge.org/external/111/11100.pdf), [uDebug](https://udebug.com/UVa/11100)
+- [ ] 11103 - WFF'N Proof | [UVa](https://onlinejudge.org/external/111/11103.pdf), [uDebug](https://udebug.com/UVa/11103)
 
 ### Greedy: Involving Priority Queue
 
-- [ ] 1153 - Keep the Customer Satisfied | [UVa](https://onlinejudge.org/external/11/1153.pdf), [uDebug](https://udebug.com/UVa/1153)
+- [x] 12390 - Distributing Ballot Boxes | [UVa](https://onlinejudge.org/external/123/12390.pdf), [uDebug](https://udebug.com/UVa/12390)
+- [x] 1153 - Keep the Customer Satisfied | [UVa](https://onlinejudge.org/external/11/1153.pdf), [uDebug](https://udebug.com/UVa/1153)
 - [ ] 10954 - Add All | [UVa](https://onlinejudge.org/external/109/10954.pdf), [uDebug](https://udebug.com/UVa/10954)
-- [ ] 13177 - Orchestral scores | [UVa](https://onlinejudge.org/external/131/13177.pdf), [uDebug](https://udebug.com/UVa/13177)
+- [x] 13177 - Orchestral scores | [UVa](https://onlinejudge.org/external/131/13177.pdf), [uDebug](https://udebug.com/UVa/13177)
 
 ### Greedy: Non Classical, Easier
 
 - [ ] 10656 - Maximum Sum (II) | [UVa](https://onlinejudge.org/external/106/10656.pdf), [uDebug](https://udebug.com/UVa/10656)
-- [ ] 10340 - All in All | [UVa](https://onlinejudge.org/external/103/10340.pdf), [uDebug](https://udebug.com/UVa/10340)
-- [ ] 11520 - Fill the Square | [UVa](https://onlinejudge.org/external/115/11520.pdf), [uDebug](https://udebug.com/UVa/11520)
-- [ ] 12482 - Short Story Competition | [UVa](https://onlinejudge.org/external/124/12482.pdf), [uDebug](https://udebug.com/UVa/12482)
+- [x] 10340 - All in All | [UVa](https://onlinejudge.org/external/103/10340.pdf), [uDebug](https://udebug.com/UVa/10340)
+- [x] 11520 - Fill the Square | [UVa](https://onlinejudge.org/external/115/11520.pdf), [uDebug](https://udebug.com/UVa/11520)
+- [x] 12482 - Short Story Competition | [UVa](https://onlinejudge.org/external/124/12482.pdf), [uDebug](https://udebug.com/UVa/12482)
+- [ ] 10714 - Ants | [UVa](https://onlinejudge.org/external/107/10714.pdf), [uDebug](https://udebug.com/UVa/10714)
+- [ ] 10672 - Marbles on a tree | [UVa](https://onlinejudge.org/external/106/10672.pdf), [uDebug](https://udebug.com/UVa/10672)
 
 #### Extra
 
@@ -1194,10 +1257,10 @@ https://uhunt.onlinejudge.org/
 
 ### Greedy: Non Classical, Harder
 
-- [ ] 11491 - Erasing and Winning | [UVa](https://onlinejudge.org/external/114/11491.pdf), [uDebug](https://udebug.com/UVa/11491)
-- [ ] 10821 - Constructing BST | [UVa](https://onlinejudge.org/external/108/10821.pdf), [uDebug](https://udebug.com/UVa/10821)
-- [ ] 11583 - Alien DNA | [UVa](https://onlinejudge.org/external/115/11583.pdf), [uDebug](https://udebug.com/UVa/11583)
-- [ ] 11890 - Calculus Simplified | [UVa](https://onlinejudge.org/external/118/11890.pdf), [uDebug](https://udebug.com/UVa/11890)
+- [x] 11491 - Erasing and Winning | [UVa](https://onlinejudge.org/external/114/11491.pdf), [uDebug](https://udebug.com/UVa/11491)
+- [x] 10821 - Constructing BST | [UVa](https://onlinejudge.org/external/108/10821.pdf), [uDebug](https://udebug.com/UVa/10821)
+- [x] 11583 - Alien DNA | [UVa](https://onlinejudge.org/external/115/11583.pdf), [uDebug](https://udebug.com/UVa/11583)
+- [x] 11890 - Calculus Simplified | [UVa](https://onlinejudge.org/external/118/11890.pdf), [uDebug](https://udebug.com/UVa/11890)
 
 #### Extra
 
@@ -1219,7 +1282,7 @@ https://uhunt.onlinejudge.org/
 
 - [ ] 10684 - The Jackpot | [UVa](https://onlinejudge.org/external/106/10684.pdf), [uDebug](https://udebug.com/UVa/10684)
 - [ ] 787 - Maximum Sub-sequence Product | [UVa](https://onlinejudge.org/external/7/787.pdf), [uDebug](https://udebug.com/UVa/787)
-- [ ] 1105 - Coffee Central | [UVa](https://onlinejudge.org/external/11/1105.pdf), [uDebug](https://udebug.com/UVa/1105)
+- [x] 1105 - Coffee Central | [UVa](https://onlinejudge.org/external/11/1105.pdf), [uDebug](https://udebug.com/UVa/1105)
 - [ ] 10755 - Garbage Heap | [UVa](https://onlinejudge.org/external/107/10755.pdf), [uDebug](https://udebug.com/UVa/10755)
 
 #### Extra
@@ -1238,9 +1301,11 @@ https://uhunt.onlinejudge.org/
 ### Longest Increasing Subsequence (LIS)
 
 - [ ] 481 - What Goes Up? | [UVa](https://onlinejudge.org/external/4/481.pdf), [uDebug](https://udebug.com/UVa/481)
-- [ ] 1196 - Tiling Up Blocks | [UVa](https://onlinejudge.org/external/11/1196.pdf), [uDebug](https://udebug.com/UVa/1196)
-- [ ] 10534 - Wavio Sequence | [UVa](https://onlinejudge.org/external/105/10534.pdf), [uDebug](https://udebug.com/UVa/10534)
+- [x] 1196 - Tiling Up Blocks | [UVa](https://onlinejudge.org/external/11/1196.pdf), [uDebug](https://udebug.com/UVa/1196)
+- [x] 10534 - Wavio Sequence | [UVa](https://onlinejudge.org/external/105/10534.pdf), [uDebug](https://udebug.com/UVa/10534)
 - [ ] 11790 - Murcia's Skyline | [UVa](https://onlinejudge.org/external/117/11790.pdf), [uDebug](https://udebug.com/UVa/11790)
+- [x] 11368 - Nested Dolls | [UVa](https://onlinejudge.org/external/113/11368.pdf), [uDebug](https://udebug.com/UVa/11368)
+- [ ] 11456 - Trainsorting | [UVa](https://onlinejudge.org/external/114/11456.pdf), [uDebug](https://udebug.com/UVa/11456)
 
 #### Extra
 
@@ -1253,17 +1318,17 @@ https://uhunt.onlinejudge.org/
 
 ### 0-1 Knapsack (Subset-Sum)
 
-- [ ] 10130 - SuperSale | [UVa](https://onlinejudge.org/external/101/10130.pdf), [uDebug](https://udebug.com/UVa/10130)
-- [ ] 1213 - Sum of Different Primes | [UVa](https://onlinejudge.org/external/12/1213.pdf), [uDebug](https://udebug.com/UVa/1213)
-- [ ] 11566 - Let's Yum Cha | [UVa](https://onlinejudge.org/external/115/11566.pdf), [uDebug](https://udebug.com/UVa/11566)
-- [ ] 11832 - Account Book | [UVa](https://onlinejudge.org/external/118/11832.pdf), [uDebug](https://udebug.com/UVa/11832)
+- [x] 10130 - SuperSale | [UVa](https://onlinejudge.org/external/101/10130.pdf), [uDebug](https://udebug.com/UVa/10130)
+- [x] 1213 - Sum of Different Primes | [UVa](https://onlinejudge.org/external/12/1213.pdf), [uDebug](https://udebug.com/UVa/1213)
+- [x] 11566 - Let's Yum Cha | [UVa](https://onlinejudge.org/external/115/11566.pdf), [uDebug](https://udebug.com/UVa/11566)
+- [x] 11832 - Account Book | [UVa](https://onlinejudge.org/external/118/11832.pdf), [uDebug](https://udebug.com/UVa/11832)
 
 #### Extra
 
 - [ ] 431 - Trial of the Millennium | [UVa](https://onlinejudge.org/external/4/431.pdf), [uDebug](https://udebug.com/UVa/431)
 - [ ] 562 - Dividing Coins | [UVa](https://onlinejudge.org/external/5/562.pdf), [uDebug](https://udebug.com/UVa/562)
 - [ ] 990 - Diving For Gold | [UVa](https://onlinejudge.org/external/9/990.pdf), [uDebug](https://udebug.com/UVa/990)
-- [ ] 10261 - Ferry Loading | [UVa](https://onlinejudge.org/external/102/10261.pdf), [uDebug](https://udebug.com/UVa/10261)
+- [x] 10261 - Ferry Loading | [UVa](https://onlinejudge.org/external/102/10261.pdf), [uDebug](https://udebug.com/UVa/10261)
 - [ ] 10616 - Divisible Group Sum | [UVa](https://onlinejudge.org/external/106/10616.pdf), [uDebug](https://udebug.com/UVa/10616)
 - [ ] 10664 - Luggage | [UVa](https://onlinejudge.org/external/106/10664.pdf), [uDebug](https://udebug.com/UVa/10664)
 - [ ] 10690 - Expression Again | [UVa](https://onlinejudge.org/external/106/10690.pdf), [uDebug](https://udebug.com/UVa/10690)
@@ -1275,10 +1340,11 @@ https://uhunt.onlinejudge.org/
 
 ### Coin-Change (CC)
 
-- [ ] 674 - Coin Change | [UVa](https://onlinejudge.org/external/6/674.pdf), [uDebug](https://udebug.com/UVa/674)
-- [ ] 242 - Stamps and Envelope Size | [UVa](https://onlinejudge.org/external/2/242.pdf), [uDebug](https://udebug.com/UVa/242)
-- [ ] 10448 - Unique World | [UVa](https://onlinejudge.org/external/104/10448.pdf), [uDebug](https://udebug.com/UVa/10448)
-- [ ] 11259 - Coin Changing Again | [UVa](https://onlinejudge.org/external/112/11259.pdf), [uDebug](https://udebug.com/UVa/11259)
+- [x] 674 - Coin Change | [UVa](https://onlinejudge.org/external/6/674.pdf), [uDebug](https://udebug.com/UVa/674)
+- [x] 242 - Stamps and Envelope Size | [UVa](https://onlinejudge.org/external/2/242.pdf), [uDebug](https://udebug.com/UVa/242)
+- [x] 10448 - Unique World | [UVa](https://onlinejudge.org/external/104/10448.pdf), [uDebug](https://udebug.com/UVa/10448)
+- [x] 11259 - Coin Changing Again | [UVa](https://onlinejudge.org/external/112/11259.pdf), [uDebug](https://udebug.com/UVa/11259)
+- [x] 11517 - Exact Change | [UVa](https://onlinejudge.org/external/115/11517.pdf), [uDebug](https://udebug.com/UVa/11517)
 
 #### Extra
 
@@ -1290,16 +1356,18 @@ https://uhunt.onlinejudge.org/
 
 ### Traveling-Salesman-Problem (TSP)
 
+- [ ] 10496 - Collecting Beepers | [UVa](https://onlinejudge.org/external/104/10496.pdf), [uDebug](https://udebug.com/UVa/10496)
 - [ ] 216 - Getting in Line | [UVa](https://onlinejudge.org/external/2/216.pdf), [uDebug](https://udebug.com/UVa/216)
-- [ ] 11795 - Mega Man's Mission | [UVa](https://onlinejudge.org/external/117/11795.pdf), [uDebug](https://udebug.com/UVa/11795)
-- [ ] 12841 - In Puzzleland (III) | [UVa](https://onlinejudge.org/external/128/12841.pdf), [uDebug](https://udebug.com/UVa/12841)
+- [x] 11795 - Mega Man's Mission | [UVa](https://onlinejudge.org/external/117/11795.pdf), [uDebug](https://udebug.com/UVa/11795)
+- [x] 12841 - In Puzzleland (III) | [UVa](https://onlinejudge.org/external/128/12841.pdf), [uDebug](https://udebug.com/UVa/12841)
+- [x] 1281 - Bus Tour | [UVa](https://onlinejudge.org/external/12/1281.pdf), [uDebug](https://udebug.com/UVa/1281)
 
 ### DP level 1
 
-- [ ] 10003 - Cutting Sticks | [UVa](https://onlinejudge.org/external/100/10003.pdf), [uDebug](https://udebug.com/UVa/10003)
-- [ ] 10912 - Simple Minded Hashing | [UVa](https://onlinejudge.org/external/109/10912.pdf), [uDebug](https://udebug.com/UVa/10912)
-- [ ] 11420 - Chest of Drawers | [UVa](https://onlinejudge.org/external/114/11420.pdf), [uDebug](https://udebug.com/UVa/11420)
-- [ ] 13141 - Growing Trees | [UVa](https://onlinejudge.org/external/131/13141.pdf), [uDebug](https://udebug.com/UVa/13141)
+- [x] 10003 - Cutting Sticks | [UVa](https://onlinejudge.org/external/100/10003.pdf), [uDebug](https://udebug.com/UVa/10003)
+- [x] 10912 - Simple Minded Hashing | [UVa](https://onlinejudge.org/external/109/10912.pdf), [uDebug](https://udebug.com/UVa/10912)
+- [x] 11420 - Chest of Drawers | [UVa](https://onlinejudge.org/external/114/11420.pdf), [uDebug](https://udebug.com/UVa/11420)
+- [x] 13141 - Growing Trees | [UVa](https://onlinejudge.org/external/131/13141.pdf), [uDebug](https://udebug.com/UVa/13141)
 
 #### Extra
 
@@ -1323,10 +1391,11 @@ https://uhunt.onlinejudge.org/
 
 ### DP level 2
 
-- [ ] 12324 - Philip J. Fry Problem | [UVa](https://onlinejudge.org/external/123/12324.pdf), [uDebug](https://udebug.com/UVa/12324)
-- [ ] 662 - Fast Food | [UVa](https://onlinejudge.org/external/6/662.pdf), [uDebug](https://udebug.com/UVa/662)
-- [ ] 12862 - Intrepid climber | [UVa](https://onlinejudge.org/external/128/12862.pdf), [uDebug](https://udebug.com/UVa/12862)
-- [ ] 12955 - Factorial | [UVa](https://onlinejudge.org/external/129/12955.pdf), [uDebug](https://udebug.com/UVa/12955)
+- [x] 12324 - Philip J. Fry Problem | [UVa](https://onlinejudge.org/external/123/12324.pdf), [uDebug](https://udebug.com/UVa/12324)
+- [x] 662 - Fast Food | [UVa](https://onlinejudge.org/external/6/662.pdf), [uDebug](https://udebug.com/UVa/662)
+- [x] 12862 - Intrepid climber | [UVa](https://onlinejudge.org/external/128/12862.pdf), [uDebug](https://udebug.com/UVa/12862)
+- [x] 12955 - Factorial | [UVa](https://onlinejudge.org/external/129/12955.pdf), [uDebug](https://udebug.com/UVa/12955)
+- [ ] 10081 - Tight words | [UVa](https://onlinejudge.org/external/100/10081.pdf), [uDebug](https://udebug.com/UVa/10081)
 
 #### Extra
 
@@ -1347,24 +1416,26 @@ https://uhunt.onlinejudge.org/
 
 ### Finding Connected Components
 
-- [ ] 459 - Graph Connectivity | [UVa](https://onlinejudge.org/external/4/459.pdf), [uDebug](https://udebug.com/UVa/459)
-- [ ] 11749 - Poor Trade Advisor | [UVa](https://onlinejudge.org/external/117/11749.pdf), [uDebug](https://udebug.com/UVa/11749)
+- [x] 459 - Graph Connectivity | [UVa](https://onlinejudge.org/external/4/459.pdf), [uDebug](https://udebug.com/UVa/459)
+- [x] 11749 - Poor Trade Advisor | [UVa](https://onlinejudge.org/external/117/11749.pdf), [uDebug](https://udebug.com/UVa/11749)
 - [ ] 11906 - Knight in a War Grid | [UVa](https://onlinejudge.org/external/119/11906.pdf), [uDebug](https://udebug.com/UVa/11906)
+- [x] 11518 - Dominos 2 | [UVa](https://onlinejudge.org/external/115/11518.pdf), [uDebug](https://udebug.com/UVa/11518)
 
 #### Extra
 
-- [ ] 260 - Il Gioco dell'X | [UVa](https://onlinejudge.org/external/2/260.pdf), [uDebug](https://udebug.com/UVa/260)
+- [x] 260 - Il Gioco dell'X | [UVa](https://onlinejudge.org/external/2/260.pdf), [uDebug](https://udebug.com/UVa/260)
 - [ ] 280 - Vertex | [UVa](https://onlinejudge.org/external/2/280.pdf), [uDebug](https://udebug.com/UVa/280)
-- [ ] 10687 - Monitoring the Amazon | [UVa](https://onlinejudge.org/external/106/10687.pdf), [uDebug](https://udebug.com/UVa/10687)
+- [x] 10687 - Monitoring the Amazon | [UVa](https://onlinejudge.org/external/106/10687.pdf), [uDebug](https://udebug.com/UVa/10687)
 - [ ] 11841 - Y-game | [UVa](https://onlinejudge.org/external/118/11841.pdf), [uDebug](https://udebug.com/UVa/11841)
 - [ ] 11902 - Dominator | [UVa](https://onlinejudge.org/external/119/11902.pdf), [uDebug](https://udebug.com/UVa/11902)
 
 ### Flood Fill, Easier
 
-- [ ] 572 - Oil Deposits | [UVa](https://onlinejudge.org/external/5/572.pdf), [uDebug](https://udebug.com/UVa/572)
-- [ ] 352 - The Seasonal War | [UVa](https://onlinejudge.org/external/3/352.pdf), [uDebug](https://udebug.com/UVa/352)
-- [ ] 871 - Counting Cells in a Blob | [UVa](https://onlinejudge.org/external/8/871.pdf), [uDebug](https://udebug.com/UVa/871)
+- [x] 572 - Oil Deposits | [UVa](https://onlinejudge.org/external/5/572.pdf), [uDebug](https://udebug.com/UVa/572)
+- [x] 352 - The Seasonal War | [UVa](https://onlinejudge.org/external/3/352.pdf), [uDebug](https://udebug.com/UVa/352)
+- [x] 871 - Counting Cells in a Blob | [UVa](https://onlinejudge.org/external/8/871.pdf), [uDebug](https://udebug.com/UVa/871)
 - [ ] 11953 - Battleships | [UVa](https://onlinejudge.org/external/119/11953.pdf), [uDebug](https://udebug.com/UVa/11953)
+- [x] 11561 - Getting Gold | [UVa](https://onlinejudge.org/external/115/11561.pdf), [uDebug](https://udebug.com/UVa/11561)
 
 #### Extra
 
@@ -1378,18 +1449,18 @@ https://uhunt.onlinejudge.org/
 ### Flood Fill, Harder
 
 - [ ] 11094 - Continents | [UVa](https://onlinejudge.org/external/110/11094.pdf), [uDebug](https://udebug.com/UVa/11094)
-- [ ] 852 - Deciding victory in Go | [UVa](https://onlinejudge.org/external/8/852.pdf), [uDebug](https://udebug.com/UVa/852)
-- [ ] 1103 - Ancient Messages | [UVa](https://onlinejudge.org/external/11/1103.pdf), [uDebug](https://udebug.com/UVa/1103)
-- [ ] 11585 - Nurikabe | [UVa](https://onlinejudge.org/external/115/11585.pdf), [uDebug](https://udebug.com/UVa/11585)
+- [x] 852 - Deciding victory in Go | [UVa](https://onlinejudge.org/external/8/852.pdf), [uDebug](https://udebug.com/UVa/852)
+- [x] 1103 - Ancient Messages | [UVa](https://onlinejudge.org/external/11/1103.pdf), [uDebug](https://udebug.com/UVa/1103)
+- [x] 11585 - Nurikabe | [UVa](https://onlinejudge.org/external/115/11585.pdf), [uDebug](https://udebug.com/UVa/11585)
 
 #### Extra
 
 - [ ] 601 - The PATH | [UVa](https://onlinejudge.org/external/6/601.pdf), [uDebug](https://udebug.com/UVa/601)
-- [ ] 705 - Slash Maze | [UVa](https://onlinejudge.org/external/7/705.pdf), [uDebug](https://udebug.com/UVa/705)
+- [x] 705 - Slash Maze | [UVa](https://onlinejudge.org/external/7/705.pdf), [uDebug](https://udebug.com/UVa/705)
 - [ ] 758 - The Same Game | [UVa](https://onlinejudge.org/external/7/758.pdf), [uDebug](https://udebug.com/UVa/758)
 - [ ] 776 - Monkeys in a Regular Forest | [UVa](https://onlinejudge.org/external/7/776.pdf), [uDebug](https://udebug.com/UVa/776)
 - [ ] 782 - Countour Painting | [UVa](https://onlinejudge.org/external/7/782.pdf), [uDebug](https://udebug.com/UVa/782)
-- [ ] 784 - Maze Exploration | [UVa](https://onlinejudge.org/external/7/784.pdf), [uDebug](https://udebug.com/UVa/784)
+- [x] 784 - Maze Exploration | [UVa](https://onlinejudge.org/external/7/784.pdf), [uDebug](https://udebug.com/UVa/784)
 - [ ] 785 - Grid Colouring | [UVa](https://onlinejudge.org/external/7/785.pdf), [uDebug](https://udebug.com/UVa/785)
 - [ ] 10592 - Freedom Fighter | [UVa](https://onlinejudge.org/external/105/10592.pdf), [uDebug](https://udebug.com/UVa/10592)
 - [ ] 10707 - 2D - Nim | [UVa](https://onlinejudge.org/external/107/10707.pdf), [uDebug](https://udebug.com/UVa/10707)
@@ -1398,34 +1469,35 @@ https://uhunt.onlinejudge.org/
 
 ### Topological Sort
 
-- [ ] 200 - Rare Order | [UVa](https://onlinejudge.org/external/2/200.pdf), [uDebug](https://udebug.com/UVa/200)
-- [ ] 872 - Ordering | [UVa](https://onlinejudge.org/external/8/872.pdf), [uDebug](https://udebug.com/UVa/872)
-- [ ] 11060 - Beverages | [UVa](https://onlinejudge.org/external/110/11060.pdf), [uDebug](https://udebug.com/UVa/11060)
+- [x] 200 - Rare Order | [UVa](https://onlinejudge.org/external/2/200.pdf), [uDebug](https://udebug.com/UVa/200)
+- [x] 872 - Ordering | [UVa](https://onlinejudge.org/external/8/872.pdf), [uDebug](https://udebug.com/UVa/872)
+- [x] 11060 - Beverages | [UVa](https://onlinejudge.org/external/110/11060.pdf), [uDebug](https://udebug.com/UVa/11060)
+- [x] 11686 - Pick up sticks | [UVa](https://onlinejudge.org/external/116/11686.pdf), [uDebug](https://udebug.com/UVa/11686)
 
 #### Extra
 
-- [ ] 124 - Following Orders | [UVa](https://onlinejudge.org/external/1/124.pdf), [uDebug](https://udebug.com/UVa/124)
+- [x] 124 - Following Orders | [UVa](https://onlinejudge.org/external/1/124.pdf), [uDebug](https://udebug.com/UVa/124)
 - [ ] 10305 - Ordering Tasks | [UVa](https://onlinejudge.org/external/103/10305.pdf), [uDebug](https://udebug.com/UVa/10305)
 
 ### Bipartite or Cycle Check
 
 - [ ] 10004 - Bicoloring | [UVa](https://onlinejudge.org/external/100/10004.pdf), [uDebug](https://udebug.com/UVa/10004)
-- [ ] 10116 - Robot Motion | [UVa](https://onlinejudge.org/external/101/10116.pdf), [uDebug](https://udebug.com/UVa/10116)
-- [ ] 10505 - Montesco vs Capuleto | [UVa](https://onlinejudge.org/external/105/10505.pdf), [uDebug](https://udebug.com/UVa/10505)
+- [x] 10116 - Robot Motion | [UVa](https://onlinejudge.org/external/101/10116.pdf), [uDebug](https://udebug.com/UVa/10116)
+- [x] 10505 - Montesco vs Capuleto | [UVa](https://onlinejudge.org/external/105/10505.pdf), [uDebug](https://udebug.com/UVa/10505)
 
 #### Extra
 
 - [ ] 840 - Deadlock Detection | [UVa](https://onlinejudge.org/external/8/840.pdf), [uDebug](https://udebug.com/UVa/840)
 - [ ] 10510 - Cactus | [UVa](https://onlinejudge.org/external/105/10510.pdf), [uDebug](https://udebug.com/UVa/10510)
-- [ ] 11080 - Place the Guards | [UVa](https://onlinejudge.org/external/110/11080.pdf), [uDebug](https://udebug.com/UVa/11080)
+- [x] 11080 - Place the Guards | [UVa](https://onlinejudge.org/external/110/11080.pdf), [uDebug](https://udebug.com/UVa/11080)
 - [ ] 11396 - Claw Decomposition | [UVa](https://onlinejudge.org/external/113/11396.pdf), [uDebug](https://udebug.com/UVa/11396)
 
 ### Finding Articulation Points/Bridges
 
 - [ ] 315 - Network | [UVa](https://onlinejudge.org/external/3/315.pdf), [uDebug](https://udebug.com/UVa/315)
-- [ ] 10765 - Doves and Bombs | [UVa](https://onlinejudge.org/external/107/10765.pdf), [uDebug](https://udebug.com/UVa/10765)
-- [ ] 12363 - Hedge Mazes | [UVa](https://onlinejudge.org/external/123/12363.pdf), [uDebug](https://udebug.com/UVa/12363)
-- [ ] 12783 - Weak Links | [UVa](https://onlinejudge.org/external/127/12783.pdf), [uDebug](https://udebug.com/UVa/12783)
+- [x] 10765 - Doves and Bombs | [UVa](https://onlinejudge.org/external/107/10765.pdf), [uDebug](https://udebug.com/UVa/10765)
+- [x] 12363 - Hedge Mazes | [UVa](https://onlinejudge.org/external/123/12363.pdf), [uDebug](https://udebug.com/UVa/12363)
+- [x] 12783 - Weak Links | [UVa](https://onlinejudge.org/external/127/12783.pdf), [uDebug](https://udebug.com/UVa/12783)
 
 #### Extra
 
@@ -1435,21 +1507,24 @@ https://uhunt.onlinejudge.org/
 
 ### Finding Strongly Connected Components
 
-- [ ] 11838 - Come and Go | [UVa](https://onlinejudge.org/external/118/11838.pdf), [uDebug](https://udebug.com/UVa/11838)
-- [ ] 247 - Calling Circles | [UVa](https://onlinejudge.org/external/2/247.pdf), [uDebug](https://udebug.com/UVa/247)
-- [ ] 11709 - Trust Groups | [UVa](https://onlinejudge.org/external/117/11709.pdf), [uDebug](https://udebug.com/UVa/11709)
-- [ ] 11770 - Lighting Away | [UVa](https://onlinejudge.org/external/117/11770.pdf), [uDebug](https://udebug.com/UVa/11770)
+- [x] 11838 - Come and Go | [UVa](https://onlinejudge.org/external/118/11838.pdf), [uDebug](https://udebug.com/UVa/11838)
+- [x] 247 - Calling Circles | [UVa](https://onlinejudge.org/external/2/247.pdf), [uDebug](https://udebug.com/UVa/247)
+- [x] 11709 - Trust Groups | [UVa](https://onlinejudge.org/external/117/11709.pdf), [uDebug](https://udebug.com/UVa/11709)
+- [x] 11770 - Lighting Away | [UVa](https://onlinejudge.org/external/117/11770.pdf), [uDebug](https://udebug.com/UVa/11770)
+- [x] 11504 - Dominos | [UVa](https://onlinejudge.org/external/115/11504.pdf), [uDebug](https://udebug.com/UVa/11504)
 
 #### Extra
 
 - [ ] 1229 - Sub-dictionary | [UVa](https://onlinejudge.org/external/12/1229.pdf), [uDebug](https://udebug.com/UVa/1229)
+- [ ] 10731 - Test | [UVa](https://onlinejudge.org/external/107/10731.pdf), [uDebug](https://udebug.com/UVa/10731)
 
 ### Ad Hoc Graph Traversal
 
-- [ ] 12376 - As Long as I Learn, I Live | [UVa](https://onlinejudge.org/external/123/12376.pdf), [uDebug](https://udebug.com/UVa/12376)
-- [ ] 824 - Coast Tracker | [UVa](https://onlinejudge.org/external/8/824.pdf), [uDebug](https://udebug.com/UVa/824)
-- [ ] 11831 - Sticker Collector Robots | [UVa](https://onlinejudge.org/external/118/11831.pdf), [uDebug](https://udebug.com/UVa/11831)
-- [ ] 12442 - Forwarding Emails | [UVa](https://onlinejudge.org/external/124/12442.pdf), [uDebug](https://udebug.com/UVa/12442)
+- [x] 12376 - As Long as I Learn, I Live | [UVa](https://onlinejudge.org/external/123/12376.pdf), [uDebug](https://udebug.com/UVa/12376)
+- [x] 824 - Coast Tracker | [UVa](https://onlinejudge.org/external/8/824.pdf), [uDebug](https://udebug.com/UVa/824)
+- [x] 11831 - Sticker Collector Robots | [UVa](https://onlinejudge.org/external/118/11831.pdf), [uDebug](https://udebug.com/UVa/11831)
+- [x] 12442 - Forwarding Emails | [UVa](https://onlinejudge.org/external/124/12442.pdf), [uDebug](https://udebug.com/UVa/12442)
+- [ ] 13015 - Promotions | [UVa](https://onlinejudge.org/external/130/13015.pdf), [uDebug](https://udebug.com/UVa/13015)
 
 #### Extra
 
@@ -1467,9 +1542,9 @@ https://uhunt.onlinejudge.org/
 
 ### Minimum Spanning Tree: Standard
 
-- [ ] 11228 - Transportation system | [UVa](https://onlinejudge.org/external/112/11228.pdf), [uDebug](https://udebug.com/UVa/11228)
-- [ ] 11631 - Dark Roads | [UVa](https://onlinejudge.org/external/116/11631.pdf), [uDebug](https://udebug.com/UVa/11631)
-- [ ] 11747 - Heavy Cycle Edges | [UVa](https://onlinejudge.org/external/117/11747.pdf), [uDebug](https://udebug.com/UVa/11747)
+- [x] 11228 - Transportation system | [UVa](https://onlinejudge.org/external/112/11228.pdf), [uDebug](https://udebug.com/UVa/11228)
+- [x] 11631 - Dark Roads | [UVa](https://onlinejudge.org/external/116/11631.pdf), [uDebug](https://udebug.com/UVa/11631)
+- [x] 11747 - Heavy Cycle Edges | [UVa](https://onlinejudge.org/external/117/11747.pdf), [uDebug](https://udebug.com/UVa/11747)
 
 #### Extra
 
@@ -1477,15 +1552,17 @@ https://uhunt.onlinejudge.org/
 - [ ] 1174 - IP-TV | [UVa](https://onlinejudge.org/external/11/1174.pdf), [uDebug](https://udebug.com/UVa/1174)
 - [ ] 1208 - Oreon | [UVa](https://onlinejudge.org/external/12/1208.pdf), [uDebug](https://udebug.com/UVa/1208)
 - [ ] 1235 - Anti Brute Force Lock | [UVa](https://onlinejudge.org/external/12/1235.pdf), [uDebug](https://udebug.com/UVa/1235)
+- [ ] 10034 - Freckles | [UVa](https://onlinejudge.org/external/100/10034.pdf), [uDebug](https://udebug.com/UVa/10034)
 - [ ] 11710 - Expensive Subway | [UVa](https://onlinejudge.org/external/117/11710.pdf), [uDebug](https://udebug.com/UVa/11710)
 - [ ] 11733 - Airports | [UVa](https://onlinejudge.org/external/117/11733.pdf), [uDebug](https://udebug.com/UVa/11733)
+- [ ] 11857 - Driving Range | [UVa](https://onlinejudge.org/external/118/11857.pdf), [uDebug](https://udebug.com/UVa/11857)
 
 ### Minimum Spanning Tree: Variants
 
-- [ ] 10048 - Audiophobia | [UVa](https://onlinejudge.org/external/100/10048.pdf), [uDebug](https://udebug.com/UVa/10048)
-- [ ] 1013 - Island Hopping | [UVa](https://onlinejudge.org/external/10/1013.pdf), [uDebug](https://udebug.com/UVa/1013)
-- [ ] 1265 - Tour Belt | [UVa](https://onlinejudge.org/external/12/1265.pdf), [uDebug](https://udebug.com/UVa/1265)
-- [ ] 10457 - Magic Car | [UVa](https://onlinejudge.org/external/104/10457.pdf), [uDebug](https://udebug.com/UVa/10457)
+- [x] 10048 - Audiophobia | [UVa](https://onlinejudge.org/external/100/10048.pdf), [uDebug](https://udebug.com/UVa/10048)
+- [x] 1013 - Island Hopping | [UVa](https://onlinejudge.org/external/10/1013.pdf), [uDebug](https://udebug.com/UVa/1013)
+- [x] 1265 - Tour Belt | [UVa](https://onlinejudge.org/external/12/1265.pdf), [uDebug](https://udebug.com/UVa/1265)
+- [x] 10457 - Magic Car | [UVa](https://onlinejudge.org/external/104/10457.pdf), [uDebug](https://udebug.com/UVa/10457)
 
 #### Extra
 
@@ -1496,6 +1573,7 @@ https://uhunt.onlinejudge.org/
 - [ ] 1234 - RACING | [UVa](https://onlinejudge.org/external/12/1234.pdf), [uDebug](https://udebug.com/UVa/1234)
 - [ ] 10099 - Tourist Guide | [UVa](https://onlinejudge.org/external/100/10099.pdf), [uDebug](https://udebug.com/UVa/10099)
 - [ ] 10147 - Highways | [UVa](https://onlinejudge.org/external/101/10147.pdf), [uDebug](https://udebug.com/UVa/10147)
+- [ ] 10369 - Arctic Networks | [UVa](https://onlinejudge.org/external/103/10369.pdf), [uDebug](https://udebug.com/UVa/10369)
 - [ ] 10397 - Connect the Campus | [UVa](https://onlinejudge.org/external/103/10397.pdf), [uDebug](https://udebug.com/UVa/10397)
 - [ ] 10462 - Is There A Second Way Left ? | [UVa](https://onlinejudge.org/external/104/10462.pdf), [uDebug](https://udebug.com/UVa/10462)
 - [ ] 10600 - ACM contest and Blackout | [UVa](https://onlinejudge.org/external/106/10600.pdf), [uDebug](https://udebug.com/UVa/10600)
@@ -1503,10 +1581,10 @@ https://uhunt.onlinejudge.org/
 
 ### On Unweighted Graph: BFS, Easier
 
-- [ ] 336 - A Node Too Far | [UVa](https://onlinejudge.org/external/3/336.pdf), [uDebug](https://udebug.com/UVa/336)
+- [x] 336 - A Node Too Far | [UVa](https://onlinejudge.org/external/3/336.pdf), [uDebug](https://udebug.com/UVa/336)
 - [ ] 429 - Word Transformation | [UVa](https://onlinejudge.org/external/4/429.pdf), [uDebug](https://udebug.com/UVa/429)
 - [ ] 10653 - Bombs! NO they are Mines!! | [UVa](https://onlinejudge.org/external/106/10653.pdf), [uDebug](https://udebug.com/UVa/10653)
-- [ ] 12160 - Unlock the Lock | [UVa](https://onlinejudge.org/external/121/12160.pdf), [uDebug](https://udebug.com/UVa/12160)
+- [x] 12160 - Unlock the Lock | [UVa](https://onlinejudge.org/external/121/12160.pdf), [uDebug](https://udebug.com/UVa/12160)
 
 #### Extra
 
@@ -1521,14 +1599,17 @@ https://uhunt.onlinejudge.org/
 
 ### On Unweighted Graph: BFS, Harder
 
-- [ ] 11352 - Crazy King | [UVa](https://onlinejudge.org/external/113/11352.pdf), [uDebug](https://udebug.com/UVa/11352)
-- [ ] 11792 - Krochanska is Here | [UVa](https://onlinejudge.org/external/117/11792.pdf), [uDebug](https://udebug.com/UVa/11792)
-- [ ] 12826 - Incomplete Chessboard | [UVa](https://onlinejudge.org/external/128/12826.pdf), [uDebug](https://udebug.com/UVa/12826)
+- [x] 11352 - Crazy King | [UVa](https://onlinejudge.org/external/113/11352.pdf), [uDebug](https://udebug.com/UVa/11352)
+- [x] 11792 - Krochanska is Here | [UVa](https://onlinejudge.org/external/117/11792.pdf), [uDebug](https://udebug.com/UVa/11792)
+- [x] 12826 - Incomplete Chessboard | [UVa](https://onlinejudge.org/external/128/12826.pdf), [uDebug](https://udebug.com/UVa/12826)
+- [x] 11101 - Mall Mania | [UVa](https://onlinejudge.org/external/111/11101.pdf), [uDebug](https://udebug.com/UVa/11101)
+- [x] 11573 - Ocean Currents | [UVa](https://onlinejudge.org/external/115/11573.pdf), [uDebug](https://udebug.com/UVa/11573)
 
 #### Extra
 
 - [ ] 314 - Robot | [UVa](https://onlinejudge.org/external/3/314.pdf), [uDebug](https://udebug.com/UVa/314)
 - [ ] 383 - Shipping Routes | [UVa](https://onlinejudge.org/external/3/383.pdf), [uDebug](https://udebug.com/UVa/383)
+- [ ] 532 - Dungeon Master | [UVa](https://onlinejudge.org/external/5/532.pdf), [uDebug](https://udebug.com/UVa/532)
 - [ ] 859 - Chinese Checkers | [UVa](https://onlinejudge.org/external/8/859.pdf), [uDebug](https://udebug.com/UVa/859)
 - [ ] 949 - Getaway | [UVa](https://onlinejudge.org/external/9/949.pdf), [uDebug](https://udebug.com/UVa/949)
 - [ ] 10044 - Erdos numbers | [UVa](https://onlinejudge.org/external/100/10044.pdf), [uDebug](https://udebug.com/UVa/10044)
@@ -1537,29 +1618,32 @@ https://uhunt.onlinejudge.org/
 - [ ] 10993 - Ignoring Digits | [UVa](https://onlinejudge.org/external/109/10993.pdf), [uDebug](https://udebug.com/UVa/10993)
 - [ ] 11049 - Basic Wall Maze | [UVa](https://onlinejudge.org/external/110/11049.pdf), [uDebug](https://udebug.com/UVa/11049)
 - [ ] 11377 - Airport Setup | [UVa](https://onlinejudge.org/external/113/11377.pdf), [uDebug](https://udebug.com/UVa/11377)
+- [ ] 11624 - Fire | [UVa](https://onlinejudge.org/external/116/11624.pdf), [uDebug](https://udebug.com/UVa/11624)
 
 ### Knight Moves
 
-- [ ] 439 - Knight Moves | [UVa](https://onlinejudge.org/external/4/439.pdf), [uDebug](https://udebug.com/UVa/439)
-- [ ] 633 - Chess Knight | [UVa](https://onlinejudge.org/external/6/633.pdf), [uDebug](https://udebug.com/UVa/633)
-- [ ] 10426 - Knights' Nightmare | [UVa](https://onlinejudge.org/external/104/10426.pdf), [uDebug](https://udebug.com/UVa/10426)
-- [ ] 10477 - The Hybrid Knight | [UVa](https://onlinejudge.org/external/104/10477.pdf), [uDebug](https://udebug.com/UVa/10477)
+- [x] 439 - Knight Moves | [UVa](https://onlinejudge.org/external/4/439.pdf), [uDebug](https://udebug.com/UVa/439)
+- [x] 633 - Chess Knight | [UVa](https://onlinejudge.org/external/6/633.pdf), [uDebug](https://udebug.com/UVa/633)
+- [x] 10426 - Knights' Nightmare | [UVa](https://onlinejudge.org/external/104/10426.pdf), [uDebug](https://udebug.com/UVa/10426)
+- [x] 10477 - The Hybrid Knight | [UVa](https://onlinejudge.org/external/104/10477.pdf), [uDebug](https://udebug.com/UVa/10477)
 
 ### On Weighted Graph: Dijkstra's, Easier
 
 - [ ] 1112 - Mice and Maze | [UVa](https://onlinejudge.org/external/11/1112.pdf), [uDebug](https://udebug.com/UVa/1112)
 - [ ] 10986 - Sending email | [UVa](https://onlinejudge.org/external/109/10986.pdf), [uDebug](https://udebug.com/UVa/10986)
-- [ ] 13127 - Bank Robbery | [UVa](https://onlinejudge.org/external/131/13127.pdf), [uDebug](https://udebug.com/UVa/13127)
+- [x] 13127 - Bank Robbery | [UVa](https://onlinejudge.org/external/131/13127.pdf), [uDebug](https://udebug.com/UVa/13127)
+- [x] 12878 - Flowery Trails | [UVa](https://onlinejudge.org/external/128/12878.pdf), [uDebug](https://udebug.com/UVa/12878)
 
 #### Extra
 
 - [ ] 929 - Number Maze | [UVa](https://onlinejudge.org/external/9/929.pdf), [uDebug](https://udebug.com/UVa/929)
+- [ ] 10389 - Subway | [UVa](https://onlinejudge.org/external/103/10389.pdf), [uDebug](https://udebug.com/UVa/10389)
 
 ### On Weighted Graph: Dijkstra's, Harder
 
-- [ ] 589 - Pushing Boxes | [UVa](https://onlinejudge.org/external/5/589.pdf), [uDebug](https://udebug.com/UVa/589)
-- [ ] 12047 - Highest Paid Toll | [UVa](https://onlinejudge.org/external/120/12047.pdf), [uDebug](https://udebug.com/UVa/12047)
-- [ ] 12950 - Even Obsession | [UVa](https://onlinejudge.org/external/129/12950.pdf), [uDebug](https://udebug.com/UVa/12950)
+- [x] 589 - Pushing Boxes | [UVa](https://onlinejudge.org/external/5/589.pdf), [uDebug](https://udebug.com/UVa/589)
+- [x] 12047 - Highest Paid Toll | [UVa](https://onlinejudge.org/external/120/12047.pdf), [uDebug](https://udebug.com/UVa/12047)
+- [x] 12950 - Even Obsession | [UVa](https://onlinejudge.org/external/129/12950.pdf), [uDebug](https://udebug.com/UVa/12950)
 
 #### Extra
 
@@ -1568,12 +1652,15 @@ https://uhunt.onlinejudge.org/
 - [ ] 721 - Invitation Cards | [UVa](https://onlinejudge.org/external/7/721.pdf), [uDebug](https://udebug.com/UVa/721)
 - [ ] 1202 - Finding Nemo | [UVa](https://onlinejudge.org/external/12/1202.pdf), [uDebug](https://udebug.com/UVa/1202)
 - [ ] 10166 - Travel | [UVa](https://onlinejudge.org/external/101/10166.pdf), [uDebug](https://udebug.com/UVa/10166)
-- [ ] 10187 - From Dusk Till Dawn | [UVa](https://onlinejudge.org/external/101/10187.pdf), [uDebug](https://udebug.com/UVa/10187)
+- [x] 10187 - From Dusk Till Dawn | [UVa](https://onlinejudge.org/external/101/10187.pdf), [uDebug](https://udebug.com/UVa/10187)
+- [ ] 10278 - Fire Station | [UVa](https://onlinejudge.org/external/102/10278.pdf), [uDebug](https://udebug.com/UVa/10278)
+- [ ] 10280 - Old Wine Into New Bottles | [UVa](https://onlinejudge.org/external/102/10280.pdf), [uDebug](https://udebug.com/UVa/10280)
 - [ ] 10356 - Rough Roads | [UVa](https://onlinejudge.org/external/103/10356.pdf), [uDebug](https://udebug.com/UVa/10356)
 - [ ] 10603 - Fill | [UVa](https://onlinejudge.org/external/106/10603.pdf), [uDebug](https://udebug.com/UVa/10603)
 - [ ] 10801 - Lift Hopping | [UVa](https://onlinejudge.org/external/108/10801.pdf), [uDebug](https://udebug.com/UVa/10801)
 - [ ] 10967 - The Great Escape | [UVa](https://onlinejudge.org/external/109/10967.pdf), [uDebug](https://udebug.com/UVa/10967)
 - [ ] 11338 - Minefield | [UVa](https://onlinejudge.org/external/113/11338.pdf), [uDebug](https://udebug.com/UVa/11338)
+- [ ] 11367 - Full Tank? | [UVa](https://onlinejudge.org/external/113/11367.pdf), [uDebug](https://udebug.com/UVa/11367)
 - [ ] 11492 - Babel | [UVa](https://onlinejudge.org/external/114/11492.pdf), [uDebug](https://udebug.com/UVa/11492)
 - [ ] 11833 - Route Change | [UVa](https://onlinejudge.org/external/118/11833.pdf), [uDebug](https://udebug.com/UVa/11833)
 - [ ] 12144 - Almost Shortest Path | [UVa](https://onlinejudge.org/external/121/12144.pdf), [uDebug](https://udebug.com/UVa/12144)
@@ -1582,8 +1669,9 @@ https://uhunt.onlinejudge.org/
 
 - [ ] 558 - Wormholes | [UVa](https://onlinejudge.org/external/5/558.pdf), [uDebug](https://udebug.com/UVa/558)
 - [ ] 10449 - Traffic | [UVa](https://onlinejudge.org/external/104/10449.pdf), [uDebug](https://udebug.com/UVa/10449)
-- [ ] 11280 - Flying to Fredericton | [UVa](https://onlinejudge.org/external/112/11280.pdf), [uDebug](https://udebug.com/UVa/11280)
-- [ ] 12768 - Inspired Procrastination | [UVa](https://onlinejudge.org/external/127/12768.pdf), [uDebug](https://udebug.com/UVa/12768)
+- [x] 11280 - Flying to Fredericton | [UVa](https://onlinejudge.org/external/112/11280.pdf), [uDebug](https://udebug.com/UVa/11280)
+- [x] 12768 - Inspired Procrastination | [UVa](https://onlinejudge.org/external/127/12768.pdf), [uDebug](https://udebug.com/UVa/12768)
+- [ ] 10557 - XYZZY | [UVa](https://onlinejudge.org/external/105/10557.pdf), [uDebug](https://udebug.com/UVa/10557)
 
 #### Extra
 
@@ -1592,9 +1680,9 @@ https://uhunt.onlinejudge.org/
 ### Floyd-Warshall Standard Application (for APSP or SSSP on small graph)
 
 - [ ] 821 - Page Hopping | [UVa](https://onlinejudge.org/external/8/821.pdf), [uDebug](https://udebug.com/UVa/821)
-- [ ] 1247 - Interstar Transport | [UVa](https://onlinejudge.org/external/12/1247.pdf), [uDebug](https://udebug.com/UVa/1247)
-- [ ] 10354 - Avoiding Your Boss | [UVa](https://onlinejudge.org/external/103/10354.pdf), [uDebug](https://udebug.com/UVa/10354)
-- [ ] 11463 - Commandos | [UVa](https://onlinejudge.org/external/114/11463.pdf), [uDebug](https://udebug.com/UVa/11463)
+- [x] 1247 - Interstar Transport | [UVa](https://onlinejudge.org/external/12/1247.pdf), [uDebug](https://udebug.com/UVa/1247)
+- [x] 10354 - Avoiding Your Boss | [UVa](https://onlinejudge.org/external/103/10354.pdf), [uDebug](https://udebug.com/UVa/10354)
+- [x] 11463 - Commandos | [UVa](https://onlinejudge.org/external/114/11463.pdf), [uDebug](https://udebug.com/UVa/11463)
 
 #### Extra
 
@@ -1613,10 +1701,11 @@ https://uhunt.onlinejudge.org/
 
 ### Floyd-Warshall: Variants
 
-- [ ] 1056 - Degrees of Separation | [UVa](https://onlinejudge.org/external/10/1056.pdf), [uDebug](https://udebug.com/UVa/1056)
-- [ ] 869 - Airline Comparison | [UVa](https://onlinejudge.org/external/8/869.pdf), [uDebug](https://udebug.com/UVa/869)
-- [ ] 10342 - Always Late | [UVa](https://onlinejudge.org/external/103/10342.pdf), [uDebug](https://udebug.com/UVa/10342)
-- [ ] 10987 - Antifloyd | [UVa](https://onlinejudge.org/external/109/10987.pdf), [uDebug](https://udebug.com/UVa/10987)
+- [x] 1056 - Degrees of Separation | [UVa](https://onlinejudge.org/external/10/1056.pdf), [uDebug](https://udebug.com/UVa/1056)
+- [x] 869 - Airline Comparison | [UVa](https://onlinejudge.org/external/8/869.pdf), [uDebug](https://udebug.com/UVa/869)
+- [x] 10342 - Always Late | [UVa](https://onlinejudge.org/external/103/10342.pdf), [uDebug](https://udebug.com/UVa/10342)
+- [x] 10987 - Antifloyd | [UVa](https://onlinejudge.org/external/109/10987.pdf), [uDebug](https://udebug.com/UVa/10987)
+- [ ] 1757 - Secret Chamber at Mount Rushmore | [UVa](https://onlinejudge.org/external/17/1757.pdf), [uDebug](https://udebug.com/UVa/1757)
 
 #### Extra
 
@@ -1635,9 +1724,9 @@ https://uhunt.onlinejudge.org/
 
 ### Shortest/Longest Paths on DAG
 
-- [ ] 452 - Project Scheduling | [UVa](https://onlinejudge.org/external/4/452.pdf), [uDebug](https://udebug.com/UVa/452)
-- [ ] 10259 - Hippity Hopscotch | [UVa](https://onlinejudge.org/external/102/10259.pdf), [uDebug](https://udebug.com/UVa/10259)
-- [ ] 10350 - Liftless Eme | [UVa](https://onlinejudge.org/external/103/10350.pdf), [uDebug](https://udebug.com/UVa/10350)
+- [x] 452 - Project Scheduling | [UVa](https://onlinejudge.org/external/4/452.pdf), [uDebug](https://udebug.com/UVa/452)
+- [x] 10259 - Hippity Hopscotch | [UVa](https://onlinejudge.org/external/102/10259.pdf), [uDebug](https://udebug.com/UVa/10259)
+- [x] 10350 - Liftless Eme | [UVa](https://onlinejudge.org/external/103/10350.pdf), [uDebug](https://udebug.com/UVa/10350)
 
 #### Extra
 
@@ -1648,10 +1737,10 @@ https://uhunt.onlinejudge.org/
 
 ### DP, Counting Paths in DAG, Easier
 
-- [ ] 825 - Walking on the Safe Side | [UVa](https://onlinejudge.org/external/8/825.pdf), [uDebug](https://udebug.com/UVa/825)
-- [ ] 10544 - Numbering the Paths | [UVa](https://onlinejudge.org/external/105/10544.pdf), [uDebug](https://udebug.com/UVa/10544)
-- [ ] 11569 - Lovely Hint | [UVa](https://onlinejudge.org/external/115/11569.pdf), [uDebug](https://udebug.com/UVa/11569)
-- [ ] 11957 - Checkers | [UVa](https://onlinejudge.org/external/119/11957.pdf), [uDebug](https://udebug.com/UVa/11957)
+- [x] 825 - Walking on the Safe Side | [UVa](https://onlinejudge.org/external/8/825.pdf), [uDebug](https://udebug.com/UVa/825)
+- [x] 10544 - Numbering the Paths | [UVa](https://onlinejudge.org/external/105/10544.pdf), [uDebug](https://udebug.com/UVa/10544)
+- [x] 11569 - Lovely Hint | [UVa](https://onlinejudge.org/external/115/11569.pdf), [uDebug](https://udebug.com/UVa/11569)
+- [x] 11957 - Checkers | [UVa](https://onlinejudge.org/external/119/11957.pdf), [uDebug](https://udebug.com/UVa/11957)
 
 #### Extra
 
@@ -1666,10 +1755,10 @@ https://uhunt.onlinejudge.org/
 
 ### Converting General Graph to DAG
 
-- [ ] 590 - Always on the Run | [UVa](https://onlinejudge.org/external/5/590.pdf), [uDebug](https://udebug.com/UVa/590)
-- [ ] 907 - Winterim Backpacking Trip | [UVa](https://onlinejudge.org/external/9/907.pdf), [uDebug](https://udebug.com/UVa/907)
-- [ ] 10913 - Walking on a Grid | [UVa](https://onlinejudge.org/external/109/10913.pdf), [uDebug](https://udebug.com/UVa/10913)
-- [ ] 12875 - Concert Tour | [UVa](https://onlinejudge.org/external/128/12875.pdf), [uDebug](https://udebug.com/UVa/12875)
+- [x] 590 - Always on the Run | [UVa](https://onlinejudge.org/external/5/590.pdf), [uDebug](https://udebug.com/UVa/590)
+- [x] 907 - Winterim Backpacking Trip | [UVa](https://onlinejudge.org/external/9/907.pdf), [uDebug](https://udebug.com/UVa/907)
+- [x] 10913 - Walking on a Grid | [UVa](https://onlinejudge.org/external/109/10913.pdf), [uDebug](https://udebug.com/UVa/10913)
+- [x] 12875 - Concert Tour | [UVa](https://onlinejudge.org/external/128/12875.pdf), [uDebug](https://udebug.com/UVa/12875)
 
 #### Extra
 
@@ -1691,10 +1780,11 @@ https://uhunt.onlinejudge.org/
 
 ### Tree
 
-- [ ] 536 - Tree Recovery | [UVa](https://onlinejudge.org/external/5/536.pdf), [uDebug](https://udebug.com/UVa/536)
-- [ ] 10805 - Cockroach Escape Networks | [UVa](https://onlinejudge.org/external/108/10805.pdf), [uDebug](https://udebug.com/UVa/10805)
-- [ ] 12347 - Binary Search Tree | [UVa](https://onlinejudge.org/external/123/12347.pdf), [uDebug](https://udebug.com/UVa/12347)
-- [ ] 12379 - Central Post Office | [UVa](https://onlinejudge.org/external/123/12379.pdf), [uDebug](https://udebug.com/UVa/12379)
+- [x] 536 - Tree Recovery | [UVa](https://onlinejudge.org/external/5/536.pdf), [uDebug](https://udebug.com/UVa/536)
+- [x] 10805 - Cockroach Escape Networks | [UVa](https://onlinejudge.org/external/108/10805.pdf), [uDebug](https://udebug.com/UVa/10805)
+- [x] 12347 - Binary Search Tree | [UVa](https://onlinejudge.org/external/123/12347.pdf), [uDebug](https://udebug.com/UVa/12347)
+- [x] 12379 - Central Post Office | [UVa](https://onlinejudge.org/external/123/12379.pdf), [uDebug](https://udebug.com/UVa/12379)
+- [x] 11695 - Flight Planning | [UVa](https://onlinejudge.org/external/116/11695.pdf), [uDebug](https://udebug.com/UVa/11695)
 
 #### Extra
 
@@ -1716,22 +1806,23 @@ https://uhunt.onlinejudge.org/
 
 ### Bipartite Graph
 
-- [ ] 11138 - Nuts and Bolts | [UVa](https://onlinejudge.org/external/111/11138.pdf), [uDebug](https://udebug.com/UVa/11138)
-- [ ] 670 - The Dog Task | [UVa](https://onlinejudge.org/external/6/670.pdf), [uDebug](https://udebug.com/UVa/670)
-- [ ] 12668 - Attacking rooks | [UVa](https://onlinejudge.org/external/126/12668.pdf), [uDebug](https://udebug.com/UVa/12668)
-- [ ] 12644 - Vocabulary | [UVa](https://onlinejudge.org/external/126/12644.pdf), [uDebug](https://udebug.com/UVa/12644)
+- [x] 11138 - Nuts and Bolts | [UVa](https://onlinejudge.org/external/111/11138.pdf), [uDebug](https://udebug.com/UVa/11138)
+- [x] 670 - The Dog Task | [UVa](https://onlinejudge.org/external/6/670.pdf), [uDebug](https://udebug.com/UVa/670)
+- [x] 12668 - Attacking rooks | [UVa](https://onlinejudge.org/external/126/12668.pdf), [uDebug](https://udebug.com/UVa/12668)
+- [x] 12644 - Vocabulary | [UVa](https://onlinejudge.org/external/126/12644.pdf), [uDebug](https://udebug.com/UVa/12644)
 
 #### Extra
 
 - [ ] 663 - Sorting Slides | [UVa](https://onlinejudge.org/external/6/663.pdf), [uDebug](https://udebug.com/UVa/663)
 - [ ] 753 - A Plug for Unix | [UVa](https://onlinejudge.org/external/7/753.pdf), [uDebug](https://udebug.com/UVa/753)
+- [ ] 10080 - Gopher II | [UVa](https://onlinejudge.org/external/100/10080.pdf), [uDebug](https://udebug.com/UVa/10080)
 
 ### Eulerian Graph
 
-- [ ] 291 - The House Of Santa Claus | [UVa](https://onlinejudge.org/external/2/291.pdf), [uDebug](https://udebug.com/UVa/291)
-- [ ] 10054 - The Necklace | [UVa](https://onlinejudge.org/external/100/10054.pdf), [uDebug](https://udebug.com/UVa/10054)
-- [ ] 10203 - Snow Clearing | [UVa](https://onlinejudge.org/external/102/10203.pdf), [uDebug](https://udebug.com/UVa/10203)
-- [ ] 10596 - Morning Walk | [UVa](https://onlinejudge.org/external/105/10596.pdf), [uDebug](https://udebug.com/UVa/10596)
+- [x] 291 - The House Of Santa Claus | [UVa](https://onlinejudge.org/external/2/291.pdf), [uDebug](https://udebug.com/UVa/291)
+- [x] 10054 - The Necklace | [UVa](https://onlinejudge.org/external/100/10054.pdf), [uDebug](https://udebug.com/UVa/10054)
+- [x] 10203 - Snow Clearing | [UVa](https://onlinejudge.org/external/102/10203.pdf), [uDebug](https://udebug.com/UVa/10203)
+- [x] 10596 - Morning Walk | [UVa](https://onlinejudge.org/external/105/10596.pdf), [uDebug](https://udebug.com/UVa/10596)
 
 #### Extra
 
