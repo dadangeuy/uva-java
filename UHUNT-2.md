@@ -8,118 +8,118 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | 3/128 | 3/359 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | 10/60 | 10/147 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | 6/36 | 6/121 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | 1/109 | 1/269 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | 1/52 | 1/62 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | 🟡 3/128 | 🟡 3/359 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | 🟡 10/60 | 🟡 10/147 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | 🟡 6/36 | 🟡 6/121 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | 🟡 1/109 | 🟡 1/269 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | 🟡 1/52 | 🟡 1/62 |
 
 ### Topic
 
 | Chapter | Topic | Completed | Completed (ALL) |
 | - | - | - | - |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding (Simple) Formula (or Pattern), Easier](#finding-simple-formula-or-pattern-easier) | 1/3 | 1/20 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding (Simple) Formula (or Pattern), Harder](#finding-simple-formula-or-pattern-harder) | 1/4 | 1/23 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Base Number Conversion](#base-number-conversion) | 1/4 | 1/9 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Base Number Variants](#base-number-variants) | 0/4 | 0/10 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Number Systems or Sequences](#number-systems-or-sequences) | 0/4 | 0/23 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Logarithm, Exponentiation, Power](#logarithm-exponentiation-power) | 0/5 | 0/14 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Grid](#grid) | 0/4 | 0/11 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Polynomial](#polynomial) | 0/4 | 0/10 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Fraction](#fraction) | 0/4 | 0/8 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Ad Hoc Mathematics: Really Ad Hoc](#ad-hoc-mathematics-really-ad-hoc) | 0/5 | 0/13 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Prime Numbers](#prime-numbers) | 0/4 | 0/15 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [(Probabilistic) Prime Testing](#probabilistic-prime-testing) | 0/4 | 0/7 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding Prime Factors](#finding-prime-factors) | 0/4 | 0/6 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Functions Involving Prime Factors](#functions-involving-prime-factors) | 0/5 | 0/16 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Modified Sieve](#modified-sieve) | 0/4 | 0/6 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [GCD and/or LCM](#gcd-andor-lcm) | 0/4 | 0/11 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Factorial](#factorial) | 0/3 | 0/10 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Working with Prime Factors](#working-with-prime-factors) | 0/4 | 0/14 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Modular Arithmetic](#modular-arithmetic) | 0/5 | 0/6 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Extended Euclidean](#extended-euclidean) | 0/4 | 0/4 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Divisibility Test](#divisibility-test) | 0/4 | 0/4 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Fibonacci Numbers](#fibonacci-numbers) | 0/4 | 0/19 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Binomial Coefficients](#binomial-coefficients) | 0/4 | 0/11 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Catalan Numbers](#catalan-numbers) | 0/4 | 0/6 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Combinatorics: Others, Easier](#combinatorics-others-easier) | 0/4 | 0/8 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Combinatorics: Others, Harder](#combinatorics-others-harder) | 0/5 | 0/15 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Probability Theory, Easier](#probability-theory-easier) | 0/4 | 0/11 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Probability Theory, Harder](#probability-theory-harder) | 0/4 | 0/12 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Cycle-Finding](#cycle-finding) | 0/4 | 0/17 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Game Theory (Basic)](#game-theory-basic) | 0/5 | 0/9 |
-| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Matrix Power](#matrix-power) | 0/4 | 0/11 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Cipher/Encode/Encrypt/Decode/Decrypt, Harder](#cipherencodeencryptdecodedecrypt-harder) | 1/4 | 1/12 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Input Parsing (Recursive)](#input-parsing-recursive) | 1/3 | 1/13 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Regular Expression](#regular-expression) | 0/4 | 0/4 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Output Formatting, Harder](#output-formatting-harder) | 1/3 | 1/18 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Comparison](#string-comparison) | 0/4 | 0/9 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Ad Hoc String Processing: Really Ad Hoc](#ad-hoc-string-processing-really-ad-hoc) | 1/4 | 1/20 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Processing with DP: Classic](#string-processing-with-dp-classic) | 1/5 | 1/13 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Processing with DP: Non Classic](#string-processing-with-dp-non-classic) | 1/4 | 1/7 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Matching: Standard](#string-matching-standard) | 0/5 | 0/7 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Matching: In 2D Grid](#string-matching-in-2d-grid) | 1/4 | 1/5 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Suffix Array](#suffix-array) | 1/4 | 1/9 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Hashing (most have alternative solutions)](#string-hashing-most-have-alternative-solutions) | 1/3 | 1/3 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Anagram](#anagram) | 0/5 | 0/9 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Palindrome (Checking)](#palindrome-checking) | 0/4 | 0/10 |
-| [Chapter 6: String Processing](#chapter-6-string-processing) | [Palindrome (Generating)](#palindrome-generating) | 1/4 | 1/8 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Points](#points) | 2/5 | 2/14 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Lines](#lines) | 2/4 | 2/15 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Circles (only)](#circles-only) | 2/3 | 2/15 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Triangles (Trigonometry)](#triangles-trigonometry) | 0/4 | 0/10 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Triangles (plus Circles)](#triangles-plus-circles) | 0/4 | 0/17 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Quadrilaterals](#quadrilaterals) | 0/3 | 0/16 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Polygon, Easier](#polygon-easier) | 0/3 | 0/11 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Polygon, Harder](#polygon-harder) | 0/4 | 0/15 |
-| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [3D geometry](#3d-geometry) | 0/6 | 0/8 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [More Challenging Backtracking Problems](#more-challenging-backtracking-problems) | 0/4 | 0/18 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, BFS, Easier](#state-space-search-bfs-easier) | 0/5 | 0/10 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, BFS, Harder](#state-space-search-bfs-harder) | 0/5 | 0/15 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, Dijkstra's](#state-space-search-dijkstras) | 0/4 | 0/6 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP level 3 (harder than those listed in Chapter 3, 4, 5, and 6)](#dp-level-3-harder-than-those-listed-in-chapter-3-4-5-and-6) | 0/5 | 0/14 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP level 4](#dp-level-4) | 1/4 | 1/12 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP, Counting Paths in DAG, Harder](#dp-counting-paths-in-dag-harder) | 0/4 | 0/7 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP with Bitmask](#dp-with-bitmask) | 0/4 | 0/15 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Network Flow: Standard](#network-flow-standard) | 0/4 | 0/10 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Network Flow: Variants](#network-flow-variants) | 0/4 | 0/9 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Small Instances of the NP-hard/complete Problems, Easier](#small-instances-of-the-np-hardcomplete-problems-easier) | 0/3 | 0/9 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Small Instances of the NP-hard/complete Problems, Harder](#small-instances-of-the-np-hardcomplete-problems-harder) | 0/4 | 0/9 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Special Cases of the NP-hard/complete Problems, Easier](#special-cases-of-the-np-hardcomplete-problems-easier) | 0/4 | 0/11 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Special Cases of the NP-hard/complete Problems, Harder](#special-cases-of-the-np-hardcomplete-problems-harder) | 0/5 | 0/8 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - BSTA and Other, Easier](#two-components---bsta-and-other-easier) | 0/4 | 0/12 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - BSTA and Other, Harder](#two-components---bsta-and-other-harder) | 0/4 | 0/9 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Efficient Data Structure, Easier](#two-components---involving-efficient-data-structure-easier) | 0/3 | 0/7 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Efficient Data Structure, Harder](#two-components---involving-efficient-data-structure-harder) | 0/4 | 0/6 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Geometry and Complete Search](#two-components---geometry-and-complete-search) | 0/7 | 0/15 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Geometry and Others](#two-components---geometry-and-others) | 0/3 | 0/3 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Graph](#two-components---involving-graph) | 0/4 | 0/18 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Mathematics](#two-components---involving-mathematics) | 0/4 | 0/14 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Graph Preprocessing and DP](#two-components---graph-preprocessing-and-dp) | 0/5 | 0/11 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving DP 1D RSQ/RMQ](#two-components---involving-dp-1d-rsqrmq) | 0/4 | 0/10 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Three (or More) Components, Easier](#three-or-more-components-easier) | 0/3 | 0/5 |
-| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Three (or More) Components, Harder](#three-or-more-components-harder) | 0/5 | 0/6 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Sliding Window](#sliding-window) | 0/3 | 0/3 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Tower of Hanoi](#tower-of-hanoi) | 0/3 | 0/3 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Matrix Chain Multiplication](#matrix-chain-multiplication) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [LCA](#lca) | 0/2 | 0/2 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [De Bruijn Sequence](#de-bruijn-sequence) | 0/3 | 0/3 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Pollard's rho algorithm](#pollards-rho-algorithm) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Chinese Remainder Theorem](#chinese-remainder-theorem) | 0/2 | 0/2 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Rarely used Formulas or Theorems](#rarely-used-formulas-or-theorems) | 0/4 | 0/14 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Nim-based Combinatorial Game Theory](#nim-based-combinatorial-game-theory) | 0/5 | 0/5 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Gaussian Elimination](#gaussian-elimination) | 0/2 | 0/2 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Art Gallery problem](#art-gallery-problem) | 0/4 | 0/4 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Closest Pair problem](#closest-pair-problem) | 0/2 | 0/2 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [A* or IDA*](#a-or-ida) | 0/4 | 0/4 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Pancake Sorting](#pancake-sorting) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Egg Dropping Puzzle](#egg-dropping-puzzle) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [DP Optimization](#dp-optimization) | 1/2 | 1/2 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Min Cost (Max) Flow](#min-cost-max-flow) | 0/4 | 0/4 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Kuhn-Munkres (Hungarian) Algorithm](#kuhn-munkres-hungarian-algorithm) | 0/4 | 0/4 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Edmonds' Matching Algorithm](#edmonds-matching-algorithm) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Chinese Postman Problem](#chinese-postman-problem) | 0/1 | 0/1 |
-| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Constructive Problem](#constructive-problem) | 0/2 | 0/2 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding (Simple) Formula (or Pattern), Easier](#finding-simple-formula-or-pattern-easier) | 🟡 1/3 | 🟡 1/20 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding (Simple) Formula (or Pattern), Harder](#finding-simple-formula-or-pattern-harder) | 🟡 1/4 | 🟡 1/23 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Base Number Conversion](#base-number-conversion) | 🟡 1/4 | 🟡 1/9 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Base Number Variants](#base-number-variants) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Number Systems or Sequences](#number-systems-or-sequences) | 🔴 0/4 | 🔴 0/23 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Logarithm, Exponentiation, Power](#logarithm-exponentiation-power) | 🔴 0/5 | 🔴 0/14 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Grid](#grid) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Polynomial](#polynomial) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Fraction](#fraction) | 🔴 0/4 | 🔴 0/8 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Ad Hoc Mathematics: Really Ad Hoc](#ad-hoc-mathematics-really-ad-hoc) | 🔴 0/5 | 🔴 0/13 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Prime Numbers](#prime-numbers) | 🔴 0/4 | 🔴 0/15 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [(Probabilistic) Prime Testing](#probabilistic-prime-testing) | 🔴 0/4 | 🔴 0/7 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Finding Prime Factors](#finding-prime-factors) | 🔴 0/4 | 🔴 0/6 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Functions Involving Prime Factors](#functions-involving-prime-factors) | 🔴 0/5 | 🔴 0/16 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Modified Sieve](#modified-sieve) | 🔴 0/4 | 🔴 0/6 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [GCD and/or LCM](#gcd-andor-lcm) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Factorial](#factorial) | 🔴 0/3 | 🔴 0/10 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Working with Prime Factors](#working-with-prime-factors) | 🔴 0/4 | 🔴 0/14 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Modular Arithmetic](#modular-arithmetic) | 🔴 0/5 | 🔴 0/6 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Extended Euclidean](#extended-euclidean) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Divisibility Test](#divisibility-test) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Fibonacci Numbers](#fibonacci-numbers) | 🔴 0/4 | 🔴 0/19 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Binomial Coefficients](#binomial-coefficients) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Catalan Numbers](#catalan-numbers) | 🔴 0/4 | 🔴 0/6 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Combinatorics: Others, Easier](#combinatorics-others-easier) | 🔴 0/4 | 🔴 0/8 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Combinatorics: Others, Harder](#combinatorics-others-harder) | 🔴 0/5 | 🔴 0/15 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Probability Theory, Easier](#probability-theory-easier) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Probability Theory, Harder](#probability-theory-harder) | 🔴 0/4 | 🔴 0/12 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Cycle-Finding](#cycle-finding) | 🔴 0/4 | 🔴 0/17 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Game Theory (Basic)](#game-theory-basic) | 🔴 0/5 | 🔴 0/9 |
+| [Chapter 5: Mathematics](#chapter-5-mathematics) | [Matrix Power](#matrix-power) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Cipher/Encode/Encrypt/Decode/Decrypt, Harder](#cipherencodeencryptdecodedecrypt-harder) | 🟡 1/4 | 🟡 1/12 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Input Parsing (Recursive)](#input-parsing-recursive) | 🟡 1/3 | 🟡 1/13 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Regular Expression](#regular-expression) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Output Formatting, Harder](#output-formatting-harder) | 🟡 1/3 | 🟡 1/18 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Comparison](#string-comparison) | 🔴 0/4 | 🔴 0/9 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Ad Hoc String Processing: Really Ad Hoc](#ad-hoc-string-processing-really-ad-hoc) | 🟡 1/4 | 🟡 1/20 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Processing with DP: Classic](#string-processing-with-dp-classic) | 🟡 1/5 | 🟡 1/13 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Processing with DP: Non Classic](#string-processing-with-dp-non-classic) | 🟡 1/4 | 🟡 1/7 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Matching: Standard](#string-matching-standard) | 🔴 0/5 | 🔴 0/7 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Matching: In 2D Grid](#string-matching-in-2d-grid) | 🟡 1/4 | 🟡 1/5 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Suffix Array](#suffix-array) | 🟡 1/4 | 🟡 1/9 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [String Hashing (most have alternative solutions)](#string-hashing-most-have-alternative-solutions) | 🟡 1/3 | 🟡 1/3 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Anagram](#anagram) | 🔴 0/5 | 🔴 0/9 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Palindrome (Checking)](#palindrome-checking) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 6: String Processing](#chapter-6-string-processing) | [Palindrome (Generating)](#palindrome-generating) | 🟡 1/4 | 🟡 1/8 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Points](#points) | 🟡 2/5 | 🟡 2/14 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Lines](#lines) | 🟡 2/4 | 🟡 2/15 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Circles (only)](#circles-only) | 🟡 2/3 | 🟡 2/15 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Triangles (Trigonometry)](#triangles-trigonometry) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Triangles (plus Circles)](#triangles-plus-circles) | 🔴 0/4 | 🔴 0/17 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Quadrilaterals](#quadrilaterals) | 🔴 0/3 | 🔴 0/16 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Polygon, Easier](#polygon-easier) | 🔴 0/3 | 🔴 0/11 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [Polygon, Harder](#polygon-harder) | 🔴 0/4 | 🔴 0/15 |
+| [Chapter 7: (Computational) Geometry](#chapter-7-computational-geometry) | [3D geometry](#3d-geometry) | 🔴 0/6 | 🔴 0/8 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [More Challenging Backtracking Problems](#more-challenging-backtracking-problems) | 🔴 0/4 | 🔴 0/18 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, BFS, Easier](#state-space-search-bfs-easier) | 🔴 0/5 | 🔴 0/10 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, BFS, Harder](#state-space-search-bfs-harder) | 🔴 0/5 | 🔴 0/15 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [State-Space Search, Dijkstra's](#state-space-search-dijkstras) | 🔴 0/4 | 🔴 0/6 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP level 3 (harder than those listed in Chapter 3, 4, 5, and 6)](#dp-level-3-harder-than-those-listed-in-chapter-3-4-5-and-6) | 🔴 0/5 | 🔴 0/14 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP level 4](#dp-level-4) | 🟡 1/4 | 🟡 1/12 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP, Counting Paths in DAG, Harder](#dp-counting-paths-in-dag-harder) | 🔴 0/4 | 🔴 0/7 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [DP with Bitmask](#dp-with-bitmask) | 🔴 0/4 | 🔴 0/15 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Network Flow: Standard](#network-flow-standard) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Network Flow: Variants](#network-flow-variants) | 🔴 0/4 | 🔴 0/9 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Small Instances of the NP-hard/complete Problems, Easier](#small-instances-of-the-np-hardcomplete-problems-easier) | 🔴 0/3 | 🔴 0/9 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Small Instances of the NP-hard/complete Problems, Harder](#small-instances-of-the-np-hardcomplete-problems-harder) | 🔴 0/4 | 🔴 0/9 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Special Cases of the NP-hard/complete Problems, Easier](#special-cases-of-the-np-hardcomplete-problems-easier) | 🔴 0/4 | 🔴 0/11 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Special Cases of the NP-hard/complete Problems, Harder](#special-cases-of-the-np-hardcomplete-problems-harder) | 🔴 0/5 | 🔴 0/8 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - BSTA and Other, Easier](#two-components---bsta-and-other-easier) | 🔴 0/4 | 🔴 0/12 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - BSTA and Other, Harder](#two-components---bsta-and-other-harder) | 🔴 0/4 | 🔴 0/9 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Efficient Data Structure, Easier](#two-components---involving-efficient-data-structure-easier) | 🔴 0/3 | 🔴 0/7 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Efficient Data Structure, Harder](#two-components---involving-efficient-data-structure-harder) | 🔴 0/4 | 🔴 0/6 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Geometry and Complete Search](#two-components---geometry-and-complete-search) | 🔴 0/7 | 🔴 0/15 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Geometry and Others](#two-components---geometry-and-others) | 🔴 0/3 | 🔴 0/3 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Graph](#two-components---involving-graph) | 🔴 0/4 | 🔴 0/18 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving Mathematics](#two-components---involving-mathematics) | 🔴 0/4 | 🔴 0/14 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Graph Preprocessing and DP](#two-components---graph-preprocessing-and-dp) | 🔴 0/5 | 🔴 0/11 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Two Components - Involving DP 1D RSQ/RMQ](#two-components---involving-dp-1d-rsqrmq) | 🔴 0/4 | 🔴 0/10 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Three (or More) Components, Easier](#three-or-more-components-easier) | 🔴 0/3 | 🔴 0/5 |
+| [Chapter 8: More Advanced Topics](#chapter-8-more-advanced-topics) | [Three (or More) Components, Harder](#three-or-more-components-harder) | 🔴 0/5 | 🔴 0/6 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Sliding Window](#sliding-window) | 🔴 0/3 | 🔴 0/3 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Tower of Hanoi](#tower-of-hanoi) | 🔴 0/3 | 🔴 0/3 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Matrix Chain Multiplication](#matrix-chain-multiplication) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [LCA](#lca) | 🔴 0/2 | 🔴 0/2 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [De Bruijn Sequence](#de-bruijn-sequence) | 🔴 0/3 | 🔴 0/3 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Pollard's rho algorithm](#pollards-rho-algorithm) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Chinese Remainder Theorem](#chinese-remainder-theorem) | 🔴 0/2 | 🔴 0/2 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Rarely used Formulas or Theorems](#rarely-used-formulas-or-theorems) | 🔴 0/4 | 🔴 0/14 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Nim-based Combinatorial Game Theory](#nim-based-combinatorial-game-theory) | 🔴 0/5 | 🔴 0/5 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Gaussian Elimination](#gaussian-elimination) | 🔴 0/2 | 🔴 0/2 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Art Gallery problem](#art-gallery-problem) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Closest Pair problem](#closest-pair-problem) | 🔴 0/2 | 🔴 0/2 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [A* or IDA*](#a-or-ida) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Pancake Sorting](#pancake-sorting) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Egg Dropping Puzzle](#egg-dropping-puzzle) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [DP Optimization](#dp-optimization) | 🟡 1/2 | 🟡 1/2 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Min Cost (Max) Flow](#min-cost-max-flow) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Kuhn-Munkres (Hungarian) Algorithm](#kuhn-munkres-hungarian-algorithm) | 🔴 0/4 | 🔴 0/4 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Edmonds' Matching Algorithm](#edmonds-matching-algorithm) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Chinese Postman Problem](#chinese-postman-problem) | 🔴 0/1 | 🔴 0/1 |
+| [Chapter 9: Rare Topics](#chapter-9-rare-topics) | [Constructive Problem](#constructive-problem) | 🔴 0/2 | 🔴 0/2 |
 
 ## Chapter 5: Mathematics
 

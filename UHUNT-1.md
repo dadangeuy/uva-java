@@ -8,116 +8,116 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | 77/95 | 81/265 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 64/84 | 90/223 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 98/118 | 100/355 |
-| [Chapter 4: Graph](#chapter-4-graph) | 84/99 | 91/275 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 77/95 | 🟡 81/265 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 🟡 64/84 | 🟡 90/223 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 🟡 98/118 | 🟡 100/355 |
+| [Chapter 4: Graph](#chapter-4-graph) | 🟡 84/99 | 🟡 91/275 |
 
 ### Topic
 
 | Chapter | Topic | Completed | Completed (ALL) |
 | - | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [I/O + Sequences Only](#io--sequences-only) | 3/3 | 5/5 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Repetition Only](#repetition-only) | 3/3 | 4/4 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 2/3 | 2/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 2/3 | 2/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Function](#function) | 5/5 | 5/6 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 3/3 | 3/4 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 3/3 | 3/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 2/3 | 2/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 3/4 | 3/9 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 4/4 | 5/12 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 4/4 | 4/7 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 1/5 | 1/9 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Harder (more tedious)](#game-others-harder-more-tedious) | 4/5 | 4/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Easier](#interesting-real-life-problems-easier) | 2/4 | 2/12 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 2/4 | 2/11 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Harder (more tedious)](#interesting-real-life-problems-harder-more-tedious) | 4/4 | 4/17 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Easier](#time-easier) | 2/3 | 2/13 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Harder](#time-harder) | 2/4 | 2/12 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Roman Numerals](#roman-numerals) | 5/5 | 5/5 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Easier](#cipherencodeencryptdecodedecrypt-easier) | 4/4 | 4/18 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Medium](#cipherencodeencryptdecodedecrypt-medium) | 3/3 | 3/8 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Input Parsing (Iterative)](#input-parsing-iterative) | 3/4 | 3/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Output Formatting, Easier](#output-formatting-easier) | 3/4 | 3/14 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Easier](#time-waster-problems-easier) | 3/3 | 3/15 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Harder](#time-waster-problems-harder) | 5/5 | 5/15 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Medium](#1d-array-manipulation-medium) | 3/4 | 5/16 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Harder](#1d-array-manipulation-harder) | 4/4 | 6/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Easier](#2d-array-manipulation-easier) | 2/3 | 4/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Harder](#2d-array-manipulation-harder) | 3/3 | 5/10 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Easier](#sorting-easier) | 2/3 | 2/14 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Harder](#sorting-harder) | 2/3 | 6/10 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Sorting Problems](#special-sorting-problems) | 3/4 | 3/8 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Bit Manipulation](#bit-manipulation) | 2/4 | 2/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Big Integer](#big-integer) | 4/4 | 4/28 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Stack](#stack) | 1/3 | 3/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Stack-based Problems](#special-stack-based-problems) | 4/4 | 4/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [List/Queue/Deque](#listqueuedeque) | 1/3 | 4/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Priority Queue](#priority-queue) | 3/3 | 3/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), ASCII](#direct-addressing-table-dat-ascii) | 4/5 | 4/12 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), Others](#direct-addressing-table-dat-others) | 3/3 | 3/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (set)](#hash-table-set) | 3/4 | 3/4 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Easier](#hash-table-map-easier) | 2/4 | 2/11 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Harder](#hash-table-map-harder) | 3/3 | 5/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (set)](#balanced-bst-set) | 2/4 | 4/6 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (map)](#balanced-bst-map) | 3/3 | 5/7 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Order Statistics Tree](#order-statistics-tree) | 1/1 | 1/1 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Graph Data Structures Problems](#graph-data-structures-problems) | 1/4 | 2/5 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Union-Find Disjoint Sets](#union-find-disjoint-sets) | 4/4 | 5/12 |
-| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Tree-related Data Structures](#tree-related-data-structures) | 4/4 | 5/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Pre-calculate-able](#pre-calculate-able) | 4/4 | 4/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Two Nested Loops)](#iterative-two-nested-loops) | 3/4 | 3/15 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Easier)](#iterative-three-or-more-nested-loops-easier) | 2/4 | 2/12 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Harder)](#iterative-three-or-more-nested-loops-harder) | 4/5 | 4/19 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Permutation)](#iterative-permutation) | 4/4 | 4/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Combination)](#iterative-combination) | 4/4 | 4/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Try All Possible Answer(s)](#try-all-possible-answers) | 3/3 | 3/5 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Easier](#mathematical-simulation-complete-search-easier) | 3/3 | 3/22 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Harder](#mathematical-simulation-complete-search-harder) | 4/4 | 4/16 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Josephus Problem](#josephus-problem) | 4/4 | 4/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Easier)](#recursive-backtracking-easier) | 4/4 | 4/20 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Harder)](#recursive-backtracking-harder) | 4/4 | 4/18 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Binary Search](#binary-search) | 3/4 | 3/14 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Bisection Method and BSTA (Easier)](#bisection-method-and-bsta-easier) | 2/3 | 2/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Ternary Search and Others](#ternary-search-and-others) | 5/5 | 5/7 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Classical](#greedy-classical) | 3/4 | 3/11 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Easier](#greedy-involving-sorting-or-the-input-is-already-sorted-easier) | 4/4 | 5/9 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Harder](#greedy-involving-sorting-or-the-input-is-already-sorted-harder) | 4/4 | 4/7 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Priority Queue](#greedy-involving-priority-queue) | 3/4 | 3/4 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Easier](#greedy-non-classical-easier) | 3/6 | 3/12 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Harder](#greedy-non-classical-harder) | 4/4 | 4/17 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Max 1D/2D Range Sum](#max-1d2d-range-sum) | 1/4 | 1/14 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Longest Increasing Subsequence (LIS)](#longest-increasing-subsequence-lis) | 3/6 | 3/12 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [0-1 Knapsack (Subset-Sum)](#0-1-knapsack-subset-sum) | 4/4 | 5/16 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Coin-Change (CC)](#coin-change-cc) | 5/5 | 5/10 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Traveling-Salesman-Problem (TSP)](#traveling-salesman-problem-tsp) | 3/5 | 3/5 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 1](#dp-level-1) | 4/4 | 4/21 |
-| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 2](#dp-level-2) | 4/5 | 4/17 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Connected Components](#finding-connected-components) | 3/4 | 5/9 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Easier](#flood-fill-easier) | 4/5 | 4/11 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Harder](#flood-fill-harder) | 3/4 | 5/15 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Topological Sort](#topological-sort) | 4/4 | 5/6 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite or Cycle Check](#bipartite-or-cycle-check) | 2/3 | 3/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Articulation Points/Bridges](#finding-articulation-pointsbridges) | 3/4 | 3/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Finding Strongly Connected Components](#finding-strongly-connected-components) | 5/5 | 5/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Ad Hoc Graph Traversal](#ad-hoc-graph-traversal) | 4/5 | 4/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Standard](#minimum-spanning-tree-standard) | 3/3 | 3/11 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Variants](#minimum-spanning-tree-variants) | 4/4 | 4/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Easier](#on-unweighted-graph-bfs-easier) | 2/4 | 2/12 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Harder](#on-unweighted-graph-bfs-harder) | 5/5 | 5/17 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Knight Moves](#knight-moves) | 4/4 | 4/4 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Easier](#on-weighted-graph-dijkstras-easier) | 2/4 | 2/6 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Harder](#on-weighted-graph-dijkstras-harder) | 3/3 | 4/20 |
-| [Chapter 4: Graph](#chapter-4-graph) | [On Small Graph (with Negative Cycle): Bellman-Ford](#on-small-graph-with-negative-cycle-bellman-ford) | 2/5 | 2/6 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall Standard Application (for APSP or SSSP on small graph)](#floyd-warshall-standard-application-for-apsp-or-sssp-on-small-graph) | 3/4 | 3/16 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall: Variants](#floyd-warshall-variants) | 4/5 | 4/17 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Shortest/Longest Paths on DAG](#shortestlongest-paths-on-dag) | 3/3 | 3/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [DP, Counting Paths in DAG, Easier](#dp-counting-paths-in-dag-easier) | 4/4 | 4/12 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Converting General Graph to DAG](#converting-general-graph-to-dag) | 4/4 | 4/19 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Tree](#tree) | 5/5 | 5/20 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite Graph](#bipartite-graph) | 4/4 | 4/7 |
-| [Chapter 4: Graph](#chapter-4-graph) | [Eulerian Graph](#eulerian-graph) | 4/4 | 4/7 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [I/O + Sequences Only](#io--sequences-only) | 🟢 3/3 | 🟢 5/5 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Repetition Only](#repetition-only) | 🟢 3/3 | 🟢 4/4 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Multiple Test Cases + Selection](#multiple-test-cases--selection) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Control Flow (solvable in under 7 minutes)](#control-flow-solvable-in-under-7-minutes) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Function](#function) | 🟢 5/5 | 🟡 5/6 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [1D Array Manipulation, Easier](#1d-array-manipulation-easier) | 🟢 3/3 | 🟡 3/4 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Easy](#easy) | 🟢 3/3 | 🟡 3/8 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Still Easy](#still-easy) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Medium](#medium) | 🟡 3/4 | 🟡 3/9 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Card)](#game-card) | 🟢 4/4 | 🟡 5/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Chess)](#game-chess) | 🟢 4/4 | 🟡 4/7 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 🟡 1/5 | 🟡 1/9 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Harder (more tedious)](#game-others-harder-more-tedious) | 🟡 4/5 | 🟡 4/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Easier](#interesting-real-life-problems-easier) | 🟡 2/4 | 🟡 2/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 🟡 2/4 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Harder (more tedious)](#interesting-real-life-problems-harder-more-tedious) | 🟢 4/4 | 🟡 4/17 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Easier](#time-easier) | 🟡 2/3 | 🟡 2/13 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Harder](#time-harder) | 🟡 2/4 | 🟡 2/12 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Roman Numerals](#roman-numerals) | 🟢 5/5 | 🟢 5/5 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Easier](#cipherencodeencryptdecodedecrypt-easier) | 🟢 4/4 | 🟡 4/18 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Cipher/Encode/Encrypt/Decode/Decrypt, Medium](#cipherencodeencryptdecodedecrypt-medium) | 🟢 3/3 | 🟡 3/8 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Input Parsing (Iterative)](#input-parsing-iterative) | 🟡 3/4 | 🟡 3/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Output Formatting, Easier](#output-formatting-easier) | 🟡 3/4 | 🟡 3/14 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Easier](#time-waster-problems-easier) | 🟢 3/3 | 🟡 3/15 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Time Waster Problems, Harder](#time-waster-problems-harder) | 🟢 5/5 | 🟡 5/15 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Medium](#1d-array-manipulation-medium) | 🟡 3/4 | 🟡 5/16 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [1D Array Manipulation, Harder](#1d-array-manipulation-harder) | 🟢 4/4 | 🟡 6/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Easier](#2d-array-manipulation-easier) | 🟡 2/3 | 🟡 4/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [2D Array Manipulation, Harder](#2d-array-manipulation-harder) | 🟢 3/3 | 🟡 5/10 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Easier](#sorting-easier) | 🟡 2/3 | 🟡 2/14 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Sorting, Harder](#sorting-harder) | 🟡 2/3 | 🟡 6/10 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Sorting Problems](#special-sorting-problems) | 🟡 3/4 | 🟡 3/8 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Bit Manipulation](#bit-manipulation) | 🟡 2/4 | 🟡 2/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Big Integer](#big-integer) | 🟢 4/4 | 🟡 4/28 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Stack](#stack) | 🟡 1/3 | 🟡 3/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Special Stack-based Problems](#special-stack-based-problems) | 🟢 4/4 | 🟢 4/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [List/Queue/Deque](#listqueuedeque) | 🟡 1/3 | 🟡 4/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Priority Queue](#priority-queue) | 🟢 3/3 | 🟡 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), ASCII](#direct-addressing-table-dat-ascii) | 🟡 4/5 | 🟡 4/12 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Direct Addressing Table (DAT), Others](#direct-addressing-table-dat-others) | 🟢 3/3 | 🟡 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (set)](#hash-table-set) | 🟡 3/4 | 🟡 3/4 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Easier](#hash-table-map-easier) | 🟡 2/4 | 🟡 2/11 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Hash Table (map), Harder](#hash-table-map-harder) | 🟢 3/3 | 🟡 5/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (set)](#balanced-bst-set) | 🟡 2/4 | 🟡 4/6 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Balanced BST (map)](#balanced-bst-map) | 🟢 3/3 | 🟡 5/7 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Order Statistics Tree](#order-statistics-tree) | 🟢 1/1 | 🟢 1/1 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Graph Data Structures Problems](#graph-data-structures-problems) | 🟡 1/4 | 🟡 2/5 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Union-Find Disjoint Sets](#union-find-disjoint-sets) | 🟢 4/4 | 🟡 5/12 |
+| [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | [Tree-related Data Structures](#tree-related-data-structures) | 🟢 4/4 | 🟡 5/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Pre-calculate-able](#pre-calculate-able) | 🟢 4/4 | 🟡 4/10 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Two Nested Loops)](#iterative-two-nested-loops) | 🟡 3/4 | 🟡 3/15 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Easier)](#iterative-three-or-more-nested-loops-easier) | 🟡 2/4 | 🟡 2/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Three or More Nested Loops, Harder)](#iterative-three-or-more-nested-loops-harder) | 🟡 4/5 | 🟡 4/19 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Permutation)](#iterative-permutation) | 🟢 4/4 | 🟡 4/9 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Iterative (Combination)](#iterative-combination) | 🟢 4/4 | 🟡 4/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Try All Possible Answer(s)](#try-all-possible-answers) | 🟢 3/3 | 🟡 3/5 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Easier](#mathematical-simulation-complete-search-easier) | 🟢 3/3 | 🟡 3/22 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Mathematical Simulation (Complete Search), Harder](#mathematical-simulation-complete-search-harder) | 🟢 4/4 | 🟡 4/16 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Josephus Problem](#josephus-problem) | 🟢 4/4 | 🟡 4/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Easier)](#recursive-backtracking-easier) | 🟢 4/4 | 🟡 4/20 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Recursive Backtracking (Harder)](#recursive-backtracking-harder) | 🟢 4/4 | 🟡 4/18 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Binary Search](#binary-search) | 🟡 3/4 | 🟡 3/14 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Bisection Method and BSTA (Easier)](#bisection-method-and-bsta-easier) | 🟡 2/3 | 🟡 2/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Ternary Search and Others](#ternary-search-and-others) | 🟢 5/5 | 🟡 5/7 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Classical](#greedy-classical) | 🟡 3/4 | 🟡 3/11 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Easier](#greedy-involving-sorting-or-the-input-is-already-sorted-easier) | 🟢 4/4 | 🟡 5/9 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Sorting (Or The Input Is Already Sorted), Harder](#greedy-involving-sorting-or-the-input-is-already-sorted-harder) | 🟢 4/4 | 🟡 4/7 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Involving Priority Queue](#greedy-involving-priority-queue) | 🟡 3/4 | 🟡 3/4 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Easier](#greedy-non-classical-easier) | 🟡 3/6 | 🟡 3/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Greedy: Non Classical, Harder](#greedy-non-classical-harder) | 🟢 4/4 | 🟡 4/17 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Max 1D/2D Range Sum](#max-1d2d-range-sum) | 🟡 1/4 | 🟡 1/14 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Longest Increasing Subsequence (LIS)](#longest-increasing-subsequence-lis) | 🟡 3/6 | 🟡 3/12 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [0-1 Knapsack (Subset-Sum)](#0-1-knapsack-subset-sum) | 🟢 4/4 | 🟡 5/16 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Coin-Change (CC)](#coin-change-cc) | 🟢 5/5 | 🟡 5/10 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [Traveling-Salesman-Problem (TSP)](#traveling-salesman-problem-tsp) | 🟡 3/5 | 🟡 3/5 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 1](#dp-level-1) | 🟢 4/4 | 🟡 4/21 |
+| [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | [DP level 2](#dp-level-2) | 🟡 4/5 | 🟡 4/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Connected Components](#finding-connected-components) | 🟡 3/4 | 🟡 5/9 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Easier](#flood-fill-easier) | 🟡 4/5 | 🟡 4/11 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Flood Fill, Harder](#flood-fill-harder) | 🟡 3/4 | 🟡 5/15 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Topological Sort](#topological-sort) | 🟢 4/4 | 🟡 5/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite or Cycle Check](#bipartite-or-cycle-check) | 🟡 2/3 | 🟡 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Articulation Points/Bridges](#finding-articulation-pointsbridges) | 🟡 3/4 | 🟡 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Finding Strongly Connected Components](#finding-strongly-connected-components) | 🟢 5/5 | 🟡 5/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Ad Hoc Graph Traversal](#ad-hoc-graph-traversal) | 🟡 4/5 | 🟡 4/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Standard](#minimum-spanning-tree-standard) | 🟢 3/3 | 🟡 3/11 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Minimum Spanning Tree: Variants](#minimum-spanning-tree-variants) | 🟢 4/4 | 🟡 4/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Easier](#on-unweighted-graph-bfs-easier) | 🟡 2/4 | 🟡 2/12 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Unweighted Graph: BFS, Harder](#on-unweighted-graph-bfs-harder) | 🟢 5/5 | 🟡 5/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Knight Moves](#knight-moves) | 🟢 4/4 | 🟢 4/4 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Easier](#on-weighted-graph-dijkstras-easier) | 🟡 2/4 | 🟡 2/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Weighted Graph: Dijkstra's, Harder](#on-weighted-graph-dijkstras-harder) | 🟢 3/3 | 🟡 4/20 |
+| [Chapter 4: Graph](#chapter-4-graph) | [On Small Graph (with Negative Cycle): Bellman-Ford](#on-small-graph-with-negative-cycle-bellman-ford) | 🟡 2/5 | 🟡 2/6 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall Standard Application (for APSP or SSSP on small graph)](#floyd-warshall-standard-application-for-apsp-or-sssp-on-small-graph) | 🟡 3/4 | 🟡 3/16 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Floyd-Warshall: Variants](#floyd-warshall-variants) | 🟡 4/5 | 🟡 4/17 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Shortest/Longest Paths on DAG](#shortestlongest-paths-on-dag) | 🟢 3/3 | 🟡 3/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [DP, Counting Paths in DAG, Easier](#dp-counting-paths-in-dag-easier) | 🟢 4/4 | 🟡 4/12 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Converting General Graph to DAG](#converting-general-graph-to-dag) | 🟢 4/4 | 🟡 4/19 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Tree](#tree) | 🟢 5/5 | 🟡 5/20 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Bipartite Graph](#bipartite-graph) | 🟢 4/4 | 🟡 4/7 |
+| [Chapter 4: Graph](#chapter-4-graph) | [Eulerian Graph](#eulerian-graph) | 🟢 4/4 | 🟡 4/7 |
 
 ## Chapter 1: Introduction
 
