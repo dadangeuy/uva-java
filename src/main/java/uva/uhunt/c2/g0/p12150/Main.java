@@ -3,6 +3,11 @@ package uva.uhunt.c2.g0.p12150;
 import java.util.Arrays;
 import java.util.Scanner;
 
+/**
+ * 12150 - Pole Position
+ * Time limit: 3.000 seconds
+ * https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=3302
+ */
 public class Main {
     /**
      * case 1
