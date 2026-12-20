@@ -1,4 +1,4 @@
-# uHunt
+# Competitive Programming 4 - Book 2
 
 https://uhunt.onlinejudge.org/
 
