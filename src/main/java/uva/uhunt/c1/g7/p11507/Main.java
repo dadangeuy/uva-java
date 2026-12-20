@@ -18,10 +18,10 @@ public class Main {
 
         while (in.hasNextInt()) {
             final Input input = new Input();
-            input.totalSegments = in.nextInt();
-            if (input.totalSegments == 0) break;
+            input.wireLength = in.nextInt();
+            if (input.wireLength == 0) break;
 
-            input.decisions = new String[input.totalSegments - 1];
+            input.decisions = new String[input.wireLength - 1];
             for (int i = 0; i < input.decisions.length; i++) {
                 input.decisions[i] = in.next();
             }
@@ -37,55 +37,55 @@ public class Main {
 }
 
 class Process {
-    private static final String[] AXISES = new String[]{"+x", "-x", "+y", "-y", "+z", "-z"};
-    private static final int X_POS = 0;
-    private static final int X_NEG = 1;
-    private static final int Y_POS = 2;
-    private static final int Y_NEG = 3;
-    private static final int Z_POS = 4;
-    private static final int Z_NEG = 5;
+    private static final String[] FIRST_DIRECTIONS = new String[]{"+x", "-x", "+y", "-y", "+z", "-z"};
+    private static final int RIGHT = 0;
+    private static final int LEFT = 1;
+    private static final int UP = 2;
+    private static final int DOWN = 3;
+    private static final int FRONT = 4;
+    private static final int BACK = 5;
 
     public Output process(final Input input) {
-        final String[] relativeAxises = AXISES.clone();
-        for (int i = input.decisions.length - 1; i >= 0; i--) {
-            final String decision = input.decisions[i];
-            bend(relativeAxises, decision);
+        final String[] directions = FIRST_DIRECTIONS.clone();
+        for (int segment = input.decisions.length - 1; segment >= 0; segment--) {
+            final String decision = input.decisions[segment];
+            bend(directions, decision);
         }
 
         final Output output = new Output();
-        output.direction = relativeAxises[0];
+        output.direction = directions[RIGHT];
         return output;
     }
 
-    private void bend(final String[] relativeAxises, final String decision) {
-        final String[] initialRelativeAxises = relativeAxises.clone();
+    private void bend(final String[] directions, final String decision) {
+        final String[] prevDirections = directions.clone();
         switch (decision) {
             case "+y": {
-                relativeAxises[X_POS] = initialRelativeAxises[Y_POS];
-                relativeAxises[X_NEG] = initialRelativeAxises[Y_NEG];
-                relativeAxises[Y_POS] = initialRelativeAxises[X_NEG];
-                relativeAxises[Y_NEG] = initialRelativeAxises[X_POS];
+                directions[RIGHT] = prevDirections[UP];
+                directions[LEFT] = prevDirections[DOWN];
+                directions[UP] = prevDirections[LEFT];
+                directions[DOWN] = prevDirections[RIGHT];
                 return;
             }
             case "-y": {
-                relativeAxises[X_POS] = initialRelativeAxises[Y_NEG];
-                relativeAxises[X_NEG] = initialRelativeAxises[Y_POS];
-                relativeAxises[Y_POS] = initialRelativeAxises[X_POS];
-                relativeAxises[Y_NEG] = initialRelativeAxises[X_NEG];
+                directions[RIGHT] = prevDirections[DOWN];
+                directions[LEFT] = prevDirections[UP];
+                directions[UP] = prevDirections[RIGHT];
+                directions[DOWN] = prevDirections[LEFT];
                 return;
             }
             case "+z": {
-                relativeAxises[X_POS] = initialRelativeAxises[Z_POS];
-                relativeAxises[X_NEG] = initialRelativeAxises[Z_NEG];
-                relativeAxises[Z_POS] = initialRelativeAxises[X_NEG];
-                relativeAxises[Z_NEG] = initialRelativeAxises[X_POS];
+                directions[RIGHT] = prevDirections[FRONT];
+                directions[LEFT] = prevDirections[BACK];
+                directions[FRONT] = prevDirections[LEFT];
+                directions[BACK] = prevDirections[RIGHT];
                 return;
             }
             case "-z": {
-                relativeAxises[X_POS] = initialRelativeAxises[Z_NEG];
-                relativeAxises[X_NEG] = initialRelativeAxises[Z_POS];
-                relativeAxises[Z_POS] = initialRelativeAxises[X_POS];
-                relativeAxises[Z_NEG] = initialRelativeAxises[X_NEG];
+                directions[RIGHT] = prevDirections[BACK];
+                directions[LEFT] = prevDirections[FRONT];
+                directions[FRONT] = prevDirections[RIGHT];
+                directions[BACK] = prevDirections[LEFT];
                 return;
             }
             case "No": {
@@ -96,7 +96,7 @@ class Process {
 }
 
 class Input {
-    public int totalSegments;
+    public int wireLength;
     public String[] decisions;
 }
 

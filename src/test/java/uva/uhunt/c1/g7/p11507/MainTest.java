@@ -12,4 +12,14 @@ public class MainTest {
     public void sample() throws Exception {
         TestHelper.run(TIMEOUT, Main::main, "sample");
     }
+
+    @Test
+    public void brianfry() throws Exception {
+        TestHelper.run(TIMEOUT, Main::main, "brianfry");
+    }
+
+    @Test
+    public void cyktsui() throws Exception {
+        TestHelper.run(TIMEOUT, Main::main, "cyktsui");
+    }
 }
