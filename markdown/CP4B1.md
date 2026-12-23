@@ -8,7 +8,7 @@ https://uhunt.onlinejudge.org/
 
 | Chapter | Completed | Completed (ALL) |
 | - | - | - |
-| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 81/95 | 🟡 85/265 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | 🟡 82/95 | 🟡 86/265 |
 | [Chapter 2: Data Structures and Libraries](#chapter-2-data-structures-and-libraries) | 🟡 64/84 | 🟡 90/223 |
 | [Chapter 3: Problem Solving Paradigms](#chapter-3-problem-solving-paradigms) | 🟡 98/118 | 🟡 100/355 |
 | [Chapter 4: Graph](#chapter-4-graph) | 🟡 84/99 | 🟡 91/275 |
@@ -31,7 +31,7 @@ https://uhunt.onlinejudge.org/
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Easier](#game-others-easier) | 🟡 1/5 | 🟡 1/9 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Game (Others), Harder (more tedious)](#game-others-harder-more-tedious) | 🟡 4/5 | 🟡 4/14 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Easier](#interesting-real-life-problems-easier) | 🟡 2/4 | 🟡 2/12 |
-| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 🟡 2/4 | 🟡 2/11 |
+| [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Medium](#interesting-real-life-problems-medium) | 🟡 3/4 | 🟡 3/11 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Interesting Real Life Problems, Harder (more tedious)](#interesting-real-life-problems-harder-more-tedious) | 🟢 4/4 | 🟡 4/17 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Easier](#time-easier) | 🟡 2/3 | 🟡 2/13 |
 | [Chapter 1: Introduction](#chapter-1-introduction) | [Time, Harder](#time-harder) | 🟡 2/4 | 🟡 2/12 |
@@ -330,7 +330,7 @@ https://uhunt.onlinejudge.org/
 
 ### Interesting Real Life Problems, Medium
 
-- [ ] 161 - Traffic Lights | [UVa](https://onlinejudge.org/external/1/161.pdf), [uDebug](https://udebug.com/UVa/161)
+- [x] 161 - Traffic Lights | [UVa](https://onlinejudge.org/external/1/161.pdf), [uDebug](https://udebug.com/UVa/161)
 - [x] 10528 - Major Scales | [UVa](https://onlinejudge.org/external/105/10528.pdf), [uDebug](https://udebug.com/UVa/10528)
 - [x] 11736 - Debugging RAM | [UVa](https://onlinejudge.org/external/117/11736.pdf), [uDebug](https://udebug.com/UVa/11736)
 - [ ] 10812 - Beat the Spread | [UVa](https://onlinejudge.org/external/108/10812.pdf), [uDebug](https://udebug.com/UVa/10812)
